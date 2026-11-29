@@ -1,0 +1,28 @@
+{
+  "video": "runs/2026-11-29_cellbit_cemiterio-de-animais/final.mp4",
+  "duracao": 21.17,
+  "palavras_legenda": 43,
+  "palavras_ouvidas": 61,
+  "problemas": [],
+  "sfx": [
+    {
+      "tipo": "sfx_info",
+      "t": 0.05,
+      "detalhe": "swish | -9.6 dB em relação à fala (fala ali)"
+    },
+    {
+      "tipo": "sfx_info",
+      "t": 2.9,
+      "detalhe": "undo | -10.2 dB em relação à fala (fala ali)"
+    },
+    {
+      "tipo": "sfx_info",
+      "t": 12.0,
+      "detalhe": "pop | -10.8 dB em relação à fala (fala ali)"
+    }
+  ],
+  "folhas": {
+    "efeitos": "runs/2026-11-29_cellbit_cemiterio-de-animais/auditoria/folha_efeitos.png",
+    "geral": "runs/2026-11-29_cellbit_cemiterio-de-animais/auditoria/folha_geral.png"
+  }
+}
