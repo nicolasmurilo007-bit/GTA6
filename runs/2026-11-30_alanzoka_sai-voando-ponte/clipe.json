@@ -1,0 +1,78 @@
+{
+  "mode": "corte",
+  "language": "pt",
+  "background": "black",
+  "hook": "Esse cara sai voando da ponte... e o jogo manda: se fodeu!",
+  "hook_seconds": 3.5,
+  "hook_y": 700,
+  "caption_y": 1000,
+  "subs_y": 1180,
+  "words_from": "../contexto.json",
+  "words_mode": "manual",
+  "speech_manual": [
+    {"text": "Cara, acho que é Dreamgirls mesmo, mano.", "start": 10.18, "end": 12.2},
+    {"text": "Eu esqueci a letra da música.", "start": 15.4, "end": 16.4},
+    {"text": "Caraca, é foda, mano.", "start": 20.94, "end": 22.2},
+    {"text": "O cara não morreu.", "start": 23.68, "end": 24.8},
+    {"text": "O cara é foda.", "start": 25.36, "end": 26.1}
+  ],
+  "emphasis": ["voando", "ponte", "foda"],
+  "text": "",
+  "sources": {
+    "live": "clip.mp4"
+  },
+  "stack": [
+    {
+      "crop": [1984, 644, 576, 350],
+      "h": 668,
+      "zoom": true
+    },
+    {
+      "crop": [740, 0, 1100, 1180],
+      "h": 1252,
+      "zoom": true
+    }
+  ],
+  "segments": [
+    {
+      "src": "live",
+      "start": 0.0,
+      "end": 26.5
+    }
+  ],
+  "sfx": [
+    {
+      "name": "swish",
+      "t": 16.8
+    },
+    {
+      "name": "thud",
+      "t": 18.4
+    },
+    {
+      "name": "alert",
+      "t": 19.9
+    }
+  ],
+  "zooms": [
+    {
+      "t": 18.4,
+      "dur": 0.4,
+      "factor": 1.08
+    }
+  ],
+  "freezes": [],
+  "annotations": [],
+  "subs": [
+    {
+      "text": "Tá, beleza, tanto faz... tranquilo, mano!",
+      "start": 1.6,
+      "end": 4.6
+    },
+    {
+      "text": "Olha, tenho que ir. Se cuida por aí.",
+      "start": 4.7,
+      "end": 7.5
+    }
+  ]
+}
