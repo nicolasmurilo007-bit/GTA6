@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-01_alanzoka_materializando-musica",
+  "veredito": "APROVADO",
+  "condicao": "nenhuma; sem item que exija aprovação humana",
+  "autorizacao": "desconhecida",
+  "aviso": "Crédito na legenda NÃO é autorização do streamer. Risco assumido pelo usuário (18/11/2026); só gera aviso. O streamer ou a Take-Two podem pedir remoção.",
+  "duracao_s": 60.0,
+  "itens": [
+    {"item": "bloco de créditos", "estado": "ok", "detalhe": "'Créditos: @alanzoka (twitch.tv/alanzoka)' presente na descrição"},
+    {"item": "origem registrada", "estado": "ok", "detalhe": "link do clipe na descrição; clipe usado inteiro (0-60 s)"},
+    {"item": "rótulo de IA", "estado": "ok", "detalhe": "sem voz sintética (áudio original do Alan); rótulo ligado no envio por decisão do usuário; texto público não afirma narração de IA"},
+    {"item": "sem monetização/afiliado/patrocínio/venda", "estado": "ok", "detalhe": "nada em descrição, título, gancho ou capa"},
+    {"item": "música e logos", "estado": "ok", "detalhe": "a música é improvisada pelo streamer, sem faixa de terceiros; sem logo de plataforma nos quadros"},
+    {"item": "conteúdo sensível", "estado": "ok", "detalhe": "sem violência nem sangue; palavrões ('fucking', 'merda') audíveis no áudio original, mas a legenda abranda ('freaking', 'droga'). Não exige aprovação humana"},
+    {"item": "duração", "estado": "ok", "detalhe": "60,0 s"},
+    {"item": "diversidade", "estado": "ok", "detalhe": "título e gancho distintos dos clipes anteriores"}
+  ]
+}
