@@ -1,0 +1,73 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Word,Liberation Sans Narrow,120,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,9,3,5,40,40,0,1
+Style: Mark,Liberation Sans Narrow,60,&H001E1EFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,5,0,0,0,1
+Style: Sub,Liberation Sans Narrow,50,&H00FFFFFF,&H000000FF,&H96000000,&H00000000,-1,0,0,0,100,100,0,0,3,12,0,5,60,60,0,1
+Style: Hook,Liberation Sans Narrow,84,&H00000000,&H000000FF,&H004DD8FF,&H00000000,-1,-1,0,0,100,100,0,0,3,18,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.12,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}HELLO,
+Dialogue: 0,0:00:01.50,0:00:01.78,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}ANYONE
+Dialogue: 0,0:00:01.78,0:00:02.12,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}WANT
+Dialogue: 0,0:00:02.12,0:00:02.86,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}TO, JUST
+Dialogue: 0,0:00:02.86,0:00:03.24,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}PUT THE
+Dialogue: 0,0:00:03.24,0:00:03.66,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}BUBBLE IN
+Dialogue: 0,0:00:03.66,0:00:04.40,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}THE TUBE,
+Dialogue: 0,0:00:04.40,0:00:05.14,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}RIGHT NOW,
+Dialogue: 0,0:00:05.18,0:00:05.66,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)\c&H004DD8FF&}WHY
+Dialogue: 0,0:00:05.66,0:00:06.48,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}NOT,
+Dialogue: 0,0:00:06.48,0:00:06.81,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}A FREAKING
+Dialogue: 0,0:00:06.81,0:00:07.12,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)\c&H004DD8FF&}GOOD
+Dialogue: 0,0:00:07.12,0:00:07.62,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}TIME, I'VE
+Dialogue: 0,0:00:07.62,0:00:07.98,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}NEVER HAD
+Dialogue: 0,0:00:07.98,0:00:08.46,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}NOBODY
+Dialogue: 0,0:00:08.46,0:00:08.70,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}NÃO SEI
+Dialogue: 0,0:00:08.70,0:00:08.93,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}POR QUE
+Dialogue: 0,0:00:08.93,0:00:09.17,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}EU FALO
+Dialogue: 0,0:00:09.17,0:00:09.39,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}RIGHT
+Dialogue: 0,0:00:09.39,0:00:09.61,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}NOW SE
+Dialogue: 0,0:00:09.61,0:00:09.87,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}NA LETRA
+Dialogue: 0,0:00:09.87,0:00:10.16,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)\c&H004DD8FF&}É WHY
+Dialogue: 0,0:00:10.16,0:00:11.48,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}NOT
+Dialogue: 0,0:00:11.60,0:00:12.08,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}LIKE
+Dialogue: 0,0:00:12.08,0:00:12.36,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}RIGHT
+Dialogue: 0,0:00:12.36,0:00:12.64,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}NOW
+Dialogue: 0,0:00:12.64,0:00:12.92,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}SOA
+Dialogue: 0,0:00:12.92,0:00:13.16,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}MAIS
+Dialogue: 0,0:00:13.16,0:00:13.54,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}COESO
+Dialogue: 0,0:00:13.54,0:00:13.81,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}NA MINHA
+Dialogue: 0,0:00:13.81,0:00:14.60,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}CABEÇA
+Dialogue: 0,0:00:18.08,0:00:18.56,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}VAI
+Dialogue: 0,0:00:18.56,0:00:19.08,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}VIM,
+Dialogue: 0,0:00:19.08,0:00:19.60,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}VAI VIM,
+Dialogue: 0,0:00:19.60,0:00:19.96,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}EU
+Dialogue: 0,0:00:19.96,0:00:21.06,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)\c&H004DD8FF&}MATERIALIZEI
+Dialogue: 0,0:00:23.56,0:00:24.12,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}EU
+Dialogue: 0,0:00:24.12,0:00:24.68,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)\c&H004DD8FF&}MATERIALIZEI
+Dialogue: 0,0:00:24.68,0:00:25.80,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)\c&H004DD8FF&}A MÚSICA
+Dialogue: 0,0:00:30.00,0:00:30.30,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}QUE DROGA
+Dialogue: 0,0:00:30.30,0:00:30.60,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}VOCÊ ACHA
+Dialogue: 0,0:00:30.60,0:00:30.90,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}QUE
+Dialogue: 0,0:00:30.90,0:00:31.22,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)\c&H004DD8FF&}É?
+Dialogue: 0,0:00:31.22,0:00:31.68,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}QUE
+Dialogue: 0,0:00:31.68,0:00:31.96,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}DROGA
+Dialogue: 0,0:00:31.96,0:00:32.84,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)\c&H004DD8FF&}É ESSA?
+Dialogue: 0,0:00:33.10,0:00:33.76,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}QUE
+Dialogue: 0,0:00:33.76,0:00:34.26,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}DROGA
+Dialogue: 0,0:00:34.26,0:00:34.92,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)\c&H004DD8FF&}É ESSA?
+Dialogue: 0,0:00:35.10,0:00:38.20,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}QUE DROGA
+Dialogue: 0,0:00:38.20,0:00:38.43,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)\c&H004DD8FF&}É ESSA?
+Dialogue: 0,0:00:38.43,0:00:38.65,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}QUE
+Dialogue: 0,0:00:38.65,0:00:38.94,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}DROGA
+Dialogue: 0,0:00:38.94,0:00:39.20,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}É
+Dialogue: 0,0:00:39.20,0:00:39.42,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)\c&H004DD8FF&}ESSA?
+Dialogue: 0,0:00:39.42,0:00:39.75,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}EU PODERIA
+Dialogue: 0,0:00:39.75,0:00:42.40,Word,,0,0,0,,{\an5\pos(540,1000)\fscx118\fscy118\t(0,110,\fscx100\fscy100)}MORRER
+Dialogue: 1,0:00:00.00,0:00:03.50,Hook,,0,0,0,,{\an8\pos(540,700)}ELE INVENTOU UMA\NMÚSICA NO GTA 6... E\NA LETRA SE\NMATERIALIZOU?

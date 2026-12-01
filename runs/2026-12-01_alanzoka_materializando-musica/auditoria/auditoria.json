@@ -1,0 +1,93 @@
+{
+  "video": "runs/2026-12-01_alanzoka_materializando-musica/final.mp4",
+  "duracao": 60.0,
+  "palavras_legenda": 57,
+  "palavras_ouvidas": 79,
+  "problemas": [
+    {
+      "tipo": "legenda_texto",
+      "t": 0.0,
+      "detalhe": "escrito 'HELLO, ANYONE WANT TO, JUST PUT THE BUBBLE IN THE TUBE, RIGHT NOW, WHY NOT,' | ouvido 'Alô, quem quer? Apenas coloque'"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 6.48,
+      "detalhe": "'A FREAKING' 30 car/s"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 6.48,
+      "detalhe": "escrito 'FREAKING GOOD TIME, I'VE NEVER HAD NOBODY' | ouvido 'boba em cima Agora, por que não? É uma boa hora, nunca ouvi ninguém'"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 8.7,
+      "detalhe": "'POR QUE' 30 car/s"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 9.17,
+      "detalhe": "escrito 'RIGHT NOW' | ouvido 'agora'"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 9.61,
+      "detalhe": "'NA LETRA' 31 car/s"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 9.87,
+      "detalhe": "escrito 'WHY NOT LIKE RIGHT NOW' | ouvido 'Por que não? Agora'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 13.16,
+      "detalhe": "escrito 'COESO' | ouvido 'coiso'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 23.56,
+      "detalhe": "escrito '' | ouvido 'a letra mano'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 30.0,
+      "detalhe": "escrito 'DROGA' | ouvido 'merda'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 31.68,
+      "detalhe": "escrito 'DROGA' | ouvido 'merda'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 33.76,
+      "detalhe": "escrito 'DROGA' | ouvido 'merda'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 35.1,
+      "detalhe": "escrito 'DROGA' | ouvido 'merda'"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 38.2,
+      "detalhe": "'É ESSA?' 30 car/s"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 38.65,
+      "detalhe": "escrito 'DROGA' | ouvido 'merda'"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 39.42,
+      "detalhe": "'EU PODERIA' 30 car/s"
+    }
+  ],
+  "sfx": [],
+  "folhas": {
+    "efeitos": "runs/2026-12-01_alanzoka_materializando-musica/auditoria/folha_efeitos.png",
+    "geral": "runs/2026-12-01_alanzoka_materializando-musica/auditoria/folha_geral.png"
+  }
+}
