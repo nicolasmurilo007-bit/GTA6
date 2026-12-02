@@ -1,0 +1,23 @@
+{
+  "video": "runs/2026-12-02_alanzoka_lucia-rolo/final.mp4",
+  "duracao": 22.333333,
+  "palavras_legenda": 17,
+  "palavras_ouvidas": 22,
+  "problemas": [
+    {
+      "tipo": "legenda_texto",
+      "t": 14.28,
+      "detalhe": "escrito 'MANO,' | ouvido ''"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 14.86,
+      "detalhe": "escrito 'BOM' | ouvido 'porra'"
+    }
+  ],
+  "sfx": [],
+  "folhas": {
+    "efeitos": "runs/2026-12-02_alanzoka_lucia-rolo/auditoria/folha_efeitos.png",
+    "geral": "runs/2026-12-02_alanzoka_lucia-rolo/auditoria/folha_geral.png"
+  }
+}

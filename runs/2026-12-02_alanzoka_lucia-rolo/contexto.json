@@ -1,0 +1,172 @@
+{
+  "id": "2026-12-02_alanzoka_lucia-rolo",
+  "streamer": "alanzoka",
+  "fonte": "https://www.twitch.tv/alanzoka/clip/TrappedUninterestedKeyboardPipeHype-vxFFnPvOffh5Xo3R",
+  "duracao_s": 22.33,
+  "recorte": [
+    80,
+    240,
+    1668,
+    944
+  ],
+  "volume": {
+    "lufs": -19.2,
+    "true_peak_db": -0.3
+  },
+  "texto": "O cara errou, o cara errou, eu acertei. Nossa, a Lúcia foi arregaçada, mano, que bom foi essa, a Lúcia tomou um carro.",
+  "palavras": [
+    {
+      "text": "O",
+      "start": 2.499999999999998,
+      "end": 3.06
+    },
+    {
+      "text": "cara",
+      "start": 3.06,
+      "end": 3.1
+    },
+    {
+      "text": "errou,",
+      "start": 3.1,
+      "end": 5.72
+    },
+    {
+      "text": "o",
+      "start": 5.92,
+      "end": 6.02
+    },
+    {
+      "text": "cara",
+      "start": 6.02,
+      "end": 6.2
+    },
+    {
+      "text": "errou,",
+      "start": 6.2,
+      "end": 6.58
+    },
+    {
+      "text": "eu",
+      "start": 6.6,
+      "end": 6.78
+    },
+    {
+      "text": "acertei.",
+      "start": 6.78,
+      "end": 8.08
+    },
+    {
+      "text": "Nossa,",
+      "start": 11.18,
+      "end": 11.48
+    },
+    {
+      "text": "a",
+      "start": 11.64,
+      "end": 11.84
+    },
+    {
+      "text": "Lúcia",
+      "start": 11.84,
+      "end": 12.48
+    },
+    {
+      "text": "foi",
+      "start": 12.48,
+      "end": 12.66
+    },
+    {
+      "text": "arregaçada,",
+      "start": 12.66,
+      "end": 13.92
+    },
+    {
+      "text": "mano,",
+      "start": 14.28,
+      "end": 14.58
+    },
+    {
+      "text": "que",
+      "start": 14.62,
+      "end": 14.86
+    },
+    {
+      "text": "bom",
+      "start": 14.86,
+      "end": 15.08
+    },
+    {
+      "text": "foi",
+      "start": 15.08,
+      "end": 15.52
+    },
+    {
+      "text": "essa,",
+      "start": 15.52,
+      "end": 16.16
+    },
+    {
+      "text": "a",
+      "start": 16.42,
+      "end": 16.42
+    },
+    {
+      "text": "Lúcia",
+      "start": 16.42,
+      "end": 16.9
+    },
+    {
+      "text": "tomou",
+      "start": 16.9,
+      "end": 17.52
+    },
+    {
+      "text": "um",
+      "start": 17.52,
+      "end": 17.74
+    },
+    {
+      "text": "carro.",
+      "start": 17.74,
+      "end": 17.96
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 4.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 8.5,
+      "score": 0.82,
+      "x": 314,
+      "y": 758,
+      "w": 85,
+      "h": 101,
+      "cx": 357,
+      "cy": 808
+    },
+    {
+      "t": 12.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 16.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 20.5,
+      "sem_rosto": true
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @alanzoka (twitch.tv/alanzoka)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}
