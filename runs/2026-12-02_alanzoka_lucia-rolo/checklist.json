@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-02_alanzoka_lucia-rolo",
+  "veredito": "APROVADO",
+  "condicao": "Nao bloqueado (creditos, origem com link, sem voz sintetica, sem monetizacao). Exige OK humano antes de publicar: item 6 (conteudo sensivel: palavrao 'porra' audivel sem censura no audio) e item 8 (titulo repete o padrao 'Alanzoka reage' da serie). Corrigir legenda (item extra) antes de postar.",
+  "autorizacao": "desconhecida",
+  "aviso": "Credito na legenda NAO e autorizacao do streamer. Nenhuma autorizacao por escrito registrada. Risco assumido pelo usuario (18/11/2026); nao bloqueia, mas o streamer ou a Take-Two podem pedir remocao.",
+  "duracao_s": 22.3,
+  "itens": [
+    {"item": "bloco de creditos", "estado": "ok", "detalhe": "'Creditos: @alanzoka (twitch.tv/alanzoka)' identico ao padrao no bloco 'Texto para publicar' de descricao.md. A linha de titulo.md nao traz o credito: no TikTok publicar o texto de descricao.md como legenda."},
+    {"item": "origem registrada", "estado": "atencao", "detalhe": "Link do clipe presente em contexto.json e descricao.md (twitch.tv/alanzoka/clip/TrappedUninterestedKeyboardPipeHype-vxFFnPvOffh5Xo3R). Faltam data do clipe e minuto/VOD de origem; completar antes de publicar. Nao e bloqueio porque ha link."},
+    {"item": "rotulo de IA", "estado": "ok", "detalhe": "Sem voz sintetica: clipe.json tem so a fonte 'live' (clip.mp4) e o audio e original do Alan. Rotulo nao exigido; ligar mesmo assim so se o usuario quiser."},
+    {"item": "sem monetizacao/afiliado/patrocinio/venda", "estado": "ok", "detalhe": "Nada em titulo.md, descricao.md, capa.png ou legenda. Hashtags sem chamada comercial."},
+    {"item": "musica e logos", "estado": "ok", "detalhe": "Sem musica (auditoria: so SFX curtos, nenhum no clipe.json). Capa e frames mostram o overlay do proprio stream da Twitch ('ULTIMO SUB', 'COMBO') e a marca do jogo; nao ha logo de outra plataforma. Overlay de stream nao e logo de plataforma, mas vale tirar da capa se o usuario quiser evitar duvida."},
+    {"item": "conteudo sensivel", "estado": "atencao", "detalhe": "Exige aprovacao humana. Audio tem 'porra' sem censura (auditoria.json: subtitulo 'BOM' em 14.86 s, ouvido 'porra'); violencia de jogo (assalto, homem derrubado, ameaca de tiro, arma no chao); a fala 'arregacada' e o nome da personagem nao sao sensiveis por si. Sem discriminacao, menores ou politica identificados."},
+    {"item": "duracao", "estado": "ok", "detalhe": "22,3 s. Registro apenas: abaixo de 1 min, sem monetizacao nao ha impacto."},
+    {"item": "diversidade", "estado": "atencao", "detalhe": "Titulo A ('Alanzoka reage quando a Lucia tomou um carro no GTA 6') e descricao ('o Alanzoka reagiu') repetem o molde 'Alanzoka reage ao...' de 2026-11-18_alanzoka_que-isso-rockstar. Layout empilhado igual ao de 2026-11-20_alanzoka_primeiro-roubo. Trocar verbo/gancho (ex.: 'Alanzoka perde o carro para a Lucia...') antes de publicar."},
+    {"item": "qualidade da legenda (extra)", "estado": "atencao", "detalhe": "auditoria.md: 'MANO,' (14.28 s) escrito e nao ouvido; 'BOM' (14.86 s) escrito onde se ouve 'porra'; 17 palavras na legenda contra 22 ouvidas. Corrigir texto da legenda (e a transcricao em contexto.json) antes de postar."}
+  ]
+}
