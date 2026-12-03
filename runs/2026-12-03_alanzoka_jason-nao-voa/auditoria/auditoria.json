@@ -1,0 +1,53 @@
+{
+  "video": "runs/2026-12-03_alanzoka_jason-nao-voa/final.mp4",
+  "duracao": 30.0,
+  "palavras_legenda": 29,
+  "palavras_ouvidas": 30,
+  "problemas": [
+    {
+      "tipo": "fala_sem_legenda",
+      "t": 0.0,
+      "detalhe": "'Ele'"
+    },
+    {
+      "tipo": "fala_sem_legenda",
+      "t": 0.0,
+      "detalhe": "'é'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 1.38,
+      "detalhe": "escrito 'ONDE' | ouvido ''"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 2.28,
+      "detalhe": "escrito 'BOBO!' | ouvido 'burro.'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 8.2,
+      "detalhe": "escrito 'É CLARO, É CLARO QUE TEM QUE FICAR À SUA ESQUERDA O QUE VOCÊ ESTÁ FAZENDO, LUKE? DIESEL! PERCEBEU!' | ouvido 'Calma, só cabe um nesse avião?'"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 9.63,
+      "detalhe": "'FICAR À SUA' 31 car/s"
+    },
+    {
+      "tipo": "fala_sem_legenda",
+      "t": 14.3,
+      "detalhe": "'Jason!'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 24.0,
+      "detalhe": "escrito 'TCHAU!' | ouvido ''"
+    }
+  ],
+  "sfx": [],
+  "folhas": {
+    "efeitos": "runs/2026-12-03_alanzoka_jason-nao-voa/auditoria/folha_efeitos.png",
+    "geral": "runs/2026-12-03_alanzoka_jason-nao-voa/auditoria/folha_geral.png"
+  }
+}

@@ -1,0 +1,285 @@
+{
+ "id": "2026-12-03_alanzoka_jason-nao-voa",
+ "streamer": "alanzoka",
+ "fonte": "https://www.twitch.tv/alanzoka/clip/PopularSteamyCatGrammarKing-FFB9tX1iFHUhHQ9n",
+ "duracao_s": 30.0,
+ "recorte": [
+  80,
+  240,
+  1668,
+  944
+ ],
+ "volume": {
+  "lufs": -14.4,
+  "true_peak_db": -0.6
+ },
+ "texto": "Onde ele é bobo! Cadê ele? Ele subiu no avião. Jason, não é aí que voa. É claro, é claro que tem que ficar à sua esquerda O que você está fazendo, Luke? Diesel! Percebeu! Jason, não é assim que voa no avião! Jason! Tchau!",
+ "palavras": [
+  {
+   "text": "Onde",
+   "start": 1.38,
+   "end": 1.98
+  },
+  {
+   "text": "ele",
+   "start": 1.98,
+   "end": 2.08
+  },
+  {
+   "text": "é",
+   "start": 2.08,
+   "end": 2.28
+  },
+  {
+   "text": "bobo!",
+   "start": 2.28,
+   "end": 2.58
+  },
+  {
+   "text": "Cadê",
+   "start": 4.08,
+   "end": 4.48
+  },
+  {
+   "text": "ele?",
+   "start": 4.48,
+   "end": 4.88
+  },
+  {
+   "text": "Ele",
+   "start": 5.14,
+   "end": 5.34
+  },
+  {
+   "text": "subiu",
+   "start": 5.34,
+   "end": 5.68
+  },
+  {
+   "text": "no",
+   "start": 5.68,
+   "end": 5.82
+  },
+  {
+   "text": "avião.",
+   "start": 5.82,
+   "end": 6.52
+  },
+  {
+   "text": "Jason,",
+   "start": 7.04,
+   "end": 7.2
+  },
+  {
+   "text": "não",
+   "start": 7.34,
+   "end": 7.48
+  },
+  {
+   "text": "é",
+   "start": 7.48,
+   "end": 7.64
+  },
+  {
+   "text": "aí",
+   "start": 7.64,
+   "end": 7.84
+  },
+  {
+   "text": "que",
+   "start": 7.84,
+   "end": 7.94
+  },
+  {
+   "text": "voa.",
+   "start": 7.94,
+   "end": 7.98
+  },
+  {
+   "text": "É",
+   "start": 8.2,
+   "end": 8.54
+  },
+  {
+   "text": "claro,",
+   "start": 8.54,
+   "end": 8.78
+  },
+  {
+   "text": "é",
+   "start": 8.96,
+   "end": 9.1
+  },
+  {
+   "text": "claro",
+   "start": 9.1,
+   "end": 9.26
+  },
+  {
+   "text": "que",
+   "start": 9.26,
+   "end": 9.46
+  },
+  {
+   "text": "tem",
+   "start": 9.46,
+   "end": 9.46
+  },
+  {
+   "text": "que",
+   "start": 9.46,
+   "end": 9.62
+  },
+  {
+   "text": "ficar",
+   "start": 9.62,
+   "end": 9.62
+  },
+  {
+   "text": "à",
+   "start": 9.62,
+   "end": 9.78
+  },
+  {
+   "text": "sua",
+   "start": 9.78,
+   "end": 9.8
+  },
+  {
+   "text": "esquerda",
+   "start": 9.8,
+   "end": 10.0
+  },
+  {
+   "text": "O",
+   "start": 12.0,
+   "end": 12.0
+  },
+  {
+   "text": "que",
+   "start": 12.0,
+   "end": 12.5
+  },
+  {
+   "text": "você",
+   "start": 12.5,
+   "end": 12.66
+  },
+  {
+   "text": "está",
+   "start": 12.66,
+   "end": 12.7
+  },
+  {
+   "text": "fazendo,",
+   "start": 12.7,
+   "end": 12.86
+  },
+  {
+   "text": "Luke?",
+   "start": 12.94,
+   "end": 13.38
+  },
+  {
+   "text": "Diesel!",
+   "start": 17.9,
+   "end": 18.42
+  },
+  {
+   "text": "Percebeu!",
+   "start": 18.66,
+   "end": 19.18
+  },
+  {
+   "text": "Jason,",
+   "start": 20.66,
+   "end": 21.12
+  },
+  {
+   "text": "não",
+   "start": 21.34,
+   "end": 21.54
+  },
+  {
+   "text": "é",
+   "start": 21.54,
+   "end": 21.8
+  },
+  {
+   "text": "assim",
+   "start": 21.8,
+   "end": 22.04
+  },
+  {
+   "text": "que",
+   "start": 22.04,
+   "end": 22.22
+  },
+  {
+   "text": "voa",
+   "start": 22.22,
+   "end": 22.38
+  },
+  {
+   "text": "no",
+   "start": 22.38,
+   "end": 22.56
+  },
+  {
+   "text": "avião!",
+   "start": 22.56,
+   "end": 23.06
+  },
+  {
+   "text": "Jason!",
+   "start": 23.54,
+   "end": 23.84
+  },
+  {
+   "text": "Tchau!",
+   "start": 24.0,
+   "end": 24.14
+  }
+ ],
+ "rostos": [
+  {
+   "t": 0.5,
+   "sem_rosto": true
+  },
+  {
+   "t": 4.5,
+   "sem_rosto": true
+  },
+  {
+   "t": 8.5,
+   "sem_rosto": true
+  },
+  {
+   "t": 12.5,
+   "sem_rosto": true
+  },
+  {
+   "t": 16.5,
+   "sem_rosto": true
+  },
+  {
+   "t": 20.5,
+   "sem_rosto": true
+  },
+  {
+   "t": 24.5,
+   "sem_rosto": true
+  },
+  {
+   "t": 28.5,
+   "sem_rosto": true
+  }
+ ],
+ "bloco_de_creditos": "Créditos: @alanzoka (twitch.tv/alanzoka)",
+ "arquivos": {
+  "video": "source/clip.mp4",
+  "config_render": "clipe.json",
+  "quadros": "frames/"
+ },
+ "nota": "palavras de transcrição por janelas de 4 s (fallback do render_clip.py), inclui falas do jogo"
+}
