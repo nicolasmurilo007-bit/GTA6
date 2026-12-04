@@ -70,13 +70,49 @@ def _transcribe_uncached(audio: Path, language: str, model_name: str) -> list[di
     from faster_whisper import WhisperModel
 
     model = WhisperModel(model_name, device="cpu", compute_type="int8")
-    segments, _ = model.transcribe(str(audio), language=language, word_timestamps=True, vad_filter=False)
-    words = []
-    for seg in segments:
-        for w in seg.words or []:
-            text = w.word.strip()
-            if text:
-                words.append({"text": text, "start": w.start, "end": w.end})
+    try:
+        segments, _ = model.transcribe(str(audio), language=language, word_timestamps=True, vad_filter=False)
+        words = []
+        for seg in segments:
+            for w in seg.words or []:
+                text = w.word.strip()
+                if text:
+                    words.append({"text": text, "start": w.start, "end": w.end})
+        return words
+    except IndexError:
+        # Bug conhecido do faster-whisper (find_alignment) quando uma frase tem pouca fala.
+        # Fallback: janelas de 4 s (clip_timestamps). Onde o alinhamento falha na janela,
+        # as palavras daquela janela ficam com tempo distribuído; o resto mantém o tempo real.
+        return _transcribe_windowed(model, audio, language)
+
+
+def _transcribe_windowed(model, audio: Path, language: str, win: float = 4.0) -> list[dict]:
+    dur = duration(audio)
+    words: list[dict] = []
+    t = 0.0
+    while t < dur:
+        end = min(t + win, dur)
+        try:
+            segs, _ = model.transcribe(str(audio), language=language, word_timestamps=True,
+                                       vad_filter=False, clip_timestamps=[t, end])
+            for seg in segs:
+                for w in seg.words or []:
+                    if w.word.strip():
+                        words.append({"text": w.word.strip(), "start": w.start, "end": w.end})
+        except IndexError:
+            segs, _ = model.transcribe(str(audio), language=language, word_timestamps=False,
+                                       vad_filter=False, clip_timestamps=[t, end])
+            for seg in segs:
+                toks = seg.text.split()
+                if not toks:
+                    continue
+                s0, s1 = seg.start, seg.end
+                if s1 - s0 < 0.05:  # segmento sem duração útil: usa a janela inteira
+                    s0, s1 = t, end
+                step = (s1 - s0) / len(toks)
+                for i, tok in enumerate(toks):
+                    words.append({"text": tok, "start": s0 + i * step, "end": s0 + (i + 1) * step})
+        t = end
     return words
 
 

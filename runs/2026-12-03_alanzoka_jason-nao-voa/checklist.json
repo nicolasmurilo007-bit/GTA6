@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-03_alanzoka_jason-nao-voa",
+  "veredito": "APROVADO",
+  "condicao": "item 6 (conteúdo sensível/autorização) em atencao: exige OK humano antes de publicar",
+  "autorizacao": "desconhecida",
+  "aviso": "Crédito na legenda NÃO é autorização do streamer. Gameplay do GTA 6 (Rockstar/Take-Two): uso não comercial é tolerado; monetização fica fora.",
+  "duracao_s": 30.0,
+  "itens": [
+    {
+      "item": "bloco de créditos",
+      "estado": "ok",
+      "detalhe": "'Créditos: @alanzoka (twitch.tv/alanzoka)' presente em descricao.md"
+    },
+    {
+      "item": "origem registrada",
+      "estado": "ok",
+      "detalhe": "link do clipe Twitch em descricao.md"
+    },
+    {
+      "item": "autorização do streamer",
+      "estado": "atencao",
+      "detalhe": "sem autorização registrada; precisa OK humano"
+    },
+    {
+      "item": "direitos do jogo",
+      "estado": "atencao",
+      "detalhe": "gameplay de GTA 6; uso não comercial tolerado"
+    }
+  ]
+}

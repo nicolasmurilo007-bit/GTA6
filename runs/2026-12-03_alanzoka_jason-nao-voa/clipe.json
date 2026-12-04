@@ -1,0 +1,53 @@
+{
+  "mode": "corte",
+  "language": "pt",
+  "background": "black",
+  "hook": "O Jason pegou o avião sem saber voar...",
+  "hook_seconds": 3.5,
+  "hook_y": 700,
+  "caption_y": 1000,
+  "subs_y": 1180,
+  "emphasis": [
+    "Jason",
+    "avião",
+    "voa"
+  ],
+  "sources": {
+    "live": "clip.mp4"
+  },
+  "stack": [
+    {
+      "crop": [
+        1985,
+        648,
+        556,
+        344
+      ],
+      "h": 668,
+      "zoom": true
+    },
+    {
+      "crop": [
+        640,
+        0,
+        1080,
+        1170
+      ],
+      "h": 1252,
+      "zoom": true
+    }
+  ],
+  "segments": [
+    {
+      "src": "live",
+      "start": 0.0,
+      "end": 30.0
+    }
+  ],
+  "words_from": "../contexto.json",
+  "sfx": [],
+  "zooms": [],
+  "freezes": [],
+  "annotations": [],
+  "text": "Onde ele é bobo! Cadê ele? Ele subiu no avião. Jason, não é aí que voa. É claro, é claro que tem que ficar à sua esquerda O que você está fazendo, Luke? Diesel! Percebeu! Jason, não é assim que voa no avião! Jason! Tchau!"
+}
