@@ -1,0 +1,172 @@
+{
+  "id": "2026-12-04_cellbit_centro-artes-vice-city",
+  "streamer": "cellbit",
+  "fonte": "https://www.twitch.tv/cellbit/clip/SavoryCarefulMeatloafAMPTropPunch-s_Mrtla82ZyJDvt6",
+  "duracao_s": 26.57,
+  "recorte": null,
+  "volume": {
+    "lufs": -31.2,
+    "true_peak_db": -8.1
+  },
+  "texto": "Cadê o metrô? Como é que vai pro metrô? Por que o metrô tá subindo? Galera?",
+  "palavras": [
+    {
+      "text": "Cadê",
+      "start": 0.0,
+      "end": 0.62
+    },
+    {
+      "text": "o",
+      "start": 0.62,
+      "end": 0.74
+    },
+    {
+      "text": "metrô?",
+      "start": 0.74,
+      "end": 1.24
+    },
+    {
+      "text": "Como",
+      "start": 2.56,
+      "end": 2.66
+    },
+    {
+      "text": "é",
+      "start": 2.66,
+      "end": 2.74
+    },
+    {
+      "text": "que",
+      "start": 2.74,
+      "end": 2.78
+    },
+    {
+      "text": "vai",
+      "start": 2.78,
+      "end": 2.88
+    },
+    {
+      "text": "pro",
+      "start": 2.88,
+      "end": 3.0
+    },
+    {
+      "text": "metrô?",
+      "start": 3.0,
+      "end": 4.4
+    },
+    {
+      "text": "Por",
+      "start": 6.66,
+      "end": 6.76
+    },
+    {
+      "text": "que",
+      "start": 6.76,
+      "end": 6.78
+    },
+    {
+      "text": "o",
+      "start": 6.78,
+      "end": 6.88
+    },
+    {
+      "text": "metrô",
+      "start": 6.88,
+      "end": 7.06
+    },
+    {
+      "text": "tá",
+      "start": 7.06,
+      "end": 7.2
+    },
+    {
+      "text": "subindo?",
+      "start": 7.2,
+      "end": 8.0
+    },
+    {
+      "text": "Galera?",
+      "start": 10.68,
+      "end": 11.0
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "score": 0.91,
+      "x": 69,
+      "y": 758,
+      "w": 40,
+      "h": 60,
+      "cx": 89,
+      "cy": 788
+    },
+    {
+      "t": 4.5,
+      "score": 0.91,
+      "x": 72,
+      "y": 757,
+      "w": 40,
+      "h": 61,
+      "cx": 92,
+      "cy": 787
+    },
+    {
+      "t": 8.5,
+      "score": 0.91,
+      "x": 70,
+      "y": 757,
+      "w": 40,
+      "h": 61,
+      "cx": 90,
+      "cy": 788
+    },
+    {
+      "t": 12.5,
+      "score": 0.92,
+      "x": 125,
+      "y": 755,
+      "w": 41,
+      "h": 51,
+      "cx": 146,
+      "cy": 780
+    },
+    {
+      "t": 16.5,
+      "score": 0.9,
+      "x": 72,
+      "y": 758,
+      "w": 40,
+      "h": 62,
+      "cx": 92,
+      "cy": 789
+    },
+    {
+      "t": 20.5,
+      "score": 0.89,
+      "x": 71,
+      "y": 759,
+      "w": 40,
+      "h": 60,
+      "cx": 91,
+      "cy": 789
+    },
+    {
+      "t": 24.5,
+      "score": 0.9,
+      "x": 71,
+      "y": 760,
+      "w": 40,
+      "h": 59,
+      "cx": 91,
+      "cy": 789
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @cellbit (twitch.tv/cellbit)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}

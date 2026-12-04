@@ -1,0 +1,132 @@
+{
+ "mode": "corte",
+ "language": "pt",
+ "background": "black",
+ "hook": "Cellbit procurou o metrô de GTA 6... e ele tá SUBINDO?",
+ "hook_seconds": 3.5,
+ "hook_y": 700,
+ "caption_y": 1000,
+ "subs_y": 1180,
+ "emphasis": [
+  "metrô"
+ ],
+ "sources": {
+  "live": "clip.mp4"
+ },
+ "stack": [
+  {
+   "crop": [
+    0,
+    117,
+    456,
+    256
+   ],
+   "h": 760,
+   "zoom": true
+  },
+  {
+   "crop": [
+    456,
+    0,
+    1008,
+    926
+   ],
+   "h": 1160,
+   "zoom": true
+  }
+ ],
+ "segments": [
+  {
+   "src": "live",
+   "start": 0.0,
+   "end": 26.57
+  }
+ ],
+ "words_mode": "manual",
+ "words_manual": [
+  {
+   "text": "Cadê",
+   "start": 0.0,
+   "end": 0.62
+  },
+  {
+   "text": "o",
+   "start": 0.62,
+   "end": 0.74
+  },
+  {
+   "text": "metrô?",
+   "start": 0.74,
+   "end": 1.24
+  },
+  {
+   "text": "Como",
+   "start": 2.56,
+   "end": 2.66
+  },
+  {
+   "text": "é",
+   "start": 2.66,
+   "end": 2.74
+  },
+  {
+   "text": "que",
+   "start": 2.74,
+   "end": 2.78
+  },
+  {
+   "text": "vai",
+   "start": 2.78,
+   "end": 2.88
+  },
+  {
+   "text": "pro",
+   "start": 2.88,
+   "end": 3.0
+  },
+  {
+   "text": "metrô?",
+   "start": 3.0,
+   "end": 4.4
+  },
+  {
+   "text": "Por",
+   "start": 6.66,
+   "end": 6.76
+  },
+  {
+   "text": "que",
+   "start": 6.76,
+   "end": 6.78
+  },
+  {
+   "text": "o",
+   "start": 6.78,
+   "end": 6.88
+  },
+  {
+   "text": "metrô",
+   "start": 6.88,
+   "end": 7.06
+  },
+  {
+   "text": "tá",
+   "start": 7.06,
+   "end": 7.2
+  },
+  {
+   "text": "subindo?",
+   "start": 7.2,
+   "end": 8.0
+  },
+  {
+   "text": "Galera...",
+   "start": 15.68,
+   "end": 16.0
+  }
+ ],
+ "sfx": [],
+ "zooms": [],
+ "freezes": [],
+ "annotations": []
+}
