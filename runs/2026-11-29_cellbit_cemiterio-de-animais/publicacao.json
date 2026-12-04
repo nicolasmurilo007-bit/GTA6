@@ -1,0 +1,8 @@
+{
+  "status": "nao_postado",
+  "motivo": "QA REPROVADO: volume -17,0 LUFS (faixa -15 a -13). A fonte tem -25,5 LUFS com pico alto; o alimiter segura o ganho. Pre-ganho testado (8 e 14 dB) sem efeito. Título, descrição e capa não foram produzidos porque o clipe não passou na checagem.",
+  "fonte": "https://www.twitch.tv/cellbit/clip/YummyDifferentHabaneroFutureMan-7Cyadhxn-wzwuTmT",
+  "streamer": "cellbit",
+  "credito": "Créditos: @cellbit (twitch.tv/cellbit)",
+  "decisao_pendente": "Aprovar a publicação manual, ajustar o áudio na fonte, ou descartar o clipe"
+}

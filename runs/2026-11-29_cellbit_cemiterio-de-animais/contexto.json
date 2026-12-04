@@ -1,0 +1,392 @@
+{
+  "id": "2026-11-29_cellbit_cemiterio-de-animais",
+  "streamer": "cellbit",
+  "fonte": "https://www.twitch.tv/cellbit/clip/YummyDifferentHabaneroFutureMan-7Cyadhxn-wzwuTmT",
+  "duracao_s": 21.17,
+  "recorte": null,
+  "volume": {
+    "lufs": -25.5,
+    "true_peak_db": -3.5
+  },
+  "texto": "Você sabe o que? Perceba isso. Meu corpo está salvando energia porque eu vou trabalhar mais tarde. Vamos lá. Você sabe o porquê que eu fiz isso? Encontrei alguns Panthers, você pode continuar a próxima vez. Sim, sim, você ficou sorte. Provavelmente 30 % de caveman não me contou. Tudo bem. Boa corrida, mano. Sim, eu fui fácil com você, então você...",
+  "palavras": [
+    {
+      "text": "Você",
+      "start": 0.0,
+      "end": 0.72
+    },
+    {
+      "text": "sabe",
+      "start": 0.72,
+      "end": 1.06
+    },
+    {
+      "text": "o",
+      "start": 1.06,
+      "end": 1.44
+    },
+    {
+      "text": "que?",
+      "start": 1.44,
+      "end": 1.44
+    },
+    {
+      "text": "Perceba",
+      "start": 2.02,
+      "end": 2.46
+    },
+    {
+      "text": "isso.",
+      "start": 2.46,
+      "end": 2.8
+    },
+    {
+      "text": "Meu",
+      "start": 4.18,
+      "end": 4.54
+    },
+    {
+      "text": "corpo",
+      "start": 4.54,
+      "end": 4.74
+    },
+    {
+      "text": "está",
+      "start": 4.74,
+      "end": 4.86
+    },
+    {
+      "text": "salvando",
+      "start": 4.86,
+      "end": 5.12
+    },
+    {
+      "text": "energia",
+      "start": 5.12,
+      "end": 5.34
+    },
+    {
+      "text": "porque",
+      "start": 5.34,
+      "end": 5.52
+    },
+    {
+      "text": "eu",
+      "start": 5.52,
+      "end": 5.66
+    },
+    {
+      "text": "vou",
+      "start": 5.66,
+      "end": 5.82
+    },
+    {
+      "text": "trabalhar",
+      "start": 5.82,
+      "end": 6.18
+    },
+    {
+      "text": "mais",
+      "start": 6.18,
+      "end": 6.54
+    },
+    {
+      "text": "tarde.",
+      "start": 6.54,
+      "end": 6.54
+    },
+    {
+      "text": "Vamos",
+      "start": 6.82,
+      "end": 7.16
+    },
+    {
+      "text": "lá.",
+      "start": 7.16,
+      "end": 7.66
+    },
+    {
+      "text": "Você",
+      "start": 8.1,
+      "end": 8.24
+    },
+    {
+      "text": "sabe",
+      "start": 8.24,
+      "end": 8.36
+    },
+    {
+      "text": "o",
+      "start": 8.36,
+      "end": 8.36
+    },
+    {
+      "text": "porquê",
+      "start": 8.36,
+      "end": 8.56
+    },
+    {
+      "text": "que",
+      "start": 8.56,
+      "end": 8.56
+    },
+    {
+      "text": "eu",
+      "start": 8.56,
+      "end": 8.66
+    },
+    {
+      "text": "fiz",
+      "start": 8.66,
+      "end": 8.68
+    },
+    {
+      "text": "isso?",
+      "start": 8.68,
+      "end": 8.68
+    },
+    {
+      "text": "Encontrei",
+      "start": 8.68,
+      "end": 8.86
+    },
+    {
+      "text": "alguns",
+      "start": 8.86,
+      "end": 9.0
+    },
+    {
+      "text": "Panthers,",
+      "start": 9.0,
+      "end": 9.64
+    },
+    {
+      "text": "você",
+      "start": 9.74,
+      "end": 9.84
+    },
+    {
+      "text": "pode",
+      "start": 9.84,
+      "end": 10.02
+    },
+    {
+      "text": "continuar",
+      "start": 10.02,
+      "end": 10.46
+    },
+    {
+      "text": "a",
+      "start": 10.46,
+      "end": 10.76
+    },
+    {
+      "text": "próxima",
+      "start": 10.76,
+      "end": 10.76
+    },
+    {
+      "text": "vez.",
+      "start": 10.76,
+      "end": 10.96
+    },
+    {
+      "text": "Sim,",
+      "start": 11.7,
+      "end": 12.18
+    },
+    {
+      "text": "sim,",
+      "start": 12.2,
+      "end": 12.34
+    },
+    {
+      "text": "você",
+      "start": 12.34,
+      "end": 12.5
+    },
+    {
+      "text": "ficou",
+      "start": 12.5,
+      "end": 12.64
+    },
+    {
+      "text": "sorte.",
+      "start": 12.64,
+      "end": 12.94
+    },
+    {
+      "text": "Provavelmente",
+      "start": 13.38,
+      "end": 13.8
+    },
+    {
+      "text": "30",
+      "start": 13.8,
+      "end": 14.04
+    },
+    {
+      "text": "%",
+      "start": 14.04,
+      "end": 14.4
+    },
+    {
+      "text": "de",
+      "start": 14.4,
+      "end": 14.66
+    },
+    {
+      "text": "caveman",
+      "start": 14.66,
+      "end": 14.86
+    },
+    {
+      "text": "não",
+      "start": 14.86,
+      "end": 15.14
+    },
+    {
+      "text": "me",
+      "start": 15.14,
+      "end": 15.56
+    },
+    {
+      "text": "contou.",
+      "start": 15.56,
+      "end": 15.56
+    },
+    {
+      "text": "Tudo",
+      "start": 17.32,
+      "end": 17.7
+    },
+    {
+      "text": "bem.",
+      "start": 17.7,
+      "end": 17.94
+    },
+    {
+      "text": "Boa",
+      "start": 18.1,
+      "end": 18.24
+    },
+    {
+      "text": "corrida,",
+      "start": 18.24,
+      "end": 18.52
+    },
+    {
+      "text": "mano.",
+      "start": 18.58,
+      "end": 18.7
+    },
+    {
+      "text": "Sim,",
+      "start": 19.46,
+      "end": 19.7
+    },
+    {
+      "text": "eu",
+      "start": 19.72,
+      "end": 20.0
+    },
+    {
+      "text": "fui",
+      "start": 20.0,
+      "end": 20.16
+    },
+    {
+      "text": "fácil",
+      "start": 20.16,
+      "end": 20.54
+    },
+    {
+      "text": "com",
+      "start": 20.54,
+      "end": 20.66
+    },
+    {
+      "text": "você,",
+      "start": 20.66,
+      "end": 20.86
+    },
+    {
+      "text": "então",
+      "start": 20.86,
+      "end": 21.02
+    },
+    {
+      "text": "você...",
+      "start": 21.02,
+      "end": 21.12
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "score": 0.92,
+      "x": 90,
+      "y": 762,
+      "w": 36,
+      "h": 52,
+      "cx": 108,
+      "cy": 788
+    },
+    {
+      "t": 4.5,
+      "score": 0.92,
+      "x": 91,
+      "y": 760,
+      "w": 36,
+      "h": 55,
+      "cx": 108,
+      "cy": 787
+    },
+    {
+      "t": 8.5,
+      "score": 0.62,
+      "x": 287,
+      "y": 664,
+      "w": 64,
+      "h": 91,
+      "cx": 319,
+      "cy": 709
+    },
+    {
+      "t": 12.5,
+      "score": 0.92,
+      "x": 103,
+      "y": 756,
+      "w": 30,
+      "h": 42,
+      "cx": 119,
+      "cy": 777
+    },
+    {
+      "t": 16.5,
+      "score": 0.92,
+      "x": 92,
+      "y": 754,
+      "w": 31,
+      "h": 42,
+      "cx": 107,
+      "cy": 775
+    },
+    {
+      "t": 20.5,
+      "score": 0.89,
+      "x": 104,
+      "y": 758,
+      "w": 33,
+      "h": 45,
+      "cx": 120,
+      "cy": 780
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @cellbit (twitch.tv/cellbit)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}
