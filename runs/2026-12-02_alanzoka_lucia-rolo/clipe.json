@@ -1,0 +1,39 @@
+{
+  "mode": "corte",
+  "language": "pt",
+  "background": "black",
+  "hook": "A Lúcia tomou um carro na cara...",
+  "hook_seconds": 3.5,
+  "hook_y": 700,
+  "caption_y": 1000,
+  "subs_y": 1180,
+  "emphasis": ["errou", "acertei", "arregaçada", "carro"],
+  "sources": {
+    "live": "clip.mp4"
+  },
+  "stack": [
+    {
+      "crop": [1976, 640, 570, 430],
+      "h": 668,
+      "zoom": false
+    },
+    {
+      "crop": [600, 80, 895, 1040],
+      "h": 1252,
+      "zoom": true
+    }
+  ],
+  "segments": [
+    {
+      "src": "live",
+      "start": 0.0,
+      "end": 22.33
+    }
+  ],
+  "words_from": "../contexto.json",
+  "sfx": [],
+  "zooms": [],
+  "freezes": [],
+  "annotations": [],
+  "subs": []
+}
