@@ -1,0 +1,28 @@
+{
+  "video": "runs/2026-11-30_alanzoka_sai-voando-ponte/final.mp4",
+  "duracao": 26.5,
+  "palavras_legenda": 17,
+  "palavras_ouvidas": 29,
+  "problemas": [],
+  "sfx": [
+    {
+      "tipo": "sfx_info",
+      "t": 16.8,
+      "detalhe": "swish | -10.5 dB em relação à fala (fala ali)"
+    },
+    {
+      "tipo": "sfx_info",
+      "t": 18.4,
+      "detalhe": "thud | -6.5 dB em relação à fala (média da fala; sem fala ali)"
+    },
+    {
+      "tipo": "sfx_info",
+      "t": 19.9,
+      "detalhe": "alert | -6.6 dB em relação à fala (média da fala; sem fala ali)"
+    }
+  ],
+  "folhas": {
+    "efeitos": "runs/2026-11-30_alanzoka_sai-voando-ponte/auditoria/folha_efeitos.png",
+    "geral": "runs/2026-11-30_alanzoka_sai-voando-ponte/auditoria/folha_geral.png"
+  }
+}

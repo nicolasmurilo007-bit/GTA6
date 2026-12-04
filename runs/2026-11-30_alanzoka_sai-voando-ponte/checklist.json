@@ -1,0 +1,24 @@
+{
+  "id": "2026-11-30_alanzoka_sai-voando-ponte",
+  "veredito": "APROVADO",
+  "condicao": "item 6 (conteúdo sensível: 'se fodeu') em atencao: exige OK humano antes de publicar. Sugestão: título B ou C (sem palavrão) e não usar 'se fodeu' como título.",
+  "precisa_aprovacao_humana": true,
+  "autorizacao": "desconhecida",
+  "aviso": "Crédito na legenda NÃO é autorização do streamer. Nenhuma autorização por escrito registrada em nenhum arquivo do run. Risco assumido pelo usuário (18/11/2026); não bloqueia, mas o streamer ou a Take-Two podem pedir remoção.",
+  "monetizacao": "não (decisão do usuário)",
+  "duracao_s": 26.5,
+  "itens": [
+    {"item": "bloco de créditos", "estado": "ok", "detalhe": "'Créditos: @alanzoka (twitch.tv/alanzoka)' presente e idêntico ao padrão no bloco 'Texto para publicar' de descricao.md e em clipe.json (bloco_de_creditos)."},
+    {"item": "fonte correta", "estado": "ok", "detalhe": "Fonte https://www.twitch.tv/alanzoka/clip/BigSuaveChickpeaMau5-2ncZ2I0w3tXdPNRz é de clipe do canal do Alanzoka e bate com contexto.json e clipe.json."},
+    {"item": "origem registrada (link, data, minuto)", "estado": "atencao", "detalhe": "Link do clipe presente, então a origem existe e não bloqueia. Faltam a data de criação do clipe e o minuto de origem no VOD/live (contexto.json não registra). Preencher antes de postar se possível. Clipe usado de 0 a 26,5 s do original."},
+    {"item": "rótulo de IA", "estado": "ok", "detalhe": "Sem voz sintética: as falas são do áudio original do Alan (speech_manual) e os efeitos são SFX curtos (CC0). Rótulo não é obrigatório pela regra, mas está ligado no envio por decisão do usuário: YouTube 'conteúdo alterado ou sintético' = Sim."},
+    {"item": "sem monetização/afiliado/patrocínio/venda", "estado": "ok", "detalhe": "Nada em descricao.md, titulo.md, capa ou clipe.json. Uso não comercial (política Take-Two)."},
+    {"item": "música com direitos (máx. 1 min)", "estado": "ok", "detalhe": "Há música de rádio do jogo (o Alan cita 'Dreamgirls' e 'a letra da música', ~10 a 17 s). Duração total do vídeo é 26,5 s, abaixo de 1 min."},
+    {"item": "logos de outras plataformas na imagem", "estado": "ok", "detalhe": "Capa (capa.png) revisada: sem logo de plataforma; só a webcam (estantes sem marca legível) e o texto do título. Quadros do vídeo não foram revisados um a um nesta checagem."},
+    {"item": "conteúdo sensível (xingamento, discriminação, menores, política)", "estado": "atencao", "detalhe": "Palavrão forte 'se fodeu' no gancho de descricao.md, no título A (titulo.md) e no texto grande da capa; 'foda' nas falas do Alan. Violência de jogo leve (personagem voa da ponte). Sem discriminação, menores ou política. Exige OK humano."},
+    {"item": "voz de terceiro", "estado": "atencao", "detalhe": "As falas de 0 a 7,5 s (legendas 'Tá, beleza...' e 'Olha, tenho que ir...') parecem de outra pessoa (ligação ou chat de voz), não do Alan. Confirmar quem fala. Se for terceiro, não identificar essa pessoa na publicação."},
+    {"item": "nota interna no texto de publicação", "estado": "atencao", "detalhe": "descricao.md contém '[NOTA INTERNA, não publicar]' no mesmo arquivo. Publicar só o bloco 'Texto para publicar' (linhas 3 a 7), nunca o arquivo inteiro."},
+    {"item": "duração (registro)", "estado": "ok", "detalhe": "26,5 s. Só registro: sem monetização, o mínimo de 1 min do TikTok Creator Rewards não se aplica."},
+    {"item": "diversidade (série)", "estado": "ok", "detalhe": "Título e gancho diferentes de 2026-11-18_alanzoka_que-isso-rockstar, 2026-11-20_alanzoka_primeiro-roubo e 2026-11-21_cellbit_pe-grande-sapo. Layout 'stack' é igual ao do primeiro-roubo: variar se a série crescer."}
+  ]
+}

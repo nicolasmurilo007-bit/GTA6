@@ -1,0 +1,193 @@
+{
+  "id": "2026-11-30_alanzoka_sai-voando-ponte",
+  "streamer": "alanzoka",
+  "fonte": "https://www.twitch.tv/alanzoka/clip/BigSuaveChickpeaMau5-2ncZ2I0w3tXdPNRz",
+  "duracao_s": 33.73,
+  "recorte": [
+    80,
+    240,
+    1668,
+    944
+  ],
+  "volume": {
+    "lufs": -18.9,
+    "true_peak_db": -0.6
+  },
+  "texto": "Sim, certo, tudo bem. Certo, mano, escuta, eu tenho que atirar. Tenha cuidado lá fora. O cara sai voando e cai da ponte, velho, fala sério.",
+  "palavras": [
+    {
+      "text": "Sim,",
+      "start": 1.6800000000000002,
+      "end": 2.08
+    },
+    {
+      "text": "certo,",
+      "start": 2.08,
+      "end": 2.48
+    },
+    {
+      "text": "tudo",
+      "start": 2.56,
+      "end": 2.7
+    },
+    {
+      "text": "bem.",
+      "start": 2.7,
+      "end": 2.78
+    },
+    {
+      "text": "Certo,",
+      "start": 2.92,
+      "end": 3.16
+    },
+    {
+      "text": "mano,",
+      "start": 3.36,
+      "end": 3.52
+    },
+    {
+      "text": "escuta,",
+      "start": 3.62,
+      "end": 3.88
+    },
+    {
+      "text": "eu",
+      "start": 4.12,
+      "end": 4.26
+    },
+    {
+      "text": "tenho",
+      "start": 4.26,
+      "end": 4.38
+    },
+    {
+      "text": "que",
+      "start": 4.38,
+      "end": 4.66
+    },
+    {
+      "text": "atirar.",
+      "start": 4.66,
+      "end": 4.86
+    },
+    {
+      "text": "Tenha",
+      "start": 5.16,
+      "end": 5.48
+    },
+    {
+      "text": "cuidado",
+      "start": 5.48,
+      "end": 5.64
+    },
+    {
+      "text": "lá",
+      "start": 5.64,
+      "end": 6.02
+    },
+    {
+      "text": "fora.",
+      "start": 6.02,
+      "end": 6.04
+    },
+    {
+      "text": "O",
+      "start": 30.060000000000002,
+      "end": 30.5
+    },
+    {
+      "text": "cara",
+      "start": 30.5,
+      "end": 30.88
+    },
+    {
+      "text": "sai",
+      "start": 30.88,
+      "end": 31.36
+    },
+    {
+      "text": "voando",
+      "start": 31.36,
+      "end": 31.74
+    },
+    {
+      "text": "e",
+      "start": 31.74,
+      "end": 31.9
+    },
+    {
+      "text": "cai",
+      "start": 31.9,
+      "end": 32.02
+    },
+    {
+      "text": "da",
+      "start": 32.02,
+      "end": 32.22
+    },
+    {
+      "text": "ponte,",
+      "start": 32.22,
+      "end": 32.74
+    },
+    {
+      "text": "velho,",
+      "start": 32.96,
+      "end": 33.06
+    },
+    {
+      "text": "fala",
+      "start": 33.18,
+      "end": 33.32
+    },
+    {
+      "text": "sério.",
+      "start": 33.32,
+      "end": 33.72
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 4.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 8.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 12.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 16.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 20.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 24.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 28.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 32.5,
+      "sem_rosto": true
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @alanzoka (twitch.tv/alanzoka)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}
