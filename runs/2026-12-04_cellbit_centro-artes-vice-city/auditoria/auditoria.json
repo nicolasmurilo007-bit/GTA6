@@ -1,0 +1,23 @@
+{
+  "video": "runs/2026-12-04_cellbit_centro-artes-vice-city/final.mp4",
+  "duracao": 26.64,
+  "palavras_legenda": 9,
+  "palavras_ouvidas": 16,
+  "problemas": [
+    {
+      "tipo": "legenda_rapida",
+      "t": 2.56,
+      "detalhe": "'COMO É QUE' 30 car/s"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 6.66,
+      "detalhe": "'POR QUE O' 30 car/s"
+    }
+  ],
+  "sfx": [],
+  "folhas": {
+    "efeitos": "runs/2026-12-04_cellbit_centro-artes-vice-city/auditoria/folha_efeitos.png",
+    "geral": "runs/2026-12-04_cellbit_centro-artes-vice-city/auditoria/folha_geral.png"
+  }
+}

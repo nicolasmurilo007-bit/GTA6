@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-04_cellbit_centro-artes-vice-city",
+ "veredito": "PRECISA_APROVACAO_HUMANA",
+ "autorizacao": "desconhecida",
+ "aviso": "Não há autorização registrada do Cellbit. A decisão de 18/11 cobre só o Alanzoka. Crédito na descrição NÃO é autorização.",
+ "duracao_s": 26.6,
+ "itens": [
+  {
+   "item": "bloco de créditos",
+   "estado": "ok",
+   "detalhe": "'Créditos: @cellbit (twitch.tv/cellbit)' no texto para publicar"
+  },
+  {
+   "item": "origem registrada",
+   "estado": "ok",
+   "detalhe": "https://www.twitch.tv/cellbit/clip/SavoryCarefulMeatloafAMPTropPunch-s_Mrtla82ZyJDvt6 (0-26,6 s)"
+  },
+  {
+   "item": "rótulo de IA",
+   "estado": "ok",
+   "detalhe": "sem voz sintética; rótulo de conteúdo alterado não exigido pela regra atual, mas sem narração de IA"
+  },
+  {
+   "item": "autorização do streamer",
+   "estado": "pede_aprovacao_humana",
+   "detalhe": "sem autorização por escrito do Cellbit; decisão do usuário cobre só o Alanzoka"
+  },
+  {
+   "item": "direitos da Take-Two/Rockstar",
+   "estado": "atencao",
+   "detalhe": "imagem do jogo; uso não comercial tolerado, sem monetização"
+  }
+ ]
+}
