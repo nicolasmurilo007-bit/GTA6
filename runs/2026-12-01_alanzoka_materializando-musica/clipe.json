@@ -1,0 +1,55 @@
+{
+  "mode": "corte",
+  "language": "pt",
+  "background": "black",
+  "hook": "Ele inventou uma música no GTA 6... e a letra se materializou?",
+  "hook_seconds": 3.5,
+  "emphasis": [
+    "materializei",
+    "música",
+    "why",
+    "good"
+  ],
+  "sources": {
+    "live": {
+      "path": "source/clip.mp4"
+    }
+  },
+  "segments": [
+    {
+      "src": "live",
+      "start": 0.0,
+      "end": 60.0
+    }
+  ],
+  "sfx": [],
+  "zooms": [],
+  "freezes": [],
+  "annotations": [],
+  "hook_y": 700,
+  "caption_y": 1000,
+  "subs_y": 1180,
+  "stack": [
+    {
+      "crop": [
+        1980,
+        646,
+        562,
+        330
+      ],
+      "h": 668,
+      "zoom": true
+    },
+    {
+      "crop": [
+        330,
+        0,
+        1650,
+        1320
+      ],
+      "h": 1252,
+      "zoom": true
+    }
+  ],
+  "words_from": "legendas_palavras.json"
+}

@@ -1,0 +1,11 @@
+{
+  "quando": "2026-12-01T13:35Z",
+  "via": "conector Upload-Post (MCP): create_media_upload -> PUT -> complete_media_upload -> upload_video (prévia, depois confirmed=true por autorização permanente da rotina)",
+  "perfil": "default",
+  "canal": "shorts gta6 (@shortsgta6-f3v)",
+  "streamer": "alanzoka",
+  "plataformas": {"youtube": {"url": "https://www.youtube.com/watch?v=cRhHOldCLU0", "privacidade": "public", "rotulo_ia": true, "infantil": false, "request_id": "cfa44b005ebd4cc69f7a78291e606f64"}},
+  "tiktok": "fora (não preparado)",
+  "gates": {"qa": "APROVADO", "auditoria_bloqueios": 0, "checklist": "APROVADO"},
+  "uso_upload_post": "5/10 no ciclo (reseta 2026-12-20)"
+}
