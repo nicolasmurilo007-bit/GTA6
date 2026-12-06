@@ -1,0 +1,39 @@
+{
+  "video": "runs/2026-12-06_cellbit_que-susto/final.mp4",
+  "duracao": 45.2,
+  "palavras_legenda": 26,
+  "palavras_ouvidas": 25,
+  "problemas": [
+    {
+      "tipo": "fala_sem_legenda",
+      "t": 0.08,
+      "detalhe": "'que'"
+    }
+  ],
+  "sfx": [
+    {
+      "tipo": "sfx_info",
+      "t": 0.05,
+      "detalhe": "swish | -9.6 dB em relação à fala (fala ali)"
+    },
+    {
+      "tipo": "sfx_info",
+      "t": 13.0,
+      "detalhe": "subdrop | -9.2 dB em relação à fala (fala ali)"
+    },
+    {
+      "tipo": "sfx_info",
+      "t": 19.0,
+      "detalhe": "thud | -9.5 dB em relação à fala (fala ali)"
+    },
+    {
+      "tipo": "sfx_info",
+      "t": 37.6,
+      "detalhe": "shimmer | -9.4 dB em relação à fala (fala ali)"
+    }
+  ],
+  "folhas": {
+    "efeitos": "runs/2026-12-06_cellbit_que-susto/auditoria/folha_efeitos.png",
+    "geral": "runs/2026-12-06_cellbit_que-susto/auditoria/folha_geral.png"
+  }
+}

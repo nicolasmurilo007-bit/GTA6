@@ -1,0 +1,243 @@
+{
+ "mode": "corte",
+ "language": "pt",
+ "background": "black",
+ "hook": "A vidente do GTA 6 apareceu do nada... e o Cellbit tomou um susto!",
+ "hook_seconds": 3.5,
+ "hook_y": 700,
+ "caption_y": 1000,
+ "subs_y": 1180,
+ "emphasis": [
+  "vidente",
+  "fantasmas",
+  "susto",
+  "isso"
+ ],
+ "sources": {
+  "live": "clip.mp4"
+ },
+ "stack": [
+  {
+   "crop": [
+    40,
+    115,
+    370,
+    260
+   ],
+   "h": 760,
+   "zoom": true
+  },
+  {
+   "crop": [
+    500,
+    60,
+    780,
+    838
+   ],
+   "h": 1160,
+   "zoom": true
+  }
+ ],
+ "segments": [
+  {
+   "src": "live",
+   "start": 0.0,
+   "end": 45.2
+  }
+ ],
+ "sfx": [
+  {
+   "name": "swish",
+   "t": 0.05
+  },
+  {
+   "name": "subdrop",
+   "t": 13.0
+  },
+  {
+   "name": "thud",
+   "t": 19.0
+  },
+  {
+   "name": "shimmer",
+   "t": 37.6
+  }
+ ],
+ "zooms": [
+  {
+   "t": 19.0,
+   "dur": 0.4,
+   "factor": 1.1
+  },
+  {
+   "t": 37.6,
+   "dur": 0.4,
+   "factor": 1.08
+  }
+ ],
+ "freezes": [],
+ "annotations": [],
+ "words_mode": "manual",
+ "words_manual": [
+  {
+   "text": "O que",
+   "start": 0.0,
+   "end": 0.95
+  },
+  {
+   "text": "é",
+   "start": 7.0,
+   "end": 7.3
+  },
+  {
+   "text": "isso?",
+   "start": 7.3,
+   "end": 7.95
+  },
+  {
+   "text": "Sua",
+   "start": 8.7,
+   "end": 8.9
+  },
+  {
+   "text": "mão!",
+   "start": 8.9,
+   "end": 9.45
+  },
+  {
+   "text": "Que",
+   "start": 9.6,
+   "end": 9.9
+  },
+  {
+   "text": "que",
+   "start": 9.9,
+   "end": 10.2
+  },
+  {
+   "text": "é",
+   "start": 10.2,
+   "end": 10.45
+  },
+  {
+   "text": "isso?",
+   "start": 10.45,
+   "end": 11.2
+  },
+  {
+   "text": "O",
+   "start": 12.4,
+   "end": 12.8
+  },
+  {
+   "text": "que",
+   "start": 12.8,
+   "end": 13.2
+  },
+  {
+   "text": "aconteceu,",
+   "start": 13.2,
+   "end": 14.5
+  },
+  {
+   "text": "irmão?",
+   "start": 14.5,
+   "end": 15.6
+  },
+  {
+   "text": "Alô?",
+   "start": 18.4,
+   "end": 19.3
+  },
+  {
+   "text": "O",
+   "start": 19.4,
+   "end": 19.6
+  },
+  {
+   "text": "que?",
+   "start": 19.6,
+   "end": 20.1
+  },
+  {
+   "text": "O",
+   "start": 20.2,
+   "end": 20.4
+  },
+  {
+   "text": "que",
+   "start": 20.4,
+   "end": 20.6
+  },
+  {
+   "text": "é",
+   "start": 20.6,
+   "end": 20.8
+  },
+  {
+   "text": "isso?",
+   "start": 20.8,
+   "end": 21.5
+  },
+  {
+   "text": "Tu",
+   "start": 21.6,
+   "end": 21.8
+  },
+  {
+   "text": "viu?",
+   "start": 21.8,
+   "end": 22.4
+  },
+  {
+   "text": "O",
+   "start": 26.5,
+   "end": 27.0
+  },
+  {
+   "text": "que?",
+   "start": 27.6,
+   "end": 28.4
+  },
+  {
+   "text": "O",
+   "start": 29.2,
+   "end": 29.5
+  },
+  {
+   "text": "que",
+   "start": 29.5,
+   "end": 29.7
+  },
+  {
+   "text": "é",
+   "start": 29.7,
+   "end": 29.9
+  },
+  {
+   "text": "isso?",
+   "start": 29.9,
+   "end": 30.4
+  },
+  {
+   "text": "O",
+   "start": 37.6,
+   "end": 37.9
+  },
+  {
+   "text": "duvino",
+   "start": 37.9,
+   "end": 38.6
+  },
+  {
+   "text": "de",
+   "start": 38.6,
+   "end": 38.8
+  },
+  {
+   "text": "fantasmas!",
+   "start": 38.8,
+   "end": 40.1
+  }
+ ]
+}

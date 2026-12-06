@@ -1,0 +1,277 @@
+{
+  "id": "2026-12-06_cellbit_que-susto",
+  "streamer": "cellbit",
+  "fonte": "https://www.twitch.tv/cellbit/clip/AliveSpotlessTeaStinkyCheese-N54crIZ9JjNh4INF",
+  "duracao_s": 45.2,
+  "recorte": null,
+  "volume": {
+    "lufs": -16.9,
+    "true_peak_db": -0.5
+  },
+  "texto": "O que é isso? Que que é isso? Que que é isso? Que que aconteceu, irmão? Alô? O que? O que é isso? O duvino de fantasmas!",
+  "palavras": [
+    {
+      "text": "O",
+      "start": 0.0,
+      "end": 0.04
+    },
+    {
+      "text": "que",
+      "start": 0.04,
+      "end": 7.14
+    },
+    {
+      "text": "é",
+      "start": 7.14,
+      "end": 7.14
+    },
+    {
+      "text": "isso?",
+      "start": 7.14,
+      "end": 8.2
+    },
+    {
+      "text": "Que",
+      "start": 8.72,
+      "end": 9.06
+    },
+    {
+      "text": "que",
+      "start": 9.06,
+      "end": 9.16
+    },
+    {
+      "text": "é",
+      "start": 9.16,
+      "end": 9.16
+    },
+    {
+      "text": "isso?",
+      "start": 9.16,
+      "end": 9.16
+    },
+    {
+      "text": "Que",
+      "start": 9.6,
+      "end": 9.8
+    },
+    {
+      "text": "que",
+      "start": 9.8,
+      "end": 9.88
+    },
+    {
+      "text": "é",
+      "start": 9.88,
+      "end": 9.88
+    },
+    {
+      "text": "isso?",
+      "start": 9.88,
+      "end": 10.18
+    },
+    {
+      "text": "Que",
+      "start": 13.56,
+      "end": 14.48
+    },
+    {
+      "text": "que",
+      "start": 14.48,
+      "end": 14.66
+    },
+    {
+      "text": "aconteceu,",
+      "start": 14.66,
+      "end": 15.14
+    },
+    {
+      "text": "irmão?",
+      "start": 15.36,
+      "end": 15.78
+    },
+    {
+      "text": "Alô?",
+      "start": 19.04,
+      "end": 19.96
+    },
+    {
+      "text": "O",
+      "start": 27.18,
+      "end": 28.1
+    },
+    {
+      "text": "que?",
+      "start": 28.1,
+      "end": 29.02
+    },
+    {
+      "text": "O",
+      "start": 29.22,
+      "end": 29.98
+    },
+    {
+      "text": "que",
+      "start": 29.98,
+      "end": 29.98
+    },
+    {
+      "text": "é",
+      "start": 29.98,
+      "end": 29.98
+    },
+    {
+      "text": "isso?",
+      "start": 29.98,
+      "end": 29.98
+    },
+    {
+      "text": "O",
+      "start": 37.58,
+      "end": 38.98
+    },
+    {
+      "text": "duvino",
+      "start": 38.98,
+      "end": 39.24
+    },
+    {
+      "text": "de",
+      "start": 39.24,
+      "end": 39.34
+    },
+    {
+      "text": "fantasmas!",
+      "start": 39.34,
+      "end": 40.06
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "score": 0.93,
+      "x": 63,
+      "y": 763,
+      "w": 42,
+      "h": 62,
+      "cx": 84,
+      "cy": 793
+    },
+    {
+      "t": 4.5,
+      "score": 0.92,
+      "x": 64,
+      "y": 764,
+      "w": 45,
+      "h": 62,
+      "cx": 86,
+      "cy": 795
+    },
+    {
+      "t": 8.5,
+      "score": 0.93,
+      "x": 70,
+      "y": 766,
+      "w": 46,
+      "h": 62,
+      "cx": 93,
+      "cy": 797
+    },
+    {
+      "t": 12.5,
+      "score": 0.93,
+      "x": 67,
+      "y": 769,
+      "w": 43,
+      "h": 56,
+      "cx": 88,
+      "cy": 797
+    },
+    {
+      "t": 16.5,
+      "score": 0.93,
+      "x": 71,
+      "y": 764,
+      "w": 48,
+      "h": 64,
+      "cx": 95,
+      "cy": 796
+    },
+    {
+      "t": 20.5,
+      "score": 0.93,
+      "x": 81,
+      "y": 766,
+      "w": 43,
+      "h": 63,
+      "cx": 102,
+      "cy": 797
+    },
+    {
+      "t": 24.5,
+      "score": 0.92,
+      "x": 103,
+      "y": 771,
+      "w": 35,
+      "h": 53,
+      "cx": 120,
+      "cy": 797
+    },
+    {
+      "t": 28.5,
+      "score": 0.93,
+      "x": 96,
+      "y": 770,
+      "w": 37,
+      "h": 53,
+      "cx": 115,
+      "cy": 797
+    },
+    {
+      "t": 32.5,
+      "score": 0.92,
+      "x": 80,
+      "y": 771,
+      "w": 42,
+      "h": 58,
+      "cx": 101,
+      "cy": 800
+    },
+    {
+      "t": 36.5,
+      "score": 0.92,
+      "x": 77,
+      "y": 776,
+      "w": 44,
+      "h": 62,
+      "cx": 99,
+      "cy": 807
+    },
+    {
+      "t": 40.5,
+      "score": 0.92,
+      "x": 72,
+      "y": 776,
+      "w": 43,
+      "h": 61,
+      "cx": 93,
+      "cy": 806
+    },
+    {
+      "t": 44.5,
+      "score": 0.93,
+      "x": 75,
+      "y": 780,
+      "w": 45,
+      "h": 60,
+      "cx": 97,
+      "cy": 810
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @cellbit (twitch.tv/cellbit)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}
