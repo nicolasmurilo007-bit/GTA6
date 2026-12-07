@@ -1,0 +1,12 @@
+{
+  "video": "runs/2026-12-07_cellbit_zero-batidas/final.mp4",
+  "duracao": 25.8,
+  "palavras_legenda": 10,
+  "palavras_ouvidas": 13,
+  "problemas": [],
+  "sfx": [],
+  "folhas": {
+    "efeitos": "runs/2026-12-07_cellbit_zero-batidas/auditoria/folha_efeitos.png",
+    "geral": "runs/2026-12-07_cellbit_zero-batidas/auditoria/folha_geral.png"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "id": "2026-12-07_cellbit_zero-batidas",
+  "streamer": "cellbit",
+  "fonte": "https://www.twitch.tv/cellbit/clip/FurryEnthusiasticTomatoBrokeBack-Cx9PFkr79Mha7Y2l",
+  "duracao_s": 25.8,
+  "recorte": null,
+  "volume": {
+    "lufs": -23.2,
+    "true_peak_db": -4.3
+  },
+  "texto": "Os mesmos carros, as mesmas pistas, um novo Cellbit. Zero batidas. Uma batida.",
+  "palavras": [
+    {
+      "text": "Os",
+      "start": 1.759999999999999,
+      "end": 2.76
+    },
+    {
+      "text": "mesmos",
+      "start": 2.76,
+      "end": 3.14
+    },
+    {
+      "text": "carros,",
+      "start": 3.14,
+      "end": 4.28
+    },
+    {
+      "text": "as",
+      "start": 4.84,
+      "end": 4.92
+    },
+    {
+      "text": "mesmas",
+      "start": 4.92,
+      "end": 5.26
+    },
+    {
+      "text": "pistas,",
+      "start": 5.26,
+      "end": 6.14
+    },
+    {
+      "text": "um",
+      "start": 6.46,
+      "end": 6.54
+    },
+    {
+      "text": "novo",
+      "start": 6.54,
+      "end": 6.7
+    },
+    {
+      "text": "Cellbit.",
+      "start": 6.7,
+      "end": 10.4
+    },
+    {
+      "text": "Zero",
+      "start": 20.76,
+      "end": 21.26
+    },
+    {
+      "text": "batidas.",
+      "start": 21.26,
+      "end": 22.18
+    },
+    {
+      "text": "Uma",
+      "start": 24.68,
+      "end": 24.86
+    },
+    {
+      "text": "batida.",
+      "start": 24.86,
+      "end": 25.3
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "score": 0.92,
+      "x": 43,
+      "y": 764,
+      "w": 41,
+      "h": 66,
+      "cx": 63,
+      "cy": 797
+    },
+    {
+      "t": 4.5,
+      "score": 0.92,
+      "x": 36,
+      "y": 765,
+      "w": 44,
+      "h": 63,
+      "cx": 58,
+      "cy": 796
+    },
+    {
+      "t": 8.5,
+      "score": 0.92,
+      "x": 37,
+      "y": 762,
+      "w": 43,
+      "h": 60,
+      "cx": 59,
+      "cy": 792
+    },
+    {
+      "t": 12.5,
+      "score": 0.92,
+      "x": 38,
+      "y": 763,
+      "w": 43,
+      "h": 62,
+      "cx": 59,
+      "cy": 794
+    },
+    {
+      "t": 16.5,
+      "score": 0.92,
+      "x": 43,
+      "y": 766,
+      "w": 41,
+      "h": 64,
+      "cx": 63,
+      "cy": 798
+    },
+    {
+      "t": 20.5,
+      "score": 0.92,
+      "x": 41,
+      "y": 765,
+      "w": 42,
+      "h": 64,
+      "cx": 62,
+      "cy": 797
+    },
+    {
+      "t": 24.5,
+      "score": 0.92,
+      "x": 36,
+      "y": 764,
+      "w": 46,
+      "h": 62,
+      "cx": 60,
+      "cy": 795
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @cellbit (twitch.tv/cellbit)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}
