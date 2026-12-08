@@ -1,0 +1,54 @@
+{
+  "video": "/home/user/GTA6/runs/2026-12-08_alanzoka_cai-no-golpe/final.mp4",
+  "duracao": 52.833333,
+  "palavras_legenda": 22,
+  "palavras_ouvidas": 33,
+  "problemas": [
+    {
+      "tipo": "legenda_texto",
+      "t": 3.96,
+      "detalhe": "escrito 'AH, QUAL' | ouvido 'Tá com o'"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 4.36,
+      "detalhe": "'É O BOTÃO' 30 car/s"
+    },
+    {
+      "tipo": "fala_sem_legenda",
+      "t": 23.12,
+      "detalhe": "'stage!'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 30.32,
+      "detalhe": "escrito 'AH!' | ouvido ''"
+    },
+    {
+      "tipo": "fala_sem_legenda",
+      "t": 31.62,
+      "detalhe": "'Ele'"
+    }
+  ],
+  "sfx": [
+    {
+      "tipo": "sfx_info",
+      "t": 0.05,
+      "detalhe": "swish | -6.6 dB em relação à fala (média da fala; sem fala ali)"
+    },
+    {
+      "tipo": "sfx_info",
+      "t": 15.5,
+      "detalhe": "alert | -6.6 dB em relação à fala (média da fala; sem fala ali)"
+    },
+    {
+      "tipo": "sfx_info",
+      "t": 27.9,
+      "detalhe": "buzzer | -6.2 dB em relação à fala (média da fala; sem fala ali)"
+    }
+  ],
+  "folhas": {
+    "efeitos": "/home/user/GTA6/runs/2026-12-08_alanzoka_cai-no-golpe/auditoria/folha_efeitos.png",
+    "geral": "/home/user/GTA6/runs/2026-12-08_alanzoka_cai-no-golpe/auditoria/folha_geral.png"
+  }
+}

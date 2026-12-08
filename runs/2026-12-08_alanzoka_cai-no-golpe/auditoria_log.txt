@@ -1,0 +1,4 @@
+# Auditoria final.mp4 (52.8s)
+
+Resumo: legenda_texto 2, legenda_rapida 1, fala_sem_legenda 2
+-> /home/user/GTA6/runs/2026-12-08_alanzoka_cai-no-golpe/auditoria/auditoria.md

@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-08_alanzoka_cai-no-golpe",
+  "veredito": "PENDENTE_APROVACAO_HUMANA",
+  "autorizacao": "desconhecida",
+  "aviso": "Crédito na legenda NÃO é autorização do streamer. Conteúdo de jogo da Take-Two/Rockstar: uso não comercial tolerado, sem monetização.",
+  "duracao_s": 52.8,
+  "itens": [
+    {"item": "bloco de créditos", "estado": "ok", "detalhe": "'Créditos: @alanzoka (twitch.tv/alanzoka)' no bloco 'Texto para publicar'"},
+    {"item": "origem registrada", "estado": "ok", "detalhe": "https://www.twitch.tv/alanzoka/clip/PiercingAuspiciousChowderHotPokket-zcwu_Ty2uAu4n5nR (clipe completo, 52,8 s)"},
+    {"item": "rótulo de IA", "estado": "ok", "detalhe": "sem voz sintética; rótulo ligado no envio por decisão do usuário"},
+    {"item": "sem monetização/afiliado/patrocínio", "estado": "ok", "detalhe": "nada"},
+    {"item": "música e logos", "estado": "ok", "detalhe": "sem música; só SFX curtos; widgets do chat e 'último sub' fora do recorte"},
+    {"item": "conteúdo sensível", "estado": "atencao", "detalhe": "palavrões no áudio do jogo e do streamer ('porra', 'filhas da puta', 'caralho'); legenda abranda (p*rra, c*ralho), áudio não. Sem sangue; sem conteúdo sugestivo como assunto. Precisa de OK do usuário (mesma regra do clipe 20/11)."},
+    {"item": "auditoria/qualidade", "estado": "atencao", "detalhe": "auditoria acusa fala_sem_legenda (2) pelo ASR do áudio final; legendas batem com a transcrição (ver auditoria_log.txt). Precisa de conferência humana."}
+  ]
+}
