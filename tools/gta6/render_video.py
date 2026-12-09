@@ -501,10 +501,10 @@ def render(cfg: dict, workdir: Path, out: Path, whisper_model: str) -> None:
         # voz original do streamer: volume cheio, só normaliza
         base = "".join(f"[a{i}]" for i in range(n)) + f"concat=n={n}:v=0:a=1"
         if sfx_track:
-            amix = base + f"[orig];[orig][{len(src_names)}:a]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-12.8:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.8:level=disabled:attack=2:release=40[a]"
+            amix = base + f"[orig];[orig][{len(src_names)}:a]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-12.8:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.78:level=disabled:attack=2:release=40[a]"
             extra_inputs = ["-i", str(sfx_track)]
         else:
-            amix = base + ",loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.8:level=disabled:attack=2:release=40[a]"
+            amix = base + ",loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.78:level=disabled:attack=2:release=40[a]"
             extra_inputs = []
         graph = ";".join(vparts + aparts + [vconcat, amix])
     else:
@@ -514,7 +514,7 @@ def render(cfg: dict, workdir: Path, out: Path, whisper_model: str) -> None:
             f"[{nar_idx}:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,apad,atrim=end={total:.3f},asplit=2[nsc][nmix];"
             "[game][nsc]sidechaincompress=threshold=0.012:ratio=10:attack=15:release=400:makeup=1[duck];"
             "[duck][nmix]amix=inputs=2:normalize=0:duration=first[m];"
-            + (f"[m][{nar_idx + 1}:a]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.8:level=disabled:attack=2:release=40[a]" if sfx_track else "[m]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.8:level=disabled:attack=2:release=40[a]")
+            + (f"[m][{nar_idx + 1}:a]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.78:level=disabled:attack=2:release=40[a]" if sfx_track else "[m]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.78:level=disabled:attack=2:release=40[a]")
         )
         graph = ";".join(vparts + aparts + [vconcat, aconcat, mix])
         extra_inputs = ["-i", str(narr)] + (["-i", str(sfx_track)] if sfx_track else [])

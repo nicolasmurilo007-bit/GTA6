@@ -1,0 +1,58 @@
+{
+  "mode": "corte",
+  "language": "pt",
+  "background": "black",
+  "hook": "Esse trem não estava no plano do Alan",
+  "hook_seconds": 3.5,
+  "hook_y": 700,
+  "caption_y": 1000,
+  "subs_y": 1180,
+  "emphasis": [
+    "trem",
+    "carro",
+    "situação"
+  ],
+  "words_from": "../contexto.json",
+  "sources": {
+    "live": "clip.mp4"
+  },
+  "stack": [
+    {
+      "crop": [
+        1980,
+        648,
+        560,
+        350
+      ],
+      "h": 668,
+      "zoom": true
+    },
+    {
+      "crop": [
+        740,
+        80,
+        1080,
+        1200
+      ],
+      "h": 1252,
+      "zoom": true
+    }
+  ],
+  "segments": [
+    {
+      "src": "live",
+      "start": 0.0,
+      "end": 24.5
+    }
+  ],
+  "sfx": [
+    {
+      "name": "swish",
+      "t": 0.05
+    }
+  ],
+  "zooms": [],
+  "freezes": [],
+  "annotations": [],
+  "subs": []
+}
