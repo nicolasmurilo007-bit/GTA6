@@ -1,0 +1,322 @@
+{
+  "mode": "corte",
+  "language": "pt",
+  "hook": "O Alan bugou o GTA 6 e não entendeu nada",
+  "hook_seconds": 3.5,
+  "hook_y": 700,
+  "caption_y": 1000,
+  "emphasis": [
+    "bugou",
+    "cura",
+    "guindaste",
+    "render",
+    "helicóptero"
+  ],
+  "words_from": "../contexto.json",
+  "sources": {
+    "live": "clip.mp4"
+  },
+  "segments": [
+    {
+      "src": "live",
+      "start": 0.0,
+      "end": 57.5
+    }
+  ],
+  "sfx": [
+    {
+      "name": "alert",
+      "t": 18.3
+    },
+    {
+      "name": "pop",
+      "t": 23.0
+    },
+    {
+      "name": "thud",
+      "t": 50.3
+    }
+  ],
+  "zooms": [
+    {
+      "t": 18.3,
+      "dur": 0.4,
+      "factor": 1.08
+    },
+    {
+      "t": 50.3,
+      "dur": 0.4,
+      "factor": 1.1
+    }
+  ],
+  "freezes": [],
+  "annotations": [],
+  "subs": [],
+  "words_mode": "manual",
+  "words_manual": [
+    {
+      "text": "Por",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "text": "que",
+      "start": 0.4,
+      "end": 0.5
+    },
+    {
+      "text": "que",
+      "start": 0.5,
+      "end": 0.62
+    },
+    {
+      "text": "não",
+      "start": 0.62,
+      "end": 0.74
+    },
+    {
+      "text": "contou?",
+      "start": 0.74,
+      "end": 1.3
+    },
+    {
+      "text": "Ué!",
+      "start": 18.4,
+      "end": 18.88
+    },
+    {
+      "text": "Meu",
+      "start": 19.48,
+      "end": 19.62
+    },
+    {
+      "text": "Deus!",
+      "start": 19.62,
+      "end": 19.92
+    },
+    {
+      "text": "MEU",
+      "start": 20.9,
+      "end": 21.1
+    },
+    {
+      "text": "DEUS!",
+      "start": 21.1,
+      "end": 21.68
+    },
+    {
+      "text": "Mano!",
+      "start": 23.1,
+      "end": 23.58
+    },
+    {
+      "text": "O",
+      "start": 23.9,
+      "end": 24.0
+    },
+    {
+      "text": "que",
+      "start": 24.0,
+      "end": 24.1
+    },
+    {
+      "text": "aconteceu?",
+      "start": 24.1,
+      "end": 24.66
+    },
+    {
+      "text": "Bugou",
+      "start": 24.96,
+      "end": 25.28
+    },
+    {
+      "text": "o",
+      "start": 25.28,
+      "end": 25.44
+    },
+    {
+      "text": "jogo,",
+      "start": 25.44,
+      "end": 25.74
+    },
+    {
+      "text": "mano!",
+      "start": 25.76,
+      "end": 26.34
+    },
+    {
+      "text": "Uma",
+      "start": 27.24,
+      "end": 27.4
+    },
+    {
+      "text": "cura!",
+      "start": 27.4,
+      "end": 28.0
+    },
+    {
+      "text": "Ainda",
+      "start": 28.0,
+      "end": 28.16
+    },
+    {
+      "text": "bem",
+      "start": 28.16,
+      "end": 28.28
+    },
+    {
+      "text": "que",
+      "start": 28.28,
+      "end": 28.36
+    },
+    {
+      "text": "eu",
+      "start": 28.36,
+      "end": 28.46
+    },
+    {
+      "text": "tenho",
+      "start": 28.46,
+      "end": 28.56
+    },
+    {
+      "text": "outro",
+      "start": 28.56,
+      "end": 28.7
+    },
+    {
+      "text": "helicóptero.",
+      "start": 28.72,
+      "end": 29.46
+    },
+    {
+      "text": "Mano!",
+      "start": 34.32,
+      "end": 34.92
+    },
+    {
+      "text": "Não",
+      "start": 36.46,
+      "end": 36.66
+    },
+    {
+      "text": "entendi",
+      "start": 36.66,
+      "end": 36.88
+    },
+    {
+      "text": "nada!",
+      "start": 36.88,
+      "end": 37.2
+    },
+    {
+      "text": "Pelo",
+      "start": 49.56,
+      "end": 49.95
+    },
+    {
+      "text": "amor",
+      "start": 49.95,
+      "end": 50.16
+    },
+    {
+      "text": "de",
+      "start": 50.16,
+      "end": 50.3
+    },
+    {
+      "text": "Deus,",
+      "start": 50.3,
+      "end": 50.42
+    },
+    {
+      "text": "não",
+      "start": 50.42,
+      "end": 50.6
+    },
+    {
+      "text": "bate",
+      "start": 50.6,
+      "end": 50.8
+    },
+    {
+      "text": "na",
+      "start": 50.8,
+      "end": 50.9
+    },
+    {
+      "text": "p*rra",
+      "start": 50.9,
+      "end": 51.2
+    },
+    {
+      "text": "do",
+      "start": 51.2,
+      "end": 51.32
+    },
+    {
+      "text": "guindaste",
+      "start": 51.32,
+      "end": 51.72
+    },
+    {
+      "text": "também,",
+      "start": 51.72,
+      "end": 52.0
+    },
+    {
+      "text": "né?",
+      "start": 52.0,
+      "end": 52.9
+    },
+    {
+      "text": "Mano,",
+      "start": 55.82,
+      "end": 56.42
+    },
+    {
+      "text": "como",
+      "start": 56.44,
+      "end": 56.64
+    },
+    {
+      "text": "é",
+      "start": 56.64,
+      "end": 56.76
+    },
+    {
+      "text": "possível",
+      "start": 56.76,
+      "end": 57.08
+    },
+    {
+      "text": "render isso?",
+      "start": 57.08,
+      "end": 57.48
+    }
+  ],
+  "background": "black",
+  "subs_y": 1180,
+  "stack": [
+    {
+      "crop": [
+        1990,
+        650,
+        550,
+        340
+      ],
+      "h": 668,
+      "zoom": true
+    },
+    {
+      "crop": [
+        300,
+        0,
+        1120,
+        1300
+      ],
+      "h": 1252,
+      "zoom": true
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "id": "2026-12-10_alanzoka_bugando-gta6",
+  "streamer": "alanzoka",
+  "fonte": "https://www.twitch.tv/alanzoka/clip/SpotlessGracefulMinkShadyLulu-kYYXDuccC0NQOT8T",
+  "duracao_s": 57.5,
+  "recorte": [
+    80,
+    240,
+    1668,
+    944
+  ],
+  "volume": {
+    "lufs": -19.5,
+    "true_peak_db": -1.9
+  },
+  "texto": "Por que que não contou? Ué! Meu Deus! Meu Deus! Mano! O que aconteceu? Bugou o jogo, mano! Uma cura! Ainda bem que eu tenho outro helicóptero Mano! Não entendi nada! Meu Deus! Não bate na porra do guindaste também, né? Mano, como é possível render isso?",
+  "palavras": [
+    {
+      "text": "Por",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "text": "que",
+      "start": 0.4,
+      "end": 0.5
+    },
+    {
+      "text": "que",
+      "start": 0.5,
+      "end": 0.62
+    },
+    {
+      "text": "não",
+      "start": 0.62,
+      "end": 0.74
+    },
+    {
+      "text": "contou?",
+      "start": 0.74,
+      "end": 2.0
+    },
+    {
+      "text": "Ué!",
+      "start": 18.28,
+      "end": 18.92
+    },
+    {
+      "text": "Meu",
+      "start": 19.46,
+      "end": 19.62
+    },
+    {
+      "text": "Deus!",
+      "start": 19.62,
+      "end": 19.94
+    },
+    {
+      "text": "Meu",
+      "start": 20.9,
+      "end": 21.06
+    },
+    {
+      "text": "Deus!",
+      "start": 21.06,
+      "end": 21.6
+    },
+    {
+      "text": "Mano!",
+      "start": 23.04,
+      "end": 23.68
+    },
+    {
+      "text": "O",
+      "start": 23.9,
+      "end": 23.94
+    },
+    {
+      "text": "que",
+      "start": 23.94,
+      "end": 24.02
+    },
+    {
+      "text": "aconteceu?",
+      "start": 24.02,
+      "end": 24.62
+    },
+    {
+      "text": "Bugou",
+      "start": 24.96,
+      "end": 25.28
+    },
+    {
+      "text": "o",
+      "start": 25.28,
+      "end": 25.44
+    },
+    {
+      "text": "jogo,",
+      "start": 25.44,
+      "end": 25.76
+    },
+    {
+      "text": "mano!",
+      "start": 25.76,
+      "end": 26.44
+    },
+    {
+      "text": "Uma",
+      "start": 27.24,
+      "end": 27.4
+    },
+    {
+      "text": "cura!",
+      "start": 27.4,
+      "end": 28.0
+    },
+    {
+      "text": "Ainda",
+      "start": 28.0,
+      "end": 28.16
+    },
+    {
+      "text": "bem",
+      "start": 28.16,
+      "end": 28.28
+    },
+    {
+      "text": "que",
+      "start": 28.28,
+      "end": 28.38
+    },
+    {
+      "text": "eu",
+      "start": 28.38,
+      "end": 28.46
+    },
+    {
+      "text": "tenho",
+      "start": 28.46,
+      "end": 28.54
+    },
+    {
+      "text": "outro",
+      "start": 28.54,
+      "end": 28.72
+    },
+    {
+      "text": "helicóptero",
+      "start": 28.72,
+      "end": 30.0
+    },
+    {
+      "text": "Mano!",
+      "start": 33.36,
+      "end": 33.82
+    },
+    {
+      "text": "Não",
+      "start": 36.48,
+      "end": 36.5
+    },
+    {
+      "text": "entendi",
+      "start": 36.5,
+      "end": 36.78
+    },
+    {
+      "text": "nada!",
+      "start": 36.78,
+      "end": 38.18
+    },
+    {
+      "text": "Meu",
+      "start": 38.44,
+      "end": 38.44
+    },
+    {
+      "text": "Deus!",
+      "start": 38.44,
+      "end": 50.26
+    },
+    {
+      "text": "Não",
+      "start": 50.34,
+      "end": 50.46
+    },
+    {
+      "text": "bate",
+      "start": 50.46,
+      "end": 50.68
+    },
+    {
+      "text": "na",
+      "start": 50.68,
+      "end": 50.9
+    },
+    {
+      "text": "porra",
+      "start": 50.9,
+      "end": 51.02
+    },
+    {
+      "text": "do",
+      "start": 51.02,
+      "end": 51.26
+    },
+    {
+      "text": "guindaste",
+      "start": 51.26,
+      "end": 51.7
+    },
+    {
+      "text": "também,",
+      "start": 51.7,
+      "end": 52.0
+    },
+    {
+      "text": "né?",
+      "start": 52.0,
+      "end": 53.4
+    },
+    {
+      "text": "Mano,",
+      "start": 56.18,
+      "end": 56.46
+    },
+    {
+      "text": "como",
+      "start": 56.54,
+      "end": 56.64
+    },
+    {
+      "text": "é",
+      "start": 56.64,
+      "end": 56.78
+    },
+    {
+      "text": "possível",
+      "start": 56.78,
+      "end": 57.08
+    },
+    {
+      "text": "render",
+      "start": 57.08,
+      "end": 57.38
+    },
+    {
+      "text": "isso?",
+      "start": 57.38,
+      "end": 57.48
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "score": 0.6,
+      "x": 448,
+      "y": 958,
+      "w": 23,
+      "h": 32,
+      "cx": 459,
+      "cy": 974
+    },
+    {
+      "t": 4.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 8.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 12.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 16.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 20.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 24.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 28.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 32.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 36.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 40.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 44.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 48.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 52.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 56.5,
+      "sem_rosto": true
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @alanzoka (twitch.tv/alanzoka)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}
