@@ -1,0 +1,20 @@
+{
+  "mode": "corte",
+  "language": "pt",
+  "background": "black",
+  "layout": "gradient",
+  "hook": "74% do chat votou em GTA 6 como jogo do ano. Concorda?",
+  "hook_seconds": 3.5,
+  "hook_y": 300,
+  "caption_y": 1450,
+  "subs_y": 1600,
+  "emphasis": ["GTA", "ano", "maior", "troféu"],
+  "sources": {"live": {"path": "clip.mp4"}},
+  "segments": [{"src": "live", "start": 0.0, "end": 30.0}],
+  "words_from": "../contexto.json",
+  "sfx": [],
+  "zooms": [],
+  "freezes": [],
+  "annotations": [],
+  "subs": []
+}

@@ -1,0 +1,326 @@
+{
+  "id": "2026-12-11_cellbit_gta6-eeee",
+  "streamer": "cellbit",
+  "fonte": "https://www.twitch.tv/cellbit/clip/CloudyIgnorantScorpionStinkyCheese-UgNvMZbnjz8jIhZa",
+  "duracao_s": 30.02,
+  "recorte": null,
+  "volume": {
+    "lufs": -18.7,
+    "true_peak_db": -2.1
+  },
+  "texto": "Parabéns para GTA 6 pelo troféu do chat de jogo do ano de 2026, que surpresa quem iria imaginar pessoal? E agora sim, o jogo do ano de 2026 é GTA 6, GTA 6 é o maior produto de entretenimento da história. Mas isso não é...",
+  "palavras": [
+    {
+      "text": "Parabéns",
+      "start": 1.7200000000000002,
+      "end": 2.64
+    },
+    {
+      "text": "para",
+      "start": 2.64,
+      "end": 2.86
+    },
+    {
+      "text": "GTA",
+      "start": 2.86,
+      "end": 3.22
+    },
+    {
+      "text": "6",
+      "start": 3.22,
+      "end": 3.74
+    },
+    {
+      "text": "pelo",
+      "start": 3.74,
+      "end": 3.96
+    },
+    {
+      "text": "troféu",
+      "start": 3.96,
+      "end": 4.42
+    },
+    {
+      "text": "do",
+      "start": 4.42,
+      "end": 4.6
+    },
+    {
+      "text": "chat",
+      "start": 4.6,
+      "end": 4.86
+    },
+    {
+      "text": "de",
+      "start": 4.86,
+      "end": 5.12
+    },
+    {
+      "text": "jogo",
+      "start": 5.12,
+      "end": 5.78
+    },
+    {
+      "text": "do",
+      "start": 5.78,
+      "end": 6.08
+    },
+    {
+      "text": "ano",
+      "start": 6.08,
+      "end": 6.56
+    },
+    {
+      "text": "de",
+      "start": 6.56,
+      "end": 6.94
+    },
+    {
+      "text": "2026,",
+      "start": 6.94,
+      "end": 7.82
+    },
+    {
+      "text": "que",
+      "start": 8.3,
+      "end": 8.42
+    },
+    {
+      "text": "surpresa",
+      "start": 8.42,
+      "end": 8.78
+    },
+    {
+      "text": "quem",
+      "start": 8.78,
+      "end": 9.06
+    },
+    {
+      "text": "iria",
+      "start": 9.06,
+      "end": 9.3
+    },
+    {
+      "text": "imaginar",
+      "start": 9.3,
+      "end": 9.58
+    },
+    {
+      "text": "pessoal?",
+      "start": 9.58,
+      "end": 10.06
+    },
+    {
+      "text": "E",
+      "start": 10.96,
+      "end": 11.18
+    },
+    {
+      "text": "agora",
+      "start": 11.18,
+      "end": 11.44
+    },
+    {
+      "text": "sim,",
+      "start": 11.44,
+      "end": 12.18
+    },
+    {
+      "text": "o",
+      "start": 14.88,
+      "end": 15.02
+    },
+    {
+      "text": "jogo",
+      "start": 15.02,
+      "end": 15.58
+    },
+    {
+      "text": "do",
+      "start": 15.58,
+      "end": 15.96
+    },
+    {
+      "text": "ano",
+      "start": 15.96,
+      "end": 16.84
+    },
+    {
+      "text": "de",
+      "start": 16.84,
+      "end": 18.26
+    },
+    {
+      "text": "2026",
+      "start": 18.26,
+      "end": 19.48
+    },
+    {
+      "text": "é",
+      "start": 19.48,
+      "end": 21.86
+    },
+    {
+      "text": "GTA",
+      "start": 21.86,
+      "end": 23.4
+    },
+    {
+      "text": "6,",
+      "start": 23.4,
+      "end": 24.04
+    },
+    {
+      "text": "GTA",
+      "start": 24.42,
+      "end": 24.68
+    },
+    {
+      "text": "6",
+      "start": 24.68,
+      "end": 25.18
+    },
+    {
+      "text": "é",
+      "start": 25.18,
+      "end": 25.7
+    },
+    {
+      "text": "o",
+      "start": 25.7,
+      "end": 26.0
+    },
+    {
+      "text": "maior",
+      "start": 26.0,
+      "end": 26.78
+    },
+    {
+      "text": "produto",
+      "start": 26.78,
+      "end": 27.32
+    },
+    {
+      "text": "de",
+      "start": 27.32,
+      "end": 27.68
+    },
+    {
+      "text": "entretenimento",
+      "start": 27.68,
+      "end": 28.4
+    },
+    {
+      "text": "da",
+      "start": 28.4,
+      "end": 28.9
+    },
+    {
+      "text": "história.",
+      "start": 28.9,
+      "end": 29.24
+    },
+    {
+      "text": "Mas",
+      "start": 29.24,
+      "end": 29.68
+    },
+    {
+      "text": "isso",
+      "start": 29.68,
+      "end": 29.9
+    },
+    {
+      "text": "não",
+      "start": 29.9,
+      "end": 29.98
+    },
+    {
+      "text": "é...",
+      "start": 29.98,
+      "end": 29.98
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "score": 0.68,
+      "x": 395,
+      "y": 924,
+      "w": 29,
+      "h": 36,
+      "cx": 409,
+      "cy": 942
+    },
+    {
+      "t": 4.5,
+      "score": 0.66,
+      "x": 395,
+      "y": 924,
+      "w": 29,
+      "h": 36,
+      "cx": 409,
+      "cy": 942
+    },
+    {
+      "t": 8.5,
+      "score": 0.93,
+      "x": 402,
+      "y": 761,
+      "w": 165,
+      "h": 215,
+      "cx": 484,
+      "cy": 868
+    },
+    {
+      "t": 12.5,
+      "score": 0.92,
+      "x": 429,
+      "y": 728,
+      "w": 160,
+      "h": 209,
+      "cx": 509,
+      "cy": 833
+    },
+    {
+      "t": 16.5,
+      "score": 0.93,
+      "x": 434,
+      "y": 807,
+      "w": 154,
+      "h": 224,
+      "cx": 511,
+      "cy": 919
+    },
+    {
+      "t": 20.5,
+      "score": 0.93,
+      "x": 396,
+      "y": 764,
+      "w": 155,
+      "h": 214,
+      "cx": 473,
+      "cy": 871
+    },
+    {
+      "t": 24.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 28.5,
+      "score": 0.63,
+      "x": 519,
+      "y": 701,
+      "w": 267,
+      "h": 315,
+      "cx": 652,
+      "cy": 858
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @cellbit (twitch.tv/cellbit)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}
