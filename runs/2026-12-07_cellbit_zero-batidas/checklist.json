@@ -1,0 +1,15 @@
+{
+  "clipe": "2026-12-07_cellbit_zero-batidas",
+  "streamer": "cellbit",
+  "fonte": "https://www.twitch.tv/cellbit/clip/FurryEnthusiasticTomatoBrokeBack-Cx9PFkr79Mha7Y2l",
+  "veredito": "APROVADO",
+  "itens": [
+    {"item": "crédito do streamer no bloco de descrição", "estado": "ok"},
+    {"item": "gameplay de GTA 6 do próprio streamer (clipe da Twitch)", "estado": "ok"},
+    {"item": "sem música de terceiros (áudio original do clipe)", "estado": "ok"},
+    {"item": "rótulo de conteúdo sintético (IA)", "estado": "ok", "obs": "sem IA gerada; edição com legenda e gancho humanos"},
+    {"item": "sem conteúdo para crianças", "estado": "ok"},
+    {"item": "sem marca/pessoa além do streamer", "estado": "ok", "obs": "chat e alerta da Twitch fora do recorte"}
+  ],
+  "pendencias_aprovacao_humana": []
+}
