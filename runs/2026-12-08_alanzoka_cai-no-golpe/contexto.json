@@ -1,0 +1,278 @@
+{
+  "id": "2026-12-08_alanzoka_cai-no-golpe",
+  "streamer": "alanzoka",
+  "fonte": "https://www.twitch.tv/alanzoka/clip/PiercingAuspiciousChowderHotPokket-zcwu_Ty2uAu4n5nR",
+  "duracao_s": 52.83,
+  "recorte": [
+    80,
+    240,
+    1668,
+    944
+  ],
+  "volume": {
+    "lufs": -15.4,
+    "true_peak_db": -0.4
+  },
+  "texto": "Meu Deus. Ah, qual que é o botão do boost? Next stage! Ué, ele tá caindo. Next stage! Ué! Ah! Ele deu golpe! E eu caí no golpe! Mano, eu caí no golpe!",
+  "palavras": [
+    {
+      "text": "Meu",
+      "start": 2.16,
+      "end": 2.96
+    },
+    {
+      "text": "Deus.",
+      "start": 2.96,
+      "end": 3.36
+    },
+    {
+      "text": "Ah,",
+      "start": 3.96,
+      "end": 4.04
+    },
+    {
+      "text": "qual",
+      "start": 4.08,
+      "end": 4.18
+    },
+    {
+      "text": "que",
+      "start": 4.18,
+      "end": 4.22
+    },
+    {
+      "text": "é",
+      "start": 4.22,
+      "end": 4.22
+    },
+    {
+      "text": "o",
+      "start": 4.22,
+      "end": 4.3
+    },
+    {
+      "text": "botão",
+      "start": 4.3,
+      "end": 4.48
+    },
+    {
+      "text": "do",
+      "start": 4.48,
+      "end": 4.64
+    },
+    {
+      "text": "boost?",
+      "start": 4.64,
+      "end": 4.98
+    },
+    {
+      "text": "Next",
+      "start": 9.26,
+      "end": 9.7
+    },
+    {
+      "text": "stage!",
+      "start": 9.7,
+      "end": 10.68
+    },
+    {
+      "text": "Ué,",
+      "start": 12.98,
+      "end": 13.26
+    },
+    {
+      "text": "ele",
+      "start": 13.46,
+      "end": 13.56
+    },
+    {
+      "text": "tá",
+      "start": 13.56,
+      "end": 13.7
+    },
+    {
+      "text": "caindo.",
+      "start": 13.7,
+      "end": 14.200000000000001
+    },
+    {
+      "text": "Next",
+      "start": 20.9,
+      "end": 21.7
+    },
+    {
+      "text": "stage!",
+      "start": 21.7,
+      "end": 22.2
+    },
+    {
+      "text": "Ué!",
+      "start": 25.64,
+      "end": 26.1
+    },
+    {
+      "text": "Ah!",
+      "start": 30.319999999999997,
+      "end": 30.82
+    },
+    {
+      "text": "Ele",
+      "start": 32.72,
+      "end": 33.0
+    },
+    {
+      "text": "deu",
+      "start": 33.0,
+      "end": 33.18
+    },
+    {
+      "text": "golpe!",
+      "start": 33.18,
+      "end": 33.84
+    },
+    {
+      "text": "E",
+      "start": 36.24,
+      "end": 36.32
+    },
+    {
+      "text": "eu",
+      "start": 36.32,
+      "end": 36.52
+    },
+    {
+      "text": "caí",
+      "start": 36.52,
+      "end": 36.68
+    },
+    {
+      "text": "no",
+      "start": 36.68,
+      "end": 36.9
+    },
+    {
+      "text": "golpe!",
+      "start": 36.9,
+      "end": 37.72
+    },
+    {
+      "text": "Mano,",
+      "start": 49.58,
+      "end": 50.08
+    },
+    {
+      "text": "eu",
+      "start": 50.08,
+      "end": 50.18
+    },
+    {
+      "text": "caí",
+      "start": 50.18,
+      "end": 50.38
+    },
+    {
+      "text": "no",
+      "start": 50.38,
+      "end": 50.6
+    },
+    {
+      "text": "golpe!",
+      "start": 50.6,
+      "end": 51.08
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 4.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 8.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 12.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 16.5,
+      "score": 0.76,
+      "x": 851,
+      "y": 844,
+      "w": 61,
+      "h": 68,
+      "cx": 881,
+      "cy": 878
+    },
+    {
+      "t": 20.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 24.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 28.5,
+      "score": 0.9,
+      "x": 374,
+      "y": 736,
+      "w": 101,
+      "h": 183,
+      "cx": 425,
+      "cy": 827
+    },
+    {
+      "t": 32.5,
+      "score": 0.85,
+      "x": 623,
+      "y": 738,
+      "w": 182,
+      "h": 250,
+      "cx": 714,
+      "cy": 863
+    },
+    {
+      "t": 36.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 40.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 44.5,
+      "score": 0.9,
+      "x": 950,
+      "y": 753,
+      "w": 71,
+      "h": 101,
+      "cx": 985,
+      "cy": 804
+    },
+    {
+      "t": 48.5,
+      "score": 0.9,
+      "x": 905,
+      "y": 742,
+      "w": 60,
+      "h": 74,
+      "cx": 935,
+      "cy": 779
+    },
+    {
+      "t": 52.5,
+      "sem_rosto": true
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @alanzoka (twitch.tv/alanzoka)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "mode": "corte",
+  "language": "pt",
+  "background": "black",
+  "hook": "Ele entrou no golpe da moeda do GTA 6",
+  "hook_seconds": 3.5,
+  "hook_y": 700,
+  "caption_y": 1000,
+  "subs_y": 1180,
+  "emphasis": [
+    "golpe",
+    "caí",
+    "boost",
+    "Next"
+  ],
+  "sources": {
+    "live": "clip.mp4"
+  },
+  "words_from": "../contexto.json",
+  "stack": [
+    {
+      "crop": [
+        1982,
+        650,
+        556,
+        344
+      ],
+      "h": 668,
+      "zoom": true
+    },
+    {
+      "crop": [
+        760,
+        0,
+        1040,
+        1200
+      ],
+      "h": 1252,
+      "zoom": true
+    }
+  ],
+  "segments": [
+    {
+      "src": "live",
+      "start": 0.0,
+      "end": 52.83
+    }
+  ],
+  "sfx": [
+    {
+      "name": "swish",
+      "t": 0.05
+    },
+    {
+      "name": "alert",
+      "t": 15.5
+    },
+    {
+      "name": "buzzer",
+      "t": 27.9
+    }
+  ],
+  "zooms": [
+    {
+      "t": 27.9,
+      "dur": 0.4,
+      "factor": 1.08
+    }
+  ],
+  "freezes": [],
+  "annotations": [],
+  "subs": [
+    {
+      "text": "Espera... por que tá...",
+      "start": 15.5,
+      "end": 17.5
+    },
+    {
+      "text": "Ah, porra!",
+      "start": 19.5,
+      "end": 22.5
+    },
+    {
+      "text": "É um rug pull, porra!",
+      "start": 26.5,
+      "end": 28.5
+    },
+    {
+      "text": "Aí! Você deletou! Golpistas filhas da puta!",
+      "start": 29.5,
+      "end": 31.5
+    },
+    {
+      "text": "Espera, calma aí! Não!",
+      "start": 33.6,
+      "end": 34.5
+    },
+    {
+      "text": "M*rdinha do c*ralho!",
+      "start": 34.6,
+      "end": 36.5
+    },
+    {
+      "text": "Explica isso. Só você sabe o que eles fazem aqui!",
+      "start": 38.5,
+      "end": 42.5
+    },
+    {
+      "text": "Não, sou eu!",
+      "start": 43.5,
+      "end": 44.5
+    },
+    {
+      "text": "Ei! Ei, aê, olha!",
+      "start": 46.5,
+      "end": 47.5
+    },
+    {
+      "text": "Papa, eu vou te m*tar, p*rra!",
+      "start": 48.5,
+      "end": 50.5
+    }
+  ]
+}

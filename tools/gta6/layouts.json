@@ -218,5 +218,24 @@
       1160
     ],
     "nota": "Cena de JOGO do Cellbit, clipe 1920x1080 (05/12/2026, van com cavalo): câmera no canto SUPERIOR DIREITO (x 1456-1920, y 172-434), chat abaixo dela. Gameplay recortada em x 520-1394 e y 0-940 para tirar a câmera, o HUD e a legenda queimada da Twitch (y~975-1040). Medido num quadro de 12 s."
+  },
+  "alanzoka_stack_jogo": {
+    "camera_crop": [
+      1982,
+      650,
+      556,
+      344
+    ],
+    "gameplay_crop": [
+      760,
+      0,
+      1040,
+      1200
+    ],
+    "stack_h": [
+      668,
+      1252
+    ],
+    "nota": "Cena de JOGO do Alanzoka com câmera no canto SUPERIOR DIREITO, clipe 2560x1440 (08/12/2026): câmera x 1980-2542, y 648-1000 (widget 'último sub'/combo começa em y~1005, fora). Gameplay recortada em y<=1200 para tirar legenda do jogo (y~1290) e legenda automática da Twitch (y~1300-1340); x 760-1800 evita o minimapa (x 40-440). Legenda do jogo entra em 'subs' (lida dos quadros)."
   }
 }
