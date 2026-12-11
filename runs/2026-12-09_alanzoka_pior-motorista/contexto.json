@@ -1,0 +1,260 @@
+{
+  "id": "2026-12-09_alanzoka_pior-motorista",
+  "streamer": "alanzoka",
+  "fonte": "https://www.twitch.tv/alanzoka/clip/KathishCovertKangarooAMPEnergy-4z9t9VMqJsflWrQF",
+  "duracao_s": 31.37,
+  "recorte": [
+    80,
+    240,
+    1668,
+    944
+  ],
+  "volume": {
+    "lufs": -16.4,
+    "true_peak_db": -0.8
+  },
+  "texto": "Cara, esse carro ficou muito bonito, mano. Cara, na moral, mano. Meu Deus. Ai, caralho! Meu Deus, o meu carro tomou na polo trem, mano. Meu Deus. Que situação. Que situação, mano. Que situação que foi colocado. Meu carro.",
+  "palavras": [
+    {
+      "text": "Cara,",
+      "start": 5.699999999999999,
+      "end": 6.18
+    },
+    {
+      "text": "esse",
+      "start": 6.22,
+      "end": 6.28
+    },
+    {
+      "text": "carro",
+      "start": 6.28,
+      "end": 6.4
+    },
+    {
+      "text": "ficou",
+      "start": 6.4,
+      "end": 6.6
+    },
+    {
+      "text": "muito",
+      "start": 6.6,
+      "end": 6.9
+    },
+    {
+      "text": "bonito,",
+      "start": 6.9,
+      "end": 7.22
+    },
+    {
+      "text": "mano.",
+      "start": 7.22,
+      "end": 8.48
+    },
+    {
+      "text": "Cara,",
+      "start": 10.34,
+      "end": 10.44
+    },
+    {
+      "text": "na",
+      "start": 10.46,
+      "end": 10.62
+    },
+    {
+      "text": "moral,",
+      "start": 10.62,
+      "end": 10.82
+    },
+    {
+      "text": "mano.",
+      "start": 11.54,
+      "end": 11.6
+    },
+    {
+      "text": "Meu",
+      "start": 15.38,
+      "end": 15.44
+    },
+    {
+      "text": "Deus.",
+      "start": 15.44,
+      "end": 15.66
+    },
+    {
+      "text": "Ai,",
+      "start": 18.66,
+      "end": 19.14
+    },
+    {
+      "text": "caralho!",
+      "start": 19.14,
+      "end": 19.62
+    },
+    {
+      "text": "Meu",
+      "start": 19.78,
+      "end": 19.94
+    },
+    {
+      "text": "Deus,",
+      "start": 19.94,
+      "end": 20.1
+    },
+    {
+      "text": "o",
+      "start": 20.14,
+      "end": 20.16
+    },
+    {
+      "text": "meu",
+      "start": 20.16,
+      "end": 20.28
+    },
+    {
+      "text": "carro",
+      "start": 20.28,
+      "end": 20.44
+    },
+    {
+      "text": "tomou",
+      "start": 20.44,
+      "end": 20.76
+    },
+    {
+      "text": "na",
+      "start": 20.76,
+      "end": 20.9
+    },
+    {
+      "text": "polo",
+      "start": 20.9,
+      "end": 21.22
+    },
+    {
+      "text": "trem,",
+      "start": 21.22,
+      "end": 21.42
+    },
+    {
+      "text": "mano.",
+      "start": 21.6,
+      "end": 21.8
+    },
+    {
+      "text": "Meu",
+      "start": 21.84,
+      "end": 22.08
+    },
+    {
+      "text": "Deus.",
+      "start": 22.08,
+      "end": 22.56
+    },
+    {
+      "text": "Que",
+      "start": 23.02,
+      "end": 23.5
+    },
+    {
+      "text": "situação.",
+      "start": 23.5,
+      "end": 24.18
+    },
+    {
+      "text": "Que",
+      "start": 25.099999999999998,
+      "end": 25.58
+    },
+    {
+      "text": "situação,",
+      "start": 25.58,
+      "end": 26.06
+    },
+    {
+      "text": "mano.",
+      "start": 26.26,
+      "end": 26.54
+    },
+    {
+      "text": "Que",
+      "start": 26.94,
+      "end": 27.24
+    },
+    {
+      "text": "situação",
+      "start": 27.24,
+      "end": 27.9
+    },
+    {
+      "text": "que",
+      "start": 27.9,
+      "end": 28.14
+    },
+    {
+      "text": "foi",
+      "start": 28.14,
+      "end": 28.4
+    },
+    {
+      "text": "colocado.",
+      "start": 28.4,
+      "end": 29.36
+    },
+    {
+      "text": "Meu",
+      "start": 29.36,
+      "end": 30.66
+    },
+    {
+      "text": "carro.",
+      "start": 30.66,
+      "end": 31.08
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 4.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 8.5,
+      "score": 0.61,
+      "x": 724,
+      "y": 870,
+      "w": 111,
+      "h": 156,
+      "cx": 780,
+      "cy": 948
+    },
+    {
+      "t": 12.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 16.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 20.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 24.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 28.5,
+      "sem_rosto": true
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @alanzoka (twitch.tv/alanzoka)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}

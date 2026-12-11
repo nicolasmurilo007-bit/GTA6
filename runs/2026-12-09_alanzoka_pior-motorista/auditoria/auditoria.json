@@ -1,0 +1,44 @@
+{
+  "video": "runs/2026-12-09_alanzoka_pior-motorista/final.mp4",
+  "duracao": 24.5,
+  "palavras_legenda": 29,
+  "palavras_ouvidas": 31,
+  "problemas": [
+    {
+      "tipo": "legenda_texto",
+      "t": 5.7,
+      "detalhe": "escrito 'CARA,' | ouvido ''"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 6.22,
+      "detalhe": "'ESSE CARRO' 30 car/s"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 20.76,
+      "detalhe": "escrito 'POLO' | ouvido 'porra o'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 25.1,
+      "detalhe": "escrito 'QUE SITUAÇÃO, MANO. QUE SITUAÇÃO QUE FOI COLOCADO.' | ouvido ''"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 30.66,
+      "detalhe": "escrito 'CARRO.' | ouvido 'Deus!'"
+    }
+  ],
+  "sfx": [
+    {
+      "tipo": "sfx_info",
+      "t": 0.05,
+      "detalhe": "swish | -6.6 dB em relação à fala (média da fala; sem fala ali)"
+    }
+  ],
+  "folhas": {
+    "efeitos": "runs/2026-12-09_alanzoka_pior-motorista/auditoria/folha_efeitos.png",
+    "geral": "runs/2026-12-09_alanzoka_pior-motorista/auditoria/folha_geral.png"
+  }
+}

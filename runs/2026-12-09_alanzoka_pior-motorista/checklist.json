@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-09_alanzoka_pior-motorista",
+  "veredito": "BLOQUEADO",
+  "condicao": "item 6 (conteúdo sensível) exige OK humano; item 7 (legenda 'POLO' não fiel ao áudio) em atencao",
+  "autorizacao": "desconhecida",
+  "duracao_s": 24.5,
+  "itens": [
+    {"item": "bloco de créditos", "estado": "ok", "detalhe": "Créditos: @alanzoka (twitch.tv/alanzoka)"},
+    {"item": "origem registrada", "estado": "ok", "detalhe": "link do clipe; trecho 0-24,5 s"},
+    {"item": "rótulo de IA", "estado": "ok", "detalhe": "sem voz sintética"},
+    {"item": "sem monetização/afiliado/patrocínio/venda", "estado": "ok", "detalhe": "nada"},
+    {"item": "música e logos", "estado": "ok", "detalhe": "só SFX curtos"},
+    {"item": "conteúdo sensível", "estado": "pede_aprovacao_humana", "detalhe": "palavrão no áudio do streamer; jogo da Take-Two; sem autorização registrada"},
+    {"item": "legenda fiel ao áudio", "estado": "atencao", "detalhe": "'POLO' em ~20,8 s não bate com o áudio ('porra')"}
+  ]
+}

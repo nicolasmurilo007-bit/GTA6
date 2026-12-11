@@ -180,5 +180,24 @@
       }
     ],
     "nota": "Cena de JOGO com câmera do Alan no canto INFERIOR DIREITO (x 1980-2544, y 644-1064 em 2560x1440; recorte até y 984 para tirar a barra do Twitch 'último sub'). Gameplay recortada em y<=1260 para não pegar a legenda queimada da Twitch (y>=1280). Medido em 28/11/2026 (clipe 'Se fica esperto'). Alturas pares (652+1268=1920)."
+  },
+  "alanzoka_jogo_camera_direita": {
+    "crop_camera": [
+      1980,
+      648,
+      560,
+      350
+    ],
+    "crop_gameplay": [
+      740,
+      80,
+      1080,
+      1200
+    ],
+    "stack_h": [
+      668,
+      1252
+    ],
+    "nota": "Cena de JOGO do Alanzoka (clipe 2560x1440, 09/12/2026): câmera no canto INFERIOR DIREITO (x 1980-2540, y 648-998; a barra 'ÚLTIMO SUB/COMBO' começa em y~1005, fica fora). Gameplay central (x 740-1820, y 80-1280), sem legenda da Twitch no recorte. Usado no clipe 2026-12-09_alanzoka_pior-motorista."
   }
 }
