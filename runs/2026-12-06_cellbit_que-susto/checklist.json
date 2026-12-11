@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-06_cellbit_que-susto",
+  "veredito": "BLOQUEADO",
+  "autorizacao": "desconhecida",
+  "aviso": "Crédito na legenda NÃO é autorização do streamer. Pedir aprovação humana antes de postar.",
+  "duracao_s": 45.2,
+  "itens": [
+    {"item": "bloco de créditos", "estado": "ok", "detalhe": "'Créditos: @cellbit (twitch.tv/cellbit)' e #cellbit no bloco 'Texto para publicar'"},
+    {"item": "origem registrada", "estado": "ok", "detalhe": "https://www.twitch.tv/cellbit/clip/AliveSpotlessTeaStinkyCheese-N54crIZ9JjNh4INF (usado 0-45,2 s)"},
+    {"item": "rótulo de IA", "estado": "ok", "detalhe": "sem voz sintética; rótulo ligado no envio"},
+    {"item": "sem monetização/afiliado/patrocínio", "estado": "ok", "detalhe": "nada"},
+    {"item": "música e logos", "estado": "ok", "detalhe": "sem música; só SFX curtos; chat e widget de palpite fora do recorte"},
+    {"item": "autorização do streamer para republicar", "estado": "pede_aprovacao_humana", "detalhe": "não verificável; crédito não é autorização"},
+    {"item": "conteúdo sensível", "estado": "ok", "detalhe": "terror leve (figura sobrenatural no para-brisa); sem sangue"}
+  ]
+}
