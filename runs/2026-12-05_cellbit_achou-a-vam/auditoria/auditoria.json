@@ -1,0 +1,39 @@
+{
+  "video": "final.mp4",
+  "duracao": 50.304,
+  "palavras_legenda": 44,
+  "palavras_ouvidas": 59,
+  "problemas": [
+    {
+      "tipo": "legenda_rapida",
+      "t": 48.0,
+      "detalhe": "'PRODUTOS NÃO' 30 car/s"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 49.5,
+      "detalhe": "'SERES NÃO' 30 car/s"
+    }
+  ],
+  "sfx": [
+    {
+      "tipo": "sfx_info",
+      "t": 0.05,
+      "detalhe": "swish | -6.6 dB em relação à fala (média da fala; sem fala ali)"
+    },
+    {
+      "tipo": "sfx_info",
+      "t": 12.0,
+      "detalhe": "ding | -9.7 dB em relação à fala (fala ali)"
+    },
+    {
+      "tipo": "sfx_info",
+      "t": 21.0,
+      "detalhe": "shimmer | -9.4 dB em relação à fala (fala ali)"
+    }
+  ],
+  "folhas": {
+    "efeitos": "auditoria/folha_efeitos.png",
+    "geral": "auditoria/folha_geral.png"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-05_cellbit_achou-a-vam",
+  "veredito": "AGUARDA APROVAÇÃO HUMANA",
+  "autorizacao": "desconhecida",
+  "aviso": "Crédito na legenda NÃO é autorização do streamer. Risco assumido pelo usuário (18/11/2026); o streamer ou a Take-Two podem pedir remoção.",
+  "duracao_s": 50.3,
+  "itens": [
+    {"item": "bloco de créditos", "estado": "ok", "detalhe": "'Créditos: @cellbit (twitch.tv/cellbit)' e #cellbit na descrição"},
+    {"item": "origem registrada", "estado": "ok", "detalhe": "https://www.twitch.tv/cellbit/clip/AcceptableSucculentGazelleTooSpicy-Y5Ly2cLxFGXUUiEh (usado 0-50,3 s)"},
+    {"item": "rótulo de IA", "estado": "ok", "detalhe": "sem voz sintética; rótulo ligado no envio por decisão do usuário"},
+    {"item": "sem monetização/afiliado/patrocínio", "estado": "ok", "detalhe": "nada"},
+    {"item": "música e logos", "estado": "ok", "detalhe": "sem música; só SFX curtos; chat e widgets fora do recorte (câmera e gameplay recortadas)"},
+    {"item": "conteúdo sensível", "estado": "atencao", "detalhe": "palavrão na fala ('porra' abrandado para p*rra na legenda, audível no áudio); HUD mostra a palavra 'ECSTASY' em ~16 s (texto do jogo)"},
+    {"item": "conteúdo sugestivo", "estado": "pede aprovação humana", "detalhe": "entre ~28 s e o fim, o celular mostra uma personagem de top e calça justa em primeiro plano (vídeo dentro do jogo). Não é nudez, mas a regra da rotina descarta conteúdo sugestivo em destaque; o usuário decide"},
+    {"item": "diversidade", "estado": "ok", "detalhe": "primeiro clipe desta van; título e gancho novos"}
+  ]
+}

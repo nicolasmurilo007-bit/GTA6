@@ -1,0 +1,369 @@
+{
+ "mode": "corte",
+ "language": "pt",
+ "background": "black",
+ "hook": "Ele achou uma van com cavalo... e um celular com vídeo dentro",
+ "hook_seconds": 3.5,
+ "hook_y": 700,
+ "caption_y": 1000,
+ "subs_y": 1180,
+ "emphasis": [
+  "cavalo",
+  "celular",
+  "vídeo",
+  "Cogumelos?"
+ ],
+ "sources": {
+  "live": "clip.mp4"
+ },
+ "stack": [
+  {
+   "crop": [
+    1490,
+    172,
+    372,
+    262
+   ],
+   "h": 760,
+   "zoom": true
+  },
+  {
+   "crop": [
+    520,
+    0,
+    874,
+    940
+   ],
+   "h": 1160,
+   "zoom": true
+  }
+ ],
+ "segments": [
+  {
+   "src": "live",
+   "start": 0.0,
+   "end": 50.3
+  }
+ ],
+ "words_mode": "manual",
+ "words_manual": [
+  {
+   "text": "Um",
+   "start": 3.76,
+   "end": 4.2
+  },
+  {
+   "text": "cavalo?",
+   "start": 4.2,
+   "end": 4.64
+  },
+  {
+   "text": "Que",
+   "start": 4.76,
+   "end": 4.92
+  },
+  {
+   "text": "p*rra",
+   "start": 4.92,
+   "end": 5.14
+  },
+  {
+   "text": "de",
+   "start": 5.14,
+   "end": 5.34
+  },
+  {
+   "text": "carro",
+   "start": 5.34,
+   "end": 5.5
+  },
+  {
+   "text": "é",
+   "start": 5.5,
+   "end": 5.7
+  },
+  {
+   "text": "esse?",
+   "start": 5.7,
+   "end": 6.54
+  },
+  {
+   "text": "Cogumelos?",
+   "start": 10.2,
+   "end": 10.64
+  },
+  {
+   "text": "Maluco!",
+   "start": 12.0,
+   "end": 12.44
+  },
+  {
+   "text": "Tem",
+   "start": 14.02,
+   "end": 14.14
+  },
+  {
+   "text": "um",
+   "start": 14.12,
+   "end": 14.24
+  },
+  {
+   "text": "vídeo",
+   "start": 14.2,
+   "end": 14.42
+  },
+  {
+   "text": "aqui,",
+   "start": 14.42,
+   "end": 14.64
+  },
+  {
+   "text": "tem",
+   "start": 14.74,
+   "end": 14.86
+  },
+  {
+   "text": "um",
+   "start": 14.84,
+   "end": 14.96
+  },
+  {
+   "text": "celular",
+   "start": 14.96,
+   "end": 15.86
+  },
+  {
+   "text": "Alguém",
+   "start": 20.72,
+   "end": 21.16
+  },
+  {
+   "text": "tava",
+   "start": 21.16,
+   "end": 21.34
+  },
+  {
+   "text": "gravando",
+   "start": 21.34,
+   "end": 21.6
+  },
+  {
+   "text": "alguma",
+   "start": 21.6,
+   "end": 21.76
+  },
+  {
+   "text": "coisa",
+   "start": 21.76,
+   "end": 21.92
+  },
+  {
+   "text": "aqui",
+   "start": 21.92,
+   "end": 22.1
+  },
+  {
+   "text": "dentro",
+   "start": 22.1,
+   "end": 22.36
+  },
+  {
+   "text": "Ok,",
+   "start": 32.28,
+   "end": 32.94
+  },
+  {
+   "text": "ok,",
+   "start": 33.22,
+   "end": 33.38
+  },
+  {
+   "text": "ok,",
+   "start": 33.56,
+   "end": 33.72
+  },
+  {
+   "text": "escuta,",
+   "start": 33.72,
+   "end": 33.84
+  },
+  {
+   "text": "escuta.",
+   "start": 34.38,
+   "end": 34.5
+  },
+  {
+   "text": "Eu",
+   "start": 34.62,
+   "end": 34.74
+  },
+  {
+   "text": "entendi.",
+   "start": 34.68,
+   "end": 34.92
+  },
+  {
+   "text": "Eles",
+   "start": 35.66,
+   "end": 35.92
+  },
+  {
+   "text": "me",
+   "start": 35.92,
+   "end": 36.24
+  },
+  {
+   "text": "disseram",
+   "start": 36.24,
+   "end": 36.38
+  },
+  {
+   "text": "que",
+   "start": 36.38,
+   "end": 36.76
+  },
+  {
+   "text": "precisamos",
+   "start": 36.76,
+   "end": 37.22
+  },
+  {
+   "text": "rethinkar",
+   "start": 37.22,
+   "end": 38.3
+  },
+  {
+   "text": "o",
+   "start": 38.3,
+   "end": 38.6
+  },
+  {
+   "text": "que",
+   "start": 38.6,
+   "end": 38.94
+  },
+  {
+   "text": "é",
+   "start": 38.94,
+   "end": 39.06
+  },
+  {
+   "text": "intermediação",
+   "start": 38.98,
+   "end": 40.1
+  },
+  {
+   "text": "e",
+   "start": 40.1,
+   "end": 41.52
+  },
+  {
+   "text": "fungibilidade",
+   "start": 41.52,
+   "end": 42.8
+  },
+  {
+   "text": "Tóculos?",
+   "start": 42.8,
+   "end": 43.92
+  },
+  {
+   "text": "Claro,",
+   "start": 44.34,
+   "end": 44.96
+  },
+  {
+   "text": "mas",
+   "start": 45.22,
+   "end": 45.38
+  },
+  {
+   "text": "você",
+   "start": 45.38,
+   "end": 45.52
+  },
+  {
+   "text": "tem",
+   "start": 45.52,
+   "end": 45.64
+  },
+  {
+   "text": "que",
+   "start": 45.64,
+   "end": 46.0
+  },
+  {
+   "text": "expandir",
+   "start": 46.0,
+   "end": 47.04
+  },
+  {
+   "text": "o",
+   "start": 47.04,
+   "end": 47.16
+  },
+  {
+   "text": "mercado,",
+   "start": 47.14,
+   "end": 47.62
+  },
+  {
+   "text": "produtos",
+   "start": 48.0,
+   "end": 48.12
+  },
+  {
+   "text": "não",
+   "start": 48.0,
+   "end": 48.3
+  },
+  {
+   "text": "físicos",
+   "start": 48.3,
+   "end": 48.82
+  },
+  {
+   "text": "para",
+   "start": 48.82,
+   "end": 49.5
+  },
+  {
+   "text": "seres",
+   "start": 49.5,
+   "end": 49.62
+  },
+  {
+   "text": "não",
+   "start": 49.5,
+   "end": 49.7
+  },
+  {
+   "text": "físicos",
+   "start": 49.7,
+   "end": 50.18
+  }
+ ],
+ "sfx": [
+  {
+   "name": "swish",
+   "t": 0.05
+  },
+  {
+   "name": "ding",
+   "t": 12.0
+  },
+  {
+   "name": "shimmer",
+   "t": 21.0
+  }
+ ],
+ "zooms": [
+  {
+   "t": 21.0,
+   "dur": 0.4,
+   "factor": 1.08
+  }
+ ],
+ "freezes": [],
+ "annotations": []
+}

@@ -1,0 +1,447 @@
+{
+  "id": "2026-12-05_cellbit_achou-a-vam",
+  "streamer": "cellbit",
+  "fonte": "https://www.twitch.tv/cellbit/clip/GiftedSavageDelicataDerp-U68bdDVj1-tHRH6E",
+  "duracao_s": 50.4,
+  "recorte": null,
+  "volume": {
+    "lufs": -22.7,
+    "true_peak_db": -1.7
+  },
+  "texto": "Um cavalo? Que porra de carro é esse? Pogumelos? Maluco! Tem um vídeo aqui, tem um celular Alguém tava gravando alguma coisa aqui dentro Ok, ok, ok, escuta, escuta. Eu entendi. Eles me disseram que precisamos rethinkar o que é intermediação e fungibilidade Tôculos? Claro, mas você tem que expandir o mercado, produtos não físicos para seres não físicos",
+  "palavras": [
+    {
+      "text": "Um",
+      "start": 3.7600000000000007,
+      "end": 4.2
+    },
+    {
+      "text": "cavalo?",
+      "start": 4.2,
+      "end": 4.64
+    },
+    {
+      "text": "Que",
+      "start": 4.76,
+      "end": 4.92
+    },
+    {
+      "text": "porra",
+      "start": 4.92,
+      "end": 5.14
+    },
+    {
+      "text": "de",
+      "start": 5.14,
+      "end": 5.34
+    },
+    {
+      "text": "carro",
+      "start": 5.34,
+      "end": 5.5
+    },
+    {
+      "text": "é",
+      "start": 5.5,
+      "end": 5.7
+    },
+    {
+      "text": "esse?",
+      "start": 5.7,
+      "end": 6.54
+    },
+    {
+      "text": "Pogumelos?",
+      "start": 10.200000000000001,
+      "end": 10.64
+    },
+    {
+      "text": "Maluco!",
+      "start": 12.0,
+      "end": 12.44
+    },
+    {
+      "text": "Tem",
+      "start": 14.02,
+      "end": 14.12
+    },
+    {
+      "text": "um",
+      "start": 14.12,
+      "end": 14.2
+    },
+    {
+      "text": "vídeo",
+      "start": 14.2,
+      "end": 14.42
+    },
+    {
+      "text": "aqui,",
+      "start": 14.42,
+      "end": 14.64
+    },
+    {
+      "text": "tem",
+      "start": 14.74,
+      "end": 14.84
+    },
+    {
+      "text": "um",
+      "start": 14.84,
+      "end": 14.96
+    },
+    {
+      "text": "celular",
+      "start": 14.96,
+      "end": 15.86
+    },
+    {
+      "text": "Alguém",
+      "start": 20.72,
+      "end": 21.16
+    },
+    {
+      "text": "tava",
+      "start": 21.16,
+      "end": 21.34
+    },
+    {
+      "text": "gravando",
+      "start": 21.34,
+      "end": 21.6
+    },
+    {
+      "text": "alguma",
+      "start": 21.6,
+      "end": 21.76
+    },
+    {
+      "text": "coisa",
+      "start": 21.76,
+      "end": 21.92
+    },
+    {
+      "text": "aqui",
+      "start": 21.92,
+      "end": 22.1
+    },
+    {
+      "text": "dentro",
+      "start": 22.1,
+      "end": 22.36
+    },
+    {
+      "text": "Ok,",
+      "start": 32.28,
+      "end": 32.94
+    },
+    {
+      "text": "ok,",
+      "start": 33.22,
+      "end": 33.38
+    },
+    {
+      "text": "ok,",
+      "start": 33.56,
+      "end": 33.72
+    },
+    {
+      "text": "escuta,",
+      "start": 33.72,
+      "end": 33.84
+    },
+    {
+      "text": "escuta.",
+      "start": 34.38,
+      "end": 34.38
+    },
+    {
+      "text": "Eu",
+      "start": 34.62,
+      "end": 34.68
+    },
+    {
+      "text": "entendi.",
+      "start": 34.68,
+      "end": 34.92
+    },
+    {
+      "text": "Eles",
+      "start": 35.66,
+      "end": 35.92
+    },
+    {
+      "text": "me",
+      "start": 35.92,
+      "end": 36.24
+    },
+    {
+      "text": "disseram",
+      "start": 36.24,
+      "end": 36.38
+    },
+    {
+      "text": "que",
+      "start": 36.38,
+      "end": 36.76
+    },
+    {
+      "text": "precisamos",
+      "start": 36.76,
+      "end": 37.22
+    },
+    {
+      "text": "rethinkar",
+      "start": 37.22,
+      "end": 38.3
+    },
+    {
+      "text": "o",
+      "start": 38.3,
+      "end": 38.6
+    },
+    {
+      "text": "que",
+      "start": 38.6,
+      "end": 38.94
+    },
+    {
+      "text": "é",
+      "start": 38.94,
+      "end": 38.98
+    },
+    {
+      "text": "intermediação",
+      "start": 38.98,
+      "end": 40.1
+    },
+    {
+      "text": "e",
+      "start": 40.1,
+      "end": 41.52
+    },
+    {
+      "text": "fungibilidade",
+      "start": 41.52,
+      "end": 42.8
+    },
+    {
+      "text": "Tôculos?",
+      "start": 42.8,
+      "end": 43.92
+    },
+    {
+      "text": "Claro,",
+      "start": 44.34,
+      "end": 44.96
+    },
+    {
+      "text": "mas",
+      "start": 45.22,
+      "end": 45.38
+    },
+    {
+      "text": "você",
+      "start": 45.38,
+      "end": 45.52
+    },
+    {
+      "text": "tem",
+      "start": 45.52,
+      "end": 45.64
+    },
+    {
+      "text": "que",
+      "start": 45.64,
+      "end": 46.0
+    },
+    {
+      "text": "expandir",
+      "start": 46.0,
+      "end": 47.04
+    },
+    {
+      "text": "o",
+      "start": 47.04,
+      "end": 47.14
+    },
+    {
+      "text": "mercado,",
+      "start": 47.14,
+      "end": 47.62
+    },
+    {
+      "text": "produtos",
+      "start": 48.0,
+      "end": 48.0
+    },
+    {
+      "text": "não",
+      "start": 48.0,
+      "end": 48.3
+    },
+    {
+      "text": "físicos",
+      "start": 48.3,
+      "end": 48.82
+    },
+    {
+      "text": "para",
+      "start": 48.82,
+      "end": 49.5
+    },
+    {
+      "text": "seres",
+      "start": 49.5,
+      "end": 49.5
+    },
+    {
+      "text": "não",
+      "start": 49.5,
+      "end": 49.7
+    },
+    {
+      "text": "físicos",
+      "start": 49.7,
+      "end": 50.18
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "score": 0.9,
+      "x": 943,
+      "y": 797,
+      "w": 43,
+      "h": 66,
+      "cx": 965,
+      "cy": 830
+    },
+    {
+      "t": 4.5,
+      "score": 0.92,
+      "x": 941,
+      "y": 790,
+      "w": 41,
+      "h": 60,
+      "cx": 962,
+      "cy": 820
+    },
+    {
+      "t": 8.5,
+      "score": 0.91,
+      "x": 940,
+      "y": 797,
+      "w": 37,
+      "h": 57,
+      "cx": 958,
+      "cy": 825
+    },
+    {
+      "t": 12.5,
+      "score": 0.91,
+      "x": 939,
+      "y": 798,
+      "w": 38,
+      "h": 55,
+      "cx": 958,
+      "cy": 826
+    },
+    {
+      "t": 16.5,
+      "score": 0.91,
+      "x": 941,
+      "y": 798,
+      "w": 40,
+      "h": 62,
+      "cx": 961,
+      "cy": 829
+    },
+    {
+      "t": 20.5,
+      "score": 0.91,
+      "x": 943,
+      "y": 797,
+      "w": 41,
+      "h": 61,
+      "cx": 964,
+      "cy": 827
+    },
+    {
+      "t": 24.5,
+      "score": 0.9,
+      "x": 938,
+      "y": 800,
+      "w": 35,
+      "h": 51,
+      "cx": 955,
+      "cy": 825
+    },
+    {
+      "t": 28.5,
+      "score": 0.89,
+      "x": 519,
+      "y": 861,
+      "w": 54,
+      "h": 76,
+      "cx": 546,
+      "cy": 898
+    },
+    {
+      "t": 32.5,
+      "score": 0.91,
+      "x": 940,
+      "y": 797,
+      "w": 36,
+      "h": 46,
+      "cx": 958,
+      "cy": 820
+    },
+    {
+      "t": 36.5,
+      "score": 0.91,
+      "x": 940,
+      "y": 805,
+      "w": 43,
+      "h": 56,
+      "cx": 962,
+      "cy": 832
+    },
+    {
+      "t": 40.5,
+      "score": 0.81,
+      "x": 556,
+      "y": 925,
+      "w": 40,
+      "h": 53,
+      "cx": 576,
+      "cy": 951
+    },
+    {
+      "t": 44.5,
+      "score": 0.9,
+      "x": 946,
+      "y": 800,
+      "w": 38,
+      "h": 60,
+      "cx": 966,
+      "cy": 830
+    },
+    {
+      "t": 48.5,
+      "score": 0.86,
+      "x": 492,
+      "y": 859,
+      "w": 38,
+      "h": 52,
+      "cx": 511,
+      "cy": 885
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @cellbit (twitch.tv/cellbit)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}
