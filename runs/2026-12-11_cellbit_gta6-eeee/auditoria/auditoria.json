@@ -1,0 +1,12 @@
+{
+  "video": "runs/2026-12-11_cellbit_gta6-eeee/final.mp4",
+  "duracao": 30.0,
+  "palavras_legenda": 39,
+  "palavras_ouvidas": 46,
+  "problemas": [],
+  "sfx": [],
+  "folhas": {
+    "efeitos": "runs/2026-12-11_cellbit_gta6-eeee/auditoria/folha_efeitos.png",
+    "geral": "runs/2026-12-11_cellbit_gta6-eeee/auditoria/folha_geral.png"
+  }
+}

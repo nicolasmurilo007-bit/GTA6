@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11_cellbit_gta6-eeee",
+  "veredito": "APROVADO_COM_CONDICAO",
+  "condicao": "item direitos de terceiros (arte oficial do GTA VI e marca do quadro) em atencao: OK humano antes de publicar",
+  "autorizacao": "desconhecida",
+  "aviso": "Crédito na descrição NÃO é autorização do streamer. Nenhuma autorização por escrito registrada. A arte do GTA VI é da Rockstar/Take-Two.",
+  "duracao_s": 30.0,
+  "itens": [
+    {"item": "bloco de créditos", "estado": "ok", "detalhe": "'Créditos: @cellbit (twitch.tv/cellbit)' + #cellbit no 'Texto para publicar'"},
+    {"item": "origem registrada", "estado": "ok", "detalhe": "https://www.twitch.tv/cellbit/clip/CloudyIgnorantScorpionStinkyCheese-UgNvMZbnjz8jIhZa, clipe inteiro (0-30 s)"},
+    {"item": "rótulo de IA", "estado": "ok", "detalhe": "sem voz sintética; rótulo ligado no envio"},
+    {"item": "sem monetização/afiliado/patrocínio", "estado": "ok", "detalhe": "nada no texto, título ou capa"},
+    {"item": "música e logos", "estado": "atencao", "detalhe": "arte oficial do GTA VI (Rockstar/Take-Two) e quadro 'Cellbit Awards' ocupam a tela inteira; sem música. Uso sem autorização: pede OK humano"},
+    {"item": "conteúdo sensível", "estado": "ok", "detalhe": "sem violência, palavrões ou conteúdo sugestivo"},
+    {"item": "qualidade", "estado": "ok", "detalhe": "qa.py APROVADO (-14,3 LUFS, -1,8 dBTP); auditoria sem problemas"},
+    {"item": "veracidade do título", "estado": "ok", "detalhe": "título deixa claro que o 74% é de votação do quadro, não prêmio oficial"}
+  ]
+}
