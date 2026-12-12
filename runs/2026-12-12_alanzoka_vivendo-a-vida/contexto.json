@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-12_alanzoka_vivendo-a-vida",
+  "streamer": "alanzoka",
+  "fonte": "https://www.twitch.tv/alanzoka/clip/AbstemiousTsunderePotatoOMGScoots-MBirT3OZEv6LVbIw",
+  "duracao_s": 30.02,
+  "recorte": [
+    80,
+    240,
+    1668,
+    944
+  ],
+  "volume": {
+    "lufs": -70.0,
+    "true_peak_db": null
+  },
+  "texto": "",
+  "palavras": [],
+  "rostos": [
+    {
+      "t": 0.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 4.5,
+      "score": 0.94,
+      "x": 996,
+      "y": 919,
+      "w": 70,
+      "h": 91,
+      "cx": 1030,
+      "cy": 965
+    },
+    {
+      "t": 8.5,
+      "score": 0.93,
+      "x": 977,
+      "y": 926,
+      "w": 71,
+      "h": 89,
+      "cx": 1013,
+      "cy": 971
+    },
+    {
+      "t": 12.5,
+      "score": 0.93,
+      "x": 985,
+      "y": 924,
+      "w": 71,
+      "h": 88,
+      "cx": 1021,
+      "cy": 968
+    },
+    {
+      "t": 16.5,
+      "score": 0.94,
+      "x": 996,
+      "y": 922,
+      "w": 72,
+      "h": 100,
+      "cx": 1032,
+      "cy": 972
+    },
+    {
+      "t": 20.5,
+      "score": 0.92,
+      "x": 988,
+      "y": 923,
+      "w": 73,
+      "h": 93,
+      "cx": 1025,
+      "cy": 970
+    },
+    {
+      "t": 24.5,
+      "score": 0.93,
+      "x": 988,
+      "y": 926,
+      "w": 74,
+      "h": 91,
+      "cx": 1024,
+      "cy": 972
+    },
+    {
+      "t": 28.5,
+      "score": 0.93,
+      "x": 992,
+      "y": 920,
+      "w": 71,
+      "h": 94,
+      "cx": 1027,
+      "cy": 967
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @alanzoka (twitch.tv/alanzoka)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}
