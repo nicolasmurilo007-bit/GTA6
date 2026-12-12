@@ -372,3 +372,13 @@ monetizar. Pesquisa feita:
 - Decisão 25/11: a rotina diária posta SOZINHA, sem pedir permissão, mas só se as travas passarem (qa APROVADO, auditoria
   sem falhas, creditos-e-direitos APROVADO sem pedido de aprovação humana). Se alguma falhar, não posta e avisa o usuário.
   Depois de postar, avisa com o link. Mantidos: 1 clipe/dia, só YouTube, 10 envios/mês do plano grátis.
+
+## Registro 2026-12-12: rotina diária sem clipe (motivo)
+- Rotina rodou às 14h17 (Brasília). Nenhum `runs/2026-12-12_*` em nenhuma branch: o limite diário estava livre.
+- Cellbit: 0 clipes nas últimas 24 h (`range=24hr`).
+- Alanzoka: 25 clipes nas últimas 24 h. Só um é de GTA 6 ("gta 6 vivendo a vida curtindo adoidado é", id 323608741, 30 s).
+  Ele mostra o mapa e o menu de exploração do jogo, SEM fala do streamer e SEM som do jogo (-91 dB, silêncio).
+  Não produzido: sem áudio o QA de volume reprova e o clipe não se entende sozinho. Precisaria de narração própria
+  (roteiro + ElevenLabs), o que não está no roteiro automático.
+- Descartados: "bizarro" (17 s, 97 views) é um jogo de pixel art, não GTA 6; os demais títulos não são GTA 6.
+- Decisão pendente do usuário: aceitar clipe silencioso com narração gerada (custo ElevenLabs), ou pular clipes sem fala.
