@@ -1,0 +1,597 @@
+{
+  "id": "2026-12-13_alanzoka_helicoptero",
+  "streamer": "alanzoka",
+  "fonte": "https://www.twitch.tv/alanzoka/clip/HonorableScrumptiousClipsdadMcaT-ln2tyjR6JnKdatvX",
+  "duracao_s": 30.02,
+  "recorte": [
+    80,
+    240,
+    1668,
+    944
+  ],
+  "volume": {
+    "lufs": -22.0,
+    "true_peak_db": -4.1
+  },
+  "texto": "Não aconteceu ainda? Sim, o mesmo ano. Você está seguro disso? Porque no final do dia eu vou ter que lutar com você. Ai, que diabos você está fazendo. Vá embora! Tudo bem, nós temos que achar um tempo dentro. Se nós levantarmos a pared, nós cortaremos toda a entrada do oeste. O lado oeste é o suficiente difícil. Viu? A pared não vai para cima. E para cima? Isso aí. Então nós criamos um obstáculo. Uma pequena demo e ninguém entra da praia ou da cidade. Nós temos todo o vento. Parece cachorro quando faz algo errado.",
+  "palavras": [
+    {
+      "text": "Não",
+      "start": 0.0,
+      "end": 0.42
+    },
+    {
+      "text": "aconteceu",
+      "start": 0.42,
+      "end": 0.76
+    },
+    {
+      "text": "ainda?",
+      "start": 0.76,
+      "end": 1.06
+    },
+    {
+      "text": "Sim,",
+      "start": 1.38,
+      "end": 1.88
+    },
+    {
+      "text": "o",
+      "start": 2.0,
+      "end": 2.0
+    },
+    {
+      "text": "mesmo",
+      "start": 2.0,
+      "end": 2.26
+    },
+    {
+      "text": "ano.",
+      "start": 2.26,
+      "end": 2.76
+    },
+    {
+      "text": "Você",
+      "start": 3.08,
+      "end": 3.2
+    },
+    {
+      "text": "está",
+      "start": 3.2,
+      "end": 3.2
+    },
+    {
+      "text": "seguro",
+      "start": 3.2,
+      "end": 3.48
+    },
+    {
+      "text": "disso?",
+      "start": 3.48,
+      "end": 3.86
+    },
+    {
+      "text": "Porque",
+      "start": 4.04,
+      "end": 4.24
+    },
+    {
+      "text": "no",
+      "start": 4.24,
+      "end": 4.3
+    },
+    {
+      "text": "final",
+      "start": 4.3,
+      "end": 4.48
+    },
+    {
+      "text": "do",
+      "start": 4.48,
+      "end": 4.64
+    },
+    {
+      "text": "dia",
+      "start": 4.64,
+      "end": 4.78
+    },
+    {
+      "text": "eu",
+      "start": 4.78,
+      "end": 5.0
+    },
+    {
+      "text": "vou",
+      "start": 5.0,
+      "end": 5.16
+    },
+    {
+      "text": "ter",
+      "start": 5.16,
+      "end": 5.18
+    },
+    {
+      "text": "que",
+      "start": 5.18,
+      "end": 5.62
+    },
+    {
+      "text": "lutar",
+      "start": 5.62,
+      "end": 5.62
+    },
+    {
+      "text": "com",
+      "start": 5.62,
+      "end": 5.74
+    },
+    {
+      "text": "você.",
+      "start": 5.74,
+      "end": 6.34
+    },
+    {
+      "text": "Ai,",
+      "start": 6.76,
+      "end": 7.26
+    },
+    {
+      "text": "que",
+      "start": 7.38,
+      "end": 7.62
+    },
+    {
+      "text": "diabos",
+      "start": 7.62,
+      "end": 7.82
+    },
+    {
+      "text": "você",
+      "start": 7.82,
+      "end": 8.04
+    },
+    {
+      "text": "está",
+      "start": 8.04,
+      "end": 8.04
+    },
+    {
+      "text": "fazendo.",
+      "start": 8.04,
+      "end": 8.32
+    },
+    {
+      "text": "Vá",
+      "start": 8.78,
+      "end": 9.04
+    },
+    {
+      "text": "embora!",
+      "start": 9.04,
+      "end": 9.18
+    },
+    {
+      "text": "Tudo",
+      "start": 10.2,
+      "end": 10.52
+    },
+    {
+      "text": "bem,",
+      "start": 10.52,
+      "end": 10.56
+    },
+    {
+      "text": "nós",
+      "start": 10.74,
+      "end": 10.92
+    },
+    {
+      "text": "temos",
+      "start": 10.92,
+      "end": 10.92
+    },
+    {
+      "text": "que",
+      "start": 10.92,
+      "end": 10.96
+    },
+    {
+      "text": "achar",
+      "start": 10.96,
+      "end": 11.38
+    },
+    {
+      "text": "um",
+      "start": 11.38,
+      "end": 11.74
+    },
+    {
+      "text": "tempo",
+      "start": 11.74,
+      "end": 12.14
+    },
+    {
+      "text": "dentro.",
+      "start": 12.14,
+      "end": 12.38
+    },
+    {
+      "text": "Se",
+      "start": 12.56,
+      "end": 12.76
+    },
+    {
+      "text": "nós",
+      "start": 12.76,
+      "end": 13.1
+    },
+    {
+      "text": "levantarmos",
+      "start": 13.1,
+      "end": 13.5
+    },
+    {
+      "text": "a",
+      "start": 13.5,
+      "end": 13.5
+    },
+    {
+      "text": "pared,",
+      "start": 13.5,
+      "end": 13.5
+    },
+    {
+      "text": "nós",
+      "start": 13.68,
+      "end": 13.94
+    },
+    {
+      "text": "cortaremos",
+      "start": 13.94,
+      "end": 14.0
+    },
+    {
+      "text": "toda",
+      "start": 14.0,
+      "end": 14.1
+    },
+    {
+      "text": "a",
+      "start": 14.1,
+      "end": 14.56
+    },
+    {
+      "text": "entrada",
+      "start": 14.56,
+      "end": 14.76
+    },
+    {
+      "text": "do",
+      "start": 14.76,
+      "end": 14.76
+    },
+    {
+      "text": "oeste.",
+      "start": 14.76,
+      "end": 14.76
+    },
+    {
+      "text": "O",
+      "start": 15.1,
+      "end": 15.46
+    },
+    {
+      "text": "lado",
+      "start": 15.46,
+      "end": 15.72
+    },
+    {
+      "text": "oeste",
+      "start": 15.72,
+      "end": 15.72
+    },
+    {
+      "text": "é",
+      "start": 15.72,
+      "end": 15.96
+    },
+    {
+      "text": "o",
+      "start": 15.96,
+      "end": 16.12
+    },
+    {
+      "text": "suficiente",
+      "start": 16.12,
+      "end": 16.44
+    },
+    {
+      "text": "difícil.",
+      "start": 16.44,
+      "end": 16.44
+    },
+    {
+      "text": "Viu?",
+      "start": 16.66,
+      "end": 16.98
+    },
+    {
+      "text": "A",
+      "start": 17.38,
+      "end": 17.6
+    },
+    {
+      "text": "pared",
+      "start": 17.6,
+      "end": 17.72
+    },
+    {
+      "text": "não",
+      "start": 17.72,
+      "end": 18.0
+    },
+    {
+      "text": "vai",
+      "start": 18.0,
+      "end": 18.16
+    },
+    {
+      "text": "para",
+      "start": 18.16,
+      "end": 18.26
+    },
+    {
+      "text": "cima.",
+      "start": 18.26,
+      "end": 18.4
+    },
+    {
+      "text": "E",
+      "start": 18.7,
+      "end": 18.84
+    },
+    {
+      "text": "para",
+      "start": 18.84,
+      "end": 18.84
+    },
+    {
+      "text": "cima?",
+      "start": 18.84,
+      "end": 19.36
+    },
+    {
+      "text": "Isso",
+      "start": 19.72,
+      "end": 19.96
+    },
+    {
+      "text": "aí.",
+      "start": 19.96,
+      "end": 20.08
+    },
+    {
+      "text": "Então",
+      "start": 20.32,
+      "end": 20.62
+    },
+    {
+      "text": "nós",
+      "start": 20.62,
+      "end": 21.02
+    },
+    {
+      "text": "criamos",
+      "start": 21.02,
+      "end": 21.12
+    },
+    {
+      "text": "um",
+      "start": 21.12,
+      "end": 21.4
+    },
+    {
+      "text": "obstáculo.",
+      "start": 21.4,
+      "end": 21.88
+    },
+    {
+      "text": "Uma",
+      "start": 22.08,
+      "end": 22.18
+    },
+    {
+      "text": "pequena",
+      "start": 22.18,
+      "end": 22.4
+    },
+    {
+      "text": "demo",
+      "start": 22.4,
+      "end": 22.72
+    },
+    {
+      "text": "e",
+      "start": 22.72,
+      "end": 23.06
+    },
+    {
+      "text": "ninguém",
+      "start": 23.06,
+      "end": 23.42
+    },
+    {
+      "text": "entra",
+      "start": 23.42,
+      "end": 23.94
+    },
+    {
+      "text": "da",
+      "start": 23.94,
+      "end": 24.22
+    },
+    {
+      "text": "praia",
+      "start": 24.22,
+      "end": 24.56
+    },
+    {
+      "text": "ou",
+      "start": 24.56,
+      "end": 24.92
+    },
+    {
+      "text": "da",
+      "start": 24.92,
+      "end": 25.08
+    },
+    {
+      "text": "cidade.",
+      "start": 25.08,
+      "end": 25.3
+    },
+    {
+      "text": "Nós",
+      "start": 26.0,
+      "end": 26.28
+    },
+    {
+      "text": "temos",
+      "start": 26.28,
+      "end": 26.34
+    },
+    {
+      "text": "todo",
+      "start": 26.34,
+      "end": 26.5
+    },
+    {
+      "text": "o",
+      "start": 26.5,
+      "end": 26.62
+    },
+    {
+      "text": "vento.",
+      "start": 26.62,
+      "end": 27.04
+    },
+    {
+      "text": "Parece",
+      "start": 28.16,
+      "end": 28.66
+    },
+    {
+      "text": "cachorro",
+      "start": 28.66,
+      "end": 29.16
+    },
+    {
+      "text": "quando",
+      "start": 29.16,
+      "end": 29.36
+    },
+    {
+      "text": "faz",
+      "start": 29.36,
+      "end": 29.66
+    },
+    {
+      "text": "algo",
+      "start": 29.66,
+      "end": 29.82
+    },
+    {
+      "text": "errado.",
+      "start": 29.82,
+      "end": 29.98
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "score": 0.94,
+      "x": 979,
+      "y": 918,
+      "w": 70,
+      "h": 98,
+      "cx": 1013,
+      "cy": 967
+    },
+    {
+      "t": 4.5,
+      "score": 0.93,
+      "x": 975,
+      "y": 922,
+      "w": 72,
+      "h": 96,
+      "cx": 1011,
+      "cy": 970
+    },
+    {
+      "t": 8.5,
+      "score": 0.94,
+      "x": 979,
+      "y": 924,
+      "w": 70,
+      "h": 97,
+      "cx": 1014,
+      "cy": 972
+    },
+    {
+      "t": 12.5,
+      "score": 0.94,
+      "x": 980,
+      "y": 924,
+      "w": 69,
+      "h": 95,
+      "cx": 1015,
+      "cy": 971
+    },
+    {
+      "t": 16.5,
+      "score": 0.94,
+      "x": 978,
+      "y": 925,
+      "w": 69,
+      "h": 92,
+      "cx": 1013,
+      "cy": 971
+    },
+    {
+      "t": 20.5,
+      "score": 0.94,
+      "x": 979,
+      "y": 925,
+      "w": 70,
+      "h": 96,
+      "cx": 1014,
+      "cy": 974
+    },
+    {
+      "t": 24.5,
+      "score": 0.94,
+      "x": 980,
+      "y": 925,
+      "w": 69,
+      "h": 95,
+      "cx": 1015,
+      "cy": 972
+    },
+    {
+      "t": 28.5,
+      "score": 0.92,
+      "x": 972,
+      "y": 924,
+      "w": 76,
+      "h": 94,
+      "cx": 1010,
+      "cy": 971
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @alanzoka (twitch.tv/alanzoka)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}

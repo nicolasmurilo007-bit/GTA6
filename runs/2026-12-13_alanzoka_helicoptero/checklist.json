@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-13_alanzoka_helicoptero",
+  "veredito": "APROVADO",
+  "condicao": "sem itens que peçam aprovação humana",
+  "autorizacao": "desconhecida",
+  "aviso": "Crédito na legenda NÃO é autorização do streamer. Nenhuma autorização por escrito registrada. Imagens do GTA VI são da Take-Two (uso não comercial). Risco já assumido pelo usuário (18/11/2026 e 25/11/2026); não bloqueia, mas o streamer ou a Take-Two podem pedir remoção.",
+  "duracao_s": 30.0,
+  "itens": [
+    {"item": "bloco de créditos", "estado": "ok", "detalhe": "'Créditos: @alanzoka (twitch.tv/alanzoka)' no bloco 'Texto para publicar' de descricao.md"},
+    {"item": "origem registrada", "estado": "ok", "detalhe": "link do clipe em descricao.md (twitch.tv/alanzoka/clip/HonorableScrumptiousClipsdadMcaT-ln2tyjR6JnKdatvX); clipe usado inteiro (0-30 s)"},
+    {"item": "rótulo de IA", "estado": "ok", "detalhe": "sem voz sintética (áudio original do Alan); aviso de conteúdo sintético ligado no envio (youtubeContainsSyntheticMedia true)"},
+    {"item": "sem monetização/afiliado/patrocínio/venda", "estado": "ok", "detalhe": "nada em descrição, título, gancho ou capa"},
+    {"item": "música e logos", "estado": "ok", "detalhe": "sem música e sem SFX neste clipe; sem logo de plataforma (só HUD do jogo)"},
+    {"item": "conteúdo sensível", "estado": "ok", "detalhe": "sem violência explícita, sem sangue, sem menores, sem política; palavrões leves ('que diabos') sem censura necessária"},
+    {"item": "duração", "estado": "ok", "detalhe": "30,0 s"},
+    {"item": "diversidade", "estado": "ok", "detalhe": "título e gancho diferentes dos clipes anteriores; layout com câmera embaixo à direita (inédito na série)"}
+  ]
+}
