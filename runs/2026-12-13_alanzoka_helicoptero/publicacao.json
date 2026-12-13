@@ -1,0 +1,10 @@
+{
+  "quando": "2026-12-13T13:26Z",
+  "via": "conector Upload-Post (MCP): create_media_upload -> PUT -> complete_media_upload -> upload_video (prévia, depois confirmed)",
+  "perfil": "default",
+  "canal": "shorts gta6 (@shortsgta6-f3v)",
+  "plataformas": {"youtube": {"url": "https://www.youtube.com/watch?v=w_FKIXS3VT0", "privacidade": "public", "rotulo_ia": true, "infantil": false, "status": "uploaded, processing"}},
+  "tiktok": "fora por enquanto (plano grátis não posta no TikTok)",
+  "aprovado_pelo_usuario": "autorização permanente da rotina (25/11/2026): posta sozinha com as travas",
+  "uso_upload_post": "7/10 no ciclo (reset 2026-12-20)"
+}
