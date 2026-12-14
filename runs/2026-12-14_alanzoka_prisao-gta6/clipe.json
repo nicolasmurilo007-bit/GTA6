@@ -1,0 +1,49 @@
+{
+  "mode": "corte",
+  "language": "pt",
+  "background": "black",
+  "hook": "GTA 6 com 30 fps? O Alanzoka reclama do prólogo",
+  "hook_seconds": 3.5,
+  "hook_y": 700,
+  "caption_y": 1000,
+  "subs_y": 1180,
+  "emphasis": [],
+  "words_from": "../contexto.json",
+  "sources": {
+    "live": "clip.mp4"
+  },
+  "stack": [
+    {
+      "crop": [
+        1986,
+        22,
+        556,
+        344
+      ],
+      "h": 668,
+      "zoom": true
+    },
+    {
+      "crop": [
+        0,
+        0,
+        1140,
+        1320
+      ],
+      "h": 1252,
+      "zoom": true
+    }
+  ],
+  "segments": [
+    {
+      "src": "live",
+      "start": 0.0,
+      "end": 60.0
+    }
+  ],
+  "sfx": [],
+  "zooms": [],
+  "freezes": [],
+  "annotations": [],
+  "subs": []
+}

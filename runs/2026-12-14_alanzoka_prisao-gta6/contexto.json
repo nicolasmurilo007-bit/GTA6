@@ -1,0 +1,606 @@
+{
+  "id": "2026-12-14_alanzoka_prisao-gta6",
+  "streamer": "alanzoka",
+  "fonte": "https://www.twitch.tv/alanzoka/clip/GoldenRenownedChimpanzeeImGlitch-2AMbgO3uZpiq51cu",
+  "duracao_s": 60.0,
+  "recorte": [
+    80,
+    240,
+    1668,
+    944
+  ],
+  "volume": {
+    "lufs": -19.0,
+    "true_peak_db": -0.6
+  },
+  "texto": "mano. Que loucura velho. Dormiu essa noite? Mal pra caralho, prólogo. Eu tô jogando, calma, calma, chat. Eu vou... É verdade, o jogo existe. Nossa, mas esse 30 fps não vou mentir que, pô. Dá uma... Dá um bagulho diferente, mano. Parece que o jogo tá meio travado, né? Mas relaxa, a gente vai acostumar, pô. Tá lindo. É o preço que se paga pra ter... Pra todo mundo, mano. Olha o colchão. Olha os fiapos do colchão. Kat, olha o fiapo do colchão. Olha o fiapo da toalha, mano. Não, vou olhar...",
+  "palavras": [
+    {
+      "text": "mano.",
+      "start": 0.0,
+      "end": 0.14
+    },
+    {
+      "text": "Que",
+      "start": 0.96,
+      "end": 0.96
+    },
+    {
+      "text": "loucura",
+      "start": 0.96,
+      "end": 1.34
+    },
+    {
+      "text": "velho.",
+      "start": 1.34,
+      "end": 1.96
+    },
+    {
+      "text": "Dormiu",
+      "start": 2.98,
+      "end": 3.2
+    },
+    {
+      "text": "essa",
+      "start": 3.2,
+      "end": 3.42
+    },
+    {
+      "text": "noite?",
+      "start": 3.42,
+      "end": 3.98
+    },
+    {
+      "text": "Mal",
+      "start": 4.2,
+      "end": 4.3
+    },
+    {
+      "text": "pra",
+      "start": 4.3,
+      "end": 4.52
+    },
+    {
+      "text": "caralho,",
+      "start": 4.52,
+      "end": 4.82
+    },
+    {
+      "text": "prólogo.",
+      "start": 4.82,
+      "end": 5.28
+    },
+    {
+      "text": "Eu",
+      "start": 9.72,
+      "end": 9.78
+    },
+    {
+      "text": "tô",
+      "start": 9.78,
+      "end": 10.08
+    },
+    {
+      "text": "jogando,",
+      "start": 10.08,
+      "end": 14.58
+    },
+    {
+      "text": "calma,",
+      "start": 14.6,
+      "end": 14.92
+    },
+    {
+      "text": "calma,",
+      "start": 15.0,
+      "end": 15.24
+    },
+    {
+      "text": "chat.",
+      "start": 15.38,
+      "end": 15.52
+    },
+    {
+      "text": "Eu",
+      "start": 15.7,
+      "end": 16.1
+    },
+    {
+      "text": "vou...",
+      "start": 16.1,
+      "end": 16.4
+    },
+    {
+      "text": "É",
+      "start": 21.7,
+      "end": 22.14
+    },
+    {
+      "text": "verdade,",
+      "start": 22.14,
+      "end": 22.58
+    },
+    {
+      "text": "o",
+      "start": 22.64,
+      "end": 22.72
+    },
+    {
+      "text": "jogo",
+      "start": 22.72,
+      "end": 22.86
+    },
+    {
+      "text": "existe.",
+      "start": 22.86,
+      "end": 23.06
+    },
+    {
+      "text": "Nossa,",
+      "start": 26.54,
+      "end": 26.7
+    },
+    {
+      "text": "mas",
+      "start": 26.76,
+      "end": 26.86
+    },
+    {
+      "text": "esse",
+      "start": 26.86,
+      "end": 27.04
+    },
+    {
+      "text": "30",
+      "start": 27.04,
+      "end": 27.34
+    },
+    {
+      "text": "fps",
+      "start": 27.34,
+      "end": 27.54
+    },
+    {
+      "text": "não",
+      "start": 27.54,
+      "end": 27.68
+    },
+    {
+      "text": "vou",
+      "start": 27.68,
+      "end": 27.78
+    },
+    {
+      "text": "mentir",
+      "start": 27.78,
+      "end": 28.0
+    },
+    {
+      "text": "que,",
+      "start": 28.0,
+      "end": 28.28
+    },
+    {
+      "text": "pô.",
+      "start": 28.44,
+      "end": 28.94
+    },
+    {
+      "text": "Dá",
+      "start": 28.94,
+      "end": 29.38
+    },
+    {
+      "text": "uma...",
+      "start": 29.38,
+      "end": 30.3
+    },
+    {
+      "text": "Dá",
+      "start": 30.3,
+      "end": 30.52
+    },
+    {
+      "text": "um",
+      "start": 30.52,
+      "end": 30.64
+    },
+    {
+      "text": "bagulho",
+      "start": 30.64,
+      "end": 30.88
+    },
+    {
+      "text": "diferente,",
+      "start": 30.88,
+      "end": 31.28
+    },
+    {
+      "text": "mano.",
+      "start": 31.42,
+      "end": 31.5
+    },
+    {
+      "text": "Parece",
+      "start": 31.54,
+      "end": 31.66
+    },
+    {
+      "text": "que",
+      "start": 31.66,
+      "end": 31.7
+    },
+    {
+      "text": "o",
+      "start": 31.7,
+      "end": 31.7
+    },
+    {
+      "text": "jogo",
+      "start": 31.7,
+      "end": 31.84
+    },
+    {
+      "text": "tá",
+      "start": 31.84,
+      "end": 32.36
+    },
+    {
+      "text": "meio",
+      "start": 32.36,
+      "end": 32.56
+    },
+    {
+      "text": "travado,",
+      "start": 32.56,
+      "end": 33.08
+    },
+    {
+      "text": "né?",
+      "start": 33.08,
+      "end": 33.38
+    },
+    {
+      "text": "Mas",
+      "start": 34.68,
+      "end": 34.78
+    },
+    {
+      "text": "relaxa,",
+      "start": 34.78,
+      "end": 34.96
+    },
+    {
+      "text": "a",
+      "start": 35.04,
+      "end": 35.08
+    },
+    {
+      "text": "gente",
+      "start": 35.08,
+      "end": 35.1
+    },
+    {
+      "text": "vai",
+      "start": 35.1,
+      "end": 35.22
+    },
+    {
+      "text": "acostumar,",
+      "start": 35.22,
+      "end": 35.74
+    },
+    {
+      "text": "pô.",
+      "start": 36.04,
+      "end": 36.12
+    },
+    {
+      "text": "Tá",
+      "start": 36.44,
+      "end": 36.7
+    },
+    {
+      "text": "lindo.",
+      "start": 36.7,
+      "end": 37.0
+    },
+    {
+      "text": "É",
+      "start": 37.34,
+      "end": 37.6
+    },
+    {
+      "text": "o",
+      "start": 37.6,
+      "end": 37.78
+    },
+    {
+      "text": "preço",
+      "start": 37.78,
+      "end": 37.98
+    },
+    {
+      "text": "que",
+      "start": 37.98,
+      "end": 38.1
+    },
+    {
+      "text": "se",
+      "start": 38.1,
+      "end": 38.28
+    },
+    {
+      "text": "paga",
+      "start": 38.28,
+      "end": 38.52
+    },
+    {
+      "text": "pra",
+      "start": 38.52,
+      "end": 38.78
+    },
+    {
+      "text": "ter...",
+      "start": 38.78,
+      "end": 39.14
+    },
+    {
+      "text": "Pra",
+      "start": 41.48,
+      "end": 41.6
+    },
+    {
+      "text": "todo",
+      "start": 41.6,
+      "end": 41.88
+    },
+    {
+      "text": "mundo,",
+      "start": 41.88,
+      "end": 42.12
+    },
+    {
+      "text": "mano.",
+      "start": 42.68,
+      "end": 42.68
+    },
+    {
+      "text": "Olha",
+      "start": 43.04,
+      "end": 43.04
+    },
+    {
+      "text": "o",
+      "start": 43.04,
+      "end": 43.06
+    },
+    {
+      "text": "colchão.",
+      "start": 43.06,
+      "end": 47.74
+    },
+    {
+      "text": "Olha",
+      "start": 47.8,
+      "end": 47.92
+    },
+    {
+      "text": "os",
+      "start": 47.92,
+      "end": 48.06
+    },
+    {
+      "text": "fiapos",
+      "start": 48.06,
+      "end": 48.32
+    },
+    {
+      "text": "do",
+      "start": 48.32,
+      "end": 48.46
+    },
+    {
+      "text": "colchão.",
+      "start": 48.46,
+      "end": 49.06
+    },
+    {
+      "text": "Kat,",
+      "start": 50.18,
+      "end": 50.4
+    },
+    {
+      "text": "olha",
+      "start": 50.5,
+      "end": 50.74
+    },
+    {
+      "text": "o",
+      "start": 50.74,
+      "end": 50.92
+    },
+    {
+      "text": "fiapo",
+      "start": 50.92,
+      "end": 51.2
+    },
+    {
+      "text": "do",
+      "start": 51.2,
+      "end": 51.38
+    },
+    {
+      "text": "colchão.",
+      "start": 51.38,
+      "end": 51.82
+    },
+    {
+      "text": "Olha",
+      "start": 51.88,
+      "end": 52.08
+    },
+    {
+      "text": "o",
+      "start": 52.08,
+      "end": 52.24
+    },
+    {
+      "text": "fiapo",
+      "start": 52.24,
+      "end": 52.46
+    },
+    {
+      "text": "da",
+      "start": 52.46,
+      "end": 52.68
+    },
+    {
+      "text": "toalha,",
+      "start": 52.68,
+      "end": 53.02
+    },
+    {
+      "text": "mano.",
+      "start": 53.12,
+      "end": 53.18
+    },
+    {
+      "text": "Não,",
+      "start": 59.4,
+      "end": 59.68
+    },
+    {
+      "text": "vou",
+      "start": 59.7,
+      "end": 59.8
+    },
+    {
+      "text": "olhar...",
+      "start": 59.8,
+      "end": 59.98
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "score": 0.73,
+      "x": 578,
+      "y": 839,
+      "w": 276,
+      "h": 358,
+      "cx": 716,
+      "cy": 1018
+    },
+    {
+      "t": 4.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 8.5,
+      "score": 0.9,
+      "x": 326,
+      "y": 760,
+      "w": 229,
+      "h": 302,
+      "cx": 440,
+      "cy": 911
+    },
+    {
+      "t": 12.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 16.5,
+      "score": 0.62,
+      "x": 826,
+      "y": 974,
+      "w": 18,
+      "h": 25,
+      "cx": 835,
+      "cy": 986
+    },
+    {
+      "t": 20.5,
+      "score": 0.85,
+      "x": 155,
+      "y": 1026,
+      "w": 42,
+      "h": 67,
+      "cx": 176,
+      "cy": 1060
+    },
+    {
+      "t": 24.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 28.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 32.5,
+      "score": 0.81,
+      "x": 704,
+      "y": 832,
+      "w": 36,
+      "h": 45,
+      "cx": 722,
+      "cy": 855
+    },
+    {
+      "t": 36.5,
+      "score": 0.88,
+      "x": 1023,
+      "y": 875,
+      "w": 63,
+      "h": 78,
+      "cx": 1055,
+      "cy": 914
+    },
+    {
+      "t": 40.5,
+      "score": 0.85,
+      "x": 784,
+      "y": 851,
+      "w": 71,
+      "h": 78,
+      "cx": 819,
+      "cy": 890
+    },
+    {
+      "t": 44.5,
+      "score": 0.84,
+      "x": 787,
+      "y": 838,
+      "w": 64,
+      "h": 75,
+      "cx": 819,
+      "cy": 876
+    },
+    {
+      "t": 48.5,
+      "score": 0.77,
+      "x": 250,
+      "y": 789,
+      "w": 76,
+      "h": 137,
+      "cx": 288,
+      "cy": 857
+    },
+    {
+      "t": 52.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 56.5,
+      "sem_rosto": true
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @alanzoka (twitch.tv/alanzoka)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}
