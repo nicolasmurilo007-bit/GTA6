@@ -1,0 +1,62 @@
+{
+  "mode": "corte",
+  "language": "pt",
+  "background": "black",
+  "hook": "Ele tentou passar POR BAIXO da ponte de helicóptero...",
+  "hook_seconds": 3.5,
+  "hook_y": 700,
+  "caption_y": 1000,
+  "subs_y": 1180,
+  "emphasis": [
+    "loucura",
+    "ponte",
+    "entre",
+    "vou",
+    "fazer"
+  ],
+  "text": "Eu vou fazer loucura, eu vou, eu vou, eu vou, eu vou. Cara, acho que eu fiz loucura demais. Cara, eu precisava cara, a ponte estava ali. Eu olhei pra ela, ela olhou pra mim, ela olhou nos meus olhos e ela falou, entre. Eu falei, vou. Eu falei, vou.",
+  "sources": {
+    "live": "clip.mp4"
+  },
+  "stack": [
+    {
+      "crop": [
+        1984,
+        362,
+        560,
+        356
+      ],
+      "h": 668,
+      "zoom": true
+    },
+    {
+      "crop": [
+        700,
+        0,
+        1078,
+        1250
+      ],
+      "h": 1252,
+      "zoom": true
+    }
+  ],
+  "segments": [
+    {
+      "src": "live",
+      "start": 0.0,
+      "end": 31.5
+    }
+  ],
+  "words_from": "../contexto.json",
+  "sfx": [],
+  "zooms": [
+    {
+      "t": 13.6,
+      "dur": 0.4,
+      "factor": 1.08
+    }
+  ],
+  "freezes": [],
+  "annotations": [],
+  "subs": []
+}
