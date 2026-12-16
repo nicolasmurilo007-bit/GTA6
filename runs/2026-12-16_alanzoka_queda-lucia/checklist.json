@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-16_alanzoka_queda-lucia",
+  "veredito": "BLOQUEADO",
+  "condicao": "itens 'direitos do jogo' e 'conteúdo sensível' exigem OK humano antes de publicar (regra de 25/11: a rotina só posta com checklist APROVADO e sem pedido de aprovação humana)",
+  "itens": [
+    {
+      "item": "bloco de créditos",
+      "estado": "ok",
+      "detalhe": "'Créditos: @alanzoka (twitch.tv/alanzoka)' no bloco público de descricao.md"
+    },
+    {
+      "item": "origem registrada",
+      "estado": "ok",
+      "detalhe": "link do clipe da Twitch; clipe usado inteiro (0-60 s); categoria 'Grand Theft Auto VI' confere na metadata"
+    },
+    {
+      "item": "rótulo de IA",
+      "estado": "ok",
+      "detalhe": "sem voz sintética; rótulo ligado no envio por decisão do usuário; texto público não afirma narração de IA"
+    },
+    {
+      "item": "sem monetização/afiliado/patrocínio/venda",
+      "estado": "ok",
+      "detalhe": "nada em descrição, título, gancho ou capa"
+    },
+    {
+      "item": "música e logos",
+      "estado": "ok",
+      "detalhe": "sem música; só SFX curtos (thud, alert) em CC0; sem logo de plataforma visível"
+    },
+    {
+      "item": "direitos do jogo",
+      "estado": "atencao",
+      "detalhe": "gameplay de GTA VI (Rockstar/Take-Two) sem autorização registrada do streamer nem da publicadora. Crédito na descrição NÃO é autorização. Exige OK humano"
+    },
+    {
+      "item": "conteúdo sensível",
+      "estado": "atencao",
+      "detalhe": "violência de jogo (personagem cai do alto; perseguição não aparece). Fala sem palavrão transcrita. Exige OK humano por ser conteúdo de jogo com violência"
+    },
+    {
+      "item": "duração",
+      "estado": "ok",
+      "detalhe": "60,0 s (limite de 60 s respeitado)"
+    },
+    {
+      "item": "diversidade",
+      "estado": "ok",
+      "detalhe": "título e gancho diferentes dos clipes anteriores; layout stack igual ao padrão da série"
+    }
+  ]
+}
