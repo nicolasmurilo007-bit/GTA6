@@ -1,0 +1,15 @@
+{
+  "video": "runs/2026-12-17_alanzoka_briga-garagem/final.mp4",
+  "veredito": "AGUARDA APROVACAO HUMANA",
+  "itens": [
+    {"item": "bloco de créditos", "estado": "ok", "detalhe": "'Créditos: @alanzoka (twitch.tv/alanzoka)' e #alanzoka no bloco 'Texto para publicar'"},
+    {"item": "origem registrada", "estado": "ok", "detalhe": "https://www.twitch.tv/alanzoka/clip/CulturedIcyAxeDoggo-qTtaoHdd0zwChw6M (usado 0-60 s, categoria GTA VI)"},
+    {"item": "rótulo de IA", "estado": "ok", "detalhe": "sem voz sintética nem ElevenLabs; marcar 'conteúdo alterado ou sintético' por segurança na publicação"},
+    {"item": "sem monetização/afiliado/patrocínio", "estado": "ok", "detalhe": "nada"},
+    {"item": "música e logos", "estado": "ok", "detalhe": "sem música e sem SFX; chat, nomes e alertas da Twitch fora do recorte (câmera y 490-750)"},
+    {"item": "direitos do jogo (Take-Two)", "estado": "atencao", "detalhe": "imagens do GTA VI: política da Take-Two tolera só uso não comercial. Mesmo caso dos clipes já aprovados pelo usuário"},
+    {"item": "conteúdo sensível", "estado": "atencao", "detalhe": "violência de jogo (briga, polícia, personagem no chão) e palavrões audíveis ('caralho' na fala do streamer, 'porra' e 'merda' nas legendas do próprio jogo, que não dá para abrandar). Precisa do OK do usuário antes de postar"},
+    {"item": "diversidade", "estado": "ok", "detalhe": "título e gancho novos; não repete clipe anterior"}
+  ],
+  "pede_aprovacao_humana": true
+}
