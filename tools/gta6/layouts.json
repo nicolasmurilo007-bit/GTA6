@@ -35,5 +35,30 @@
       1160
     ],
     "nota": "Cena de JOGO do Cellbit, clipe 1920x1080 (21/11/2026): câmera no canto SUPERIOR ESQUERDO (x 0-456, y 0-255), chat embaixo dela (x<300, y 255-440) e logo (y 530-640). Jogo em letterbox y 60-1020; legenda do jogo em y~965 e legenda automática da Twitch em y~1000: gameplay recortada até y 926. Barra branca no topo direito (y<30) fora. Nos primeiros ~4 s do clipe a câmera estava em outro lugar (direita): conferir o quadro."
+  },
+  "cellbit_jogo_stack_2026_12_18": {
+    "stack": [
+      {
+        "crop": [
+          0,
+          118,
+          456,
+          240
+        ],
+        "h": 668,
+        "zoom": true
+      },
+      {
+        "crop": [
+          456,
+          0,
+          1464,
+          1080
+        ],
+        "h": 1252,
+        "zoom": true
+      }
+    ],
+    "nota": "Cena de JOGO tela cheia do Cellbit, clipe 1920x1080 (18/12/2026): câmera no canto SUPERIOR ESQUERDO (x 0-456, y 118-358; abaixo dela o chat começa em y~365). Recorte da câmera até y 358 para não pegar o chat. Gameplay à direita da câmera (x>=456) para não repetir a câmera nem o chat. Medido no quadro 0,5 s e 8 s; conferir a posição da câmera em cada clipe."
   }
 }
