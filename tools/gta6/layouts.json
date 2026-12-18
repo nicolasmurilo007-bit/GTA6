@@ -319,5 +319,24 @@
       }
     ],
     "nota": "Cena de JOGO tela cheia do Cellbit, clipe 1920x1080 (18/12/2026): câmera no canto SUPERIOR ESQUERDO (x 0-456, y 118-358; abaixo dela o chat começa em y~365). Recorte da câmera até y 358 para não pegar o chat. Gameplay à direita da câmera (x>=456) para não repetir a câmera nem o chat. Medido no quadro 0,5 s e 8 s; conferir a posição da câmera em cada clipe."
+  },
+  "alanzoka_jogo_camera_direita_r0et81": {
+    "crop_camera": [
+      1490,
+      490,
+      410,
+      260
+    ],
+    "crop_gameplay": [
+      400,
+      0,
+      1005,
+      1080
+    ],
+    "stack_h": [
+      760,
+      1160
+    ],
+    "nota": "Cena de JOGO do Alanzoka (GTA VI, categoria da Twitch), clipe 1920x1080 (17/12/2026): câmera no canto INFERIOR DIREITO (x 1485-1905, y 485-800). Recorte da câmera em y 490-750 para tirar o alerta do chat 'peregrino1996' (y ~765-795). Gameplay recortada em x 400-1405 para ficar fora da câmera. Medido no quadro t=9 s."
   }
 }

@@ -1,0 +1,607 @@
+{
+  "id": "2026-12-17_alanzoka_briga-garagem",
+  "streamer": "alanzoka",
+  "fonte": "https://www.twitch.tv/alanzoka/clip/CulturedIcyAxeDoggo-qTtaoHdd0zwChw6M",
+  "duracao_s": 60.03,
+  "recorte": [
+    80,
+    240,
+    1668,
+    944
+  ],
+  "volume": {
+    "lufs": -14.4,
+    "true_peak_db": 0.4
+  },
+  "texto": "é esse carro que eu preciso é ele é ele pra caralho irmão você vai me bater por trás não vou me render eu não vou me render você é louca você é louca ah tia você não sabe quem está metendo metendo não mexer nossa desculpa desculpa eu não sou violento eu juro gente daquele edite uma defesa come o carro me ajuda polícia meu deus polícia meu deus os trabalhadores se juntaram contra mim o que tocou tocou polícia e a revolta dos trabalhadores",
+  "palavras": [
+    {
+      "text": "é",
+      "start": 5.699999999999997,
+      "end": 6.119999999999998
+    },
+    {
+      "text": "esse",
+      "start": 6.119999999999998,
+      "end": 6.54
+    },
+    {
+      "text": "carro",
+      "start": 6.54,
+      "end": 6.76
+    },
+    {
+      "text": "que",
+      "start": 6.76,
+      "end": 6.9
+    },
+    {
+      "text": "eu",
+      "start": 6.9,
+      "end": 7.06
+    },
+    {
+      "text": "preciso",
+      "start": 7.06,
+      "end": 7.46
+    },
+    {
+      "text": "é",
+      "start": 7.46,
+      "end": 8.8
+    },
+    {
+      "text": "ele",
+      "start": 8.8,
+      "end": 8.94
+    },
+    {
+      "text": "é",
+      "start": 8.94,
+      "end": 9.0
+    },
+    {
+      "text": "ele",
+      "start": 9.0,
+      "end": 9.2
+    },
+    {
+      "text": "pra",
+      "start": 9.2,
+      "end": 9.4
+    },
+    {
+      "text": "caralho",
+      "start": 9.4,
+      "end": 11.6
+    },
+    {
+      "text": "irmão",
+      "start": 11.6,
+      "end": 12.3
+    },
+    {
+      "text": "você",
+      "start": 12.3,
+      "end": 12.5
+    },
+    {
+      "text": "vai",
+      "start": 12.5,
+      "end": 12.6
+    },
+    {
+      "text": "me",
+      "start": 12.6,
+      "end": 12.7
+    },
+    {
+      "text": "bater",
+      "start": 12.7,
+      "end": 12.84
+    },
+    {
+      "text": "por",
+      "start": 12.84,
+      "end": 13.14
+    },
+    {
+      "text": "trás",
+      "start": 13.14,
+      "end": 13.62
+    },
+    {
+      "text": "não",
+      "start": 13.62,
+      "end": 17.46
+    },
+    {
+      "text": "vou",
+      "start": 17.46,
+      "end": 17.66
+    },
+    {
+      "text": "me",
+      "start": 17.66,
+      "end": 17.78
+    },
+    {
+      "text": "render",
+      "start": 17.78,
+      "end": 18.0
+    },
+    {
+      "text": "eu",
+      "start": 18.0,
+      "end": 18.34
+    },
+    {
+      "text": "não",
+      "start": 18.34,
+      "end": 18.66
+    },
+    {
+      "text": "vou",
+      "start": 18.66,
+      "end": 18.82
+    },
+    {
+      "text": "me",
+      "start": 18.82,
+      "end": 18.9
+    },
+    {
+      "text": "render",
+      "start": 18.9,
+      "end": 19.12
+    },
+    {
+      "text": "você",
+      "start": 19.12,
+      "end": 20.74
+    },
+    {
+      "text": "é",
+      "start": 20.74,
+      "end": 20.86
+    },
+    {
+      "text": "louca",
+      "start": 20.86,
+      "end": 21.28
+    },
+    {
+      "text": "você",
+      "start": 21.28,
+      "end": 21.52
+    },
+    {
+      "text": "é",
+      "start": 21.52,
+      "end": 21.52
+    },
+    {
+      "text": "louca",
+      "start": 21.52,
+      "end": 22.34
+    },
+    {
+      "text": "ah",
+      "start": 22.34,
+      "end": 22.8
+    },
+    {
+      "text": "tia",
+      "start": 22.8,
+      "end": 22.98
+    },
+    {
+      "text": "você",
+      "start": 22.98,
+      "end": 23.08
+    },
+    {
+      "text": "não",
+      "start": 23.08,
+      "end": 23.2
+    },
+    {
+      "text": "sabe",
+      "start": 23.2,
+      "end": 23.28
+    },
+    {
+      "text": "quem",
+      "start": 23.28,
+      "end": 23.42
+    },
+    {
+      "text": "está",
+      "start": 23.42,
+      "end": 23.58
+    },
+    {
+      "text": "metendo",
+      "start": 23.58,
+      "end": 24.08
+    },
+    {
+      "text": "metendo",
+      "start": 24.08,
+      "end": 24.48
+    },
+    {
+      "text": "não",
+      "start": 24.48,
+      "end": 24.6
+    },
+    {
+      "text": "mexer",
+      "start": 24.6,
+      "end": 26.5
+    },
+    {
+      "text": "nossa",
+      "start": 26.5,
+      "end": 26.9
+    },
+    {
+      "text": "desculpa",
+      "start": 26.9,
+      "end": 27.38
+    },
+    {
+      "text": "desculpa",
+      "start": 27.38,
+      "end": 27.82
+    },
+    {
+      "text": "eu",
+      "start": 27.82,
+      "end": 27.94
+    },
+    {
+      "text": "não",
+      "start": 27.94,
+      "end": 28.06
+    },
+    {
+      "text": "sou",
+      "start": 28.06,
+      "end": 28.26
+    },
+    {
+      "text": "violento",
+      "start": 28.26,
+      "end": 28.74
+    },
+    {
+      "text": "eu",
+      "start": 28.74,
+      "end": 28.84
+    },
+    {
+      "text": "juro",
+      "start": 28.84,
+      "end": 30.26
+    },
+    {
+      "text": "gente",
+      "start": 34.78,
+      "end": 35.58
+    },
+    {
+      "text": "daquele",
+      "start": 35.58,
+      "end": 35.84
+    },
+    {
+      "text": "edite",
+      "start": 35.84,
+      "end": 36.12
+    },
+    {
+      "text": "uma",
+      "start": 36.12,
+      "end": 36.26
+    },
+    {
+      "text": "defesa",
+      "start": 36.26,
+      "end": 36.76
+    },
+    {
+      "text": "come",
+      "start": 36.76,
+      "end": 36.98
+    },
+    {
+      "text": "o",
+      "start": 36.98,
+      "end": 37.18
+    },
+    {
+      "text": "carro",
+      "start": 37.18,
+      "end": 37.42
+    },
+    {
+      "text": "me",
+      "start": 41.42,
+      "end": 42.22
+    },
+    {
+      "text": "ajuda",
+      "start": 42.22,
+      "end": 42.62
+    },
+    {
+      "text": "polícia",
+      "start": 42.62,
+      "end": 43.260000000000005
+    },
+    {
+      "text": "meu",
+      "start": 43.9,
+      "end": 44.72
+    },
+    {
+      "text": "deus",
+      "start": 44.72,
+      "end": 45.68
+    },
+    {
+      "text": "polícia",
+      "start": 45.68,
+      "end": 47.12
+    },
+    {
+      "text": "meu",
+      "start": 47.12,
+      "end": 48.1
+    },
+    {
+      "text": "deus",
+      "start": 48.1,
+      "end": 48.46
+    },
+    {
+      "text": "os",
+      "start": 48.46,
+      "end": 48.66
+    },
+    {
+      "text": "trabalhadores",
+      "start": 48.66,
+      "end": 49.22
+    },
+    {
+      "text": "se",
+      "start": 49.22,
+      "end": 49.44
+    },
+    {
+      "text": "juntaram",
+      "start": 49.44,
+      "end": 49.7
+    },
+    {
+      "text": "contra",
+      "start": 49.7,
+      "end": 50.02
+    },
+    {
+      "text": "mim",
+      "start": 50.02,
+      "end": 50.42
+    },
+    {
+      "text": "o",
+      "start": 51.42,
+      "end": 52.56
+    },
+    {
+      "text": "que",
+      "start": 52.56,
+      "end": 52.56
+    },
+    {
+      "text": "tocou",
+      "start": 53.42,
+      "end": 54.88
+    },
+    {
+      "text": "tocou",
+      "start": 55.42,
+      "end": 56.14
+    },
+    {
+      "text": "polícia",
+      "start": 57.019999999999996,
+      "end": 57.72
+    },
+    {
+      "text": "e",
+      "start": 57.72,
+      "end": 57.9
+    },
+    {
+      "text": "a",
+      "start": 57.9,
+      "end": 58.02
+    },
+    {
+      "text": "revolta",
+      "start": 58.02,
+      "end": 58.14
+    },
+    {
+      "text": "dos",
+      "start": 58.14,
+      "end": 58.34
+    },
+    {
+      "text": "trabalhadores",
+      "start": 58.34,
+      "end": 59.04
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "score": 0.94,
+      "x": 967,
+      "y": 928,
+      "w": 70,
+      "h": 89,
+      "cx": 1002,
+      "cy": 972
+    },
+    {
+      "t": 4.5,
+      "score": 0.69,
+      "x": 169,
+      "y": 873,
+      "w": 80,
+      "h": 86,
+      "cx": 210,
+      "cy": 916
+    },
+    {
+      "t": 8.5,
+      "score": 0.94,
+      "x": 969,
+      "y": 925,
+      "w": 73,
+      "h": 87,
+      "cx": 1005,
+      "cy": 968
+    },
+    {
+      "t": 12.5,
+      "score": 0.94,
+      "x": 964,
+      "y": 922,
+      "w": 70,
+      "h": 88,
+      "cx": 999,
+      "cy": 966
+    },
+    {
+      "t": 16.5,
+      "score": 0.93,
+      "x": 965,
+      "y": 925,
+      "w": 76,
+      "h": 89,
+      "cx": 1003,
+      "cy": 970
+    },
+    {
+      "t": 20.5,
+      "score": 0.94,
+      "x": 968,
+      "y": 925,
+      "w": 70,
+      "h": 87,
+      "cx": 1002,
+      "cy": 968
+    },
+    {
+      "t": 24.5,
+      "score": 0.95,
+      "x": 972,
+      "y": 926,
+      "w": 75,
+      "h": 96,
+      "cx": 1009,
+      "cy": 974
+    },
+    {
+      "t": 28.5,
+      "score": 0.73,
+      "x": 722,
+      "y": 937,
+      "w": 104,
+      "h": 109,
+      "cx": 774,
+      "cy": 991
+    },
+    {
+      "t": 32.5,
+      "score": 0.94,
+      "x": 970,
+      "y": 926,
+      "w": 73,
+      "h": 90,
+      "cx": 1007,
+      "cy": 971
+    },
+    {
+      "t": 36.5,
+      "score": 0.94,
+      "x": 968,
+      "y": 922,
+      "w": 74,
+      "h": 96,
+      "cx": 1005,
+      "cy": 969
+    },
+    {
+      "t": 40.5,
+      "score": 0.94,
+      "x": 963,
+      "y": 928,
+      "w": 67,
+      "h": 89,
+      "cx": 996,
+      "cy": 972
+    },
+    {
+      "t": 44.5,
+      "score": 0.94,
+      "x": 967,
+      "y": 918,
+      "w": 73,
+      "h": 95,
+      "cx": 1004,
+      "cy": 966
+    },
+    {
+      "t": 48.5,
+      "score": 0.94,
+      "x": 969,
+      "y": 922,
+      "w": 74,
+      "h": 90,
+      "cx": 1006,
+      "cy": 967
+    },
+    {
+      "t": 52.5,
+      "score": 0.93,
+      "x": 966,
+      "y": 929,
+      "w": 68,
+      "h": 91,
+      "cx": 1000,
+      "cy": 975
+    },
+    {
+      "t": 56.5,
+      "score": 0.93,
+      "x": 978,
+      "y": 913,
+      "w": 72,
+      "h": 100,
+      "cx": 1014,
+      "cy": 963
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @alanzoka (twitch.tv/alanzoka)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}

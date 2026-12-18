@@ -1,0 +1,12 @@
+{
+  "video": "runs/2026-12-17_alanzoka_briga-garagem/final.mp4",
+  "duracao": 60.0,
+  "palavras_legenda": 75,
+  "palavras_ouvidas": 103,
+  "problemas": [],
+  "sfx": [],
+  "folhas": {
+    "efeitos": "runs/2026-12-17_alanzoka_briga-garagem/auditoria/folha_efeitos.png",
+    "geral": "runs/2026-12-17_alanzoka_briga-garagem/auditoria/folha_geral.png"
+  }
+}

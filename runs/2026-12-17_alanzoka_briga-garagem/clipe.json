@@ -1,0 +1,120 @@
+{
+  "mode": "corte",
+  "language": "pt",
+  "background": "black",
+  "hook": "No GTA 6, uma briga na garagem virou a revolta dos trabalhadores",
+  "hook_seconds": 3.5,
+  "hook_y": 700,
+  "caption_y": 1000,
+  "subs_y": 1180,
+  "emphasis": [
+    "polícia",
+    "trabalhadores",
+    "revolta"
+  ],
+  "sources": {
+    "live": "clip.mp4"
+  },
+  "stack": [
+    {
+      "crop": [
+        1490,
+        490,
+        410,
+        260
+      ],
+      "h": 760,
+      "zoom": true
+    },
+    {
+      "crop": [
+        400,
+        0,
+        1005,
+        1080
+      ],
+      "h": 1160,
+      "zoom": true
+    }
+  ],
+  "segments": [
+    {
+      "src": "live",
+      "start": 0.0,
+      "end": 60.0
+    }
+  ],
+  "words_mode": "manual",
+  "speech_manual": [
+    {
+      "text": "é esse carro que eu preciso, é ele pra caramba, irmão",
+      "start": 5.7,
+      "end": 12.3
+    },
+    {
+      "text": "você vai me bater por trás?",
+      "start": 12.3,
+      "end": 13.62
+    },
+    {
+      "text": "não vou me render, eu não vou me render",
+      "start": 13.62,
+      "end": 19.12
+    },
+    {
+      "text": "você é louca, você é louca",
+      "start": 19.12,
+      "end": 22.34
+    },
+    {
+      "text": "ah tia, você não sabe quem está mexendo",
+      "start": 22.34,
+      "end": 24.6
+    },
+    {
+      "text": "não mexe!",
+      "start": 24.6,
+      "end": 26.5
+    },
+    {
+      "text": "nossa, desculpa, desculpa, eu não sou violento, eu juro",
+      "start": 26.5,
+      "end": 30.26
+    },
+    {
+      "text": "gente, dá uma defesa, come o carro",
+      "start": 34.78,
+      "end": 37.42
+    },
+    {
+      "text": "me ajuda! polícia!",
+      "start": 41.42,
+      "end": 43.26
+    },
+    {
+      "text": "meu deus, polícia, meu deus",
+      "start": 43.9,
+      "end": 48.46
+    },
+    {
+      "text": "os trabalhadores se juntaram contra mim",
+      "start": 48.46,
+      "end": 50.42
+    },
+    {
+      "text": "o que tocou, tocou",
+      "start": 51.42,
+      "end": 56.14
+    },
+    {
+      "text": "polícia e a revolta dos trabalhadores",
+      "start": 57.02,
+      "end": 59.04
+    }
+  ],
+  "sfx": [],
+  "zooms": [],
+  "freezes": [],
+  "annotations": [],
+  "limiter": 0.6
+}

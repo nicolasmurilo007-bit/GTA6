@@ -504,7 +504,8 @@ def render(cfg: dict, workdir: Path, out: Path, whisper_model: str) -> None:
             amix = base + f"[orig];[orig][{len(src_names)}:a]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-12.8:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.6:level=disabled:attack=2:release=40[a]"
             extra_inputs = ["-i", str(sfx_track)]
         else:
-            amix = base + ",loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.78:level=disabled:attack=2:release=40[a]"
+            # "limiter" no config (padrão 0,78, igual ao anterior): clipes com picos entre-amostras altos pedem limite menor
+            amix = base + f",loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit={float(cfg.get('limiter', 0.78))}:level=disabled:attack=2:release=40[a]"
             extra_inputs = []
         graph = ";".join(vparts + aparts + [vconcat, amix])
     else:
