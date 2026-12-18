@@ -1,0 +1,75 @@
+{
+  "mode": "corte",
+  "language": "pt",
+  "background": "black",
+  "hook": "Lucia caiu do alto do navio e o Alan não aguentou",
+  "hook_seconds": 3.5,
+  "hook_y": 700,
+  "caption_y": 1000,
+  "subs_y": 1180,
+  "emphasis": [
+    "caiu",
+    "DEUS",
+    "PERIGO"
+  ],
+  "sources": {
+    "live": "clip.mp4"
+  },
+  "stack": [
+    {
+      "crop": [
+        1992,
+        650,
+        552,
+        350
+      ],
+      "h": 668,
+      "zoom": true
+    },
+    {
+      "crop": [
+        700,
+        0,
+        1139,
+        1320
+      ],
+      "h": 1252,
+      "zoom": true
+    }
+  ],
+  "segments": [
+    {
+      "src": "live",
+      "start": 0.0,
+      "end": 60.0
+    }
+  ],
+  "words_from": "../contexto.json",
+  "sfx": [
+    {
+      "name": "thud",
+      "t": 20.3,
+      "rel_db": -8
+    },
+    {
+      "name": "alert",
+      "t": 39.5,
+      "rel_db": -8
+    }
+  ],
+  "zooms": [
+    {
+      "t": 20.3,
+      "dur": 0.4,
+      "factor": 1.09
+    },
+    {
+      "t": 39.5,
+      "dur": 0.4,
+      "factor": 1.1
+    }
+  ],
+  "freezes": [],
+  "annotations": [],
+  "subs": []
+}

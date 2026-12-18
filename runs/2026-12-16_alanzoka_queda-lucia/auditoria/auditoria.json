@@ -1,0 +1,69 @@
+{
+  "video": "final.mp4",
+  "duracao": 60.0,
+  "palavras_legenda": 63,
+  "palavras_ouvidas": 99,
+  "problemas": [
+    {
+      "tipo": "legenda_rapida",
+      "t": 1.29,
+      "detalhe": "'PRECISA DE' 30 car/s"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 1.29,
+      "detalhe": "escrito 'PRECISA' | ouvido 'precisava'"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 1.89,
+      "detalhe": "'PRA IR ALI,' 31 car/s"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 9.08,
+      "detalhe": "escrito 'CATO, SUBIU' | ouvido 'Cara, eu subi'"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 33.78,
+      "detalhe": "'SE NÃO EU' 30 car/s"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 38.24,
+      "detalhe": "'BEBÊ, VOCÊ' 30 car/s"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 39.1,
+      "detalhe": "'VOCÊ TÁ' 30 car/s"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 43.9,
+      "detalhe": "'VOCÊ TOMOU' 30 car/s"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 56.94,
+      "detalhe": "escrito 'MORADA' | ouvido 'namorada'"
+    }
+  ],
+  "sfx": [
+    {
+      "tipo": "sfx_info",
+      "t": 20.3,
+      "detalhe": "thud | -11.5 dB em relação à fala (fala ali)"
+    },
+    {
+      "tipo": "sfx_info",
+      "t": 39.5,
+      "detalhe": "alert | -11.6 dB em relação à fala (fala ali)"
+    }
+  ],
+  "folhas": {
+    "efeitos": "auditoria/folha_efeitos.png",
+    "geral": "auditoria/folha_geral.png"
+  }
+}
