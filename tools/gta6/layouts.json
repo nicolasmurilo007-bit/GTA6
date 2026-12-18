@@ -275,5 +275,24 @@
       1114
     ],
     "nota": "Cena de JOGO do Alanzoka, clipe 1920x1080 (13/12/2026): câmera no canto INFERIOR DIREITO (x 1486-1904, y 486-798). Gameplay recortada em x 300-1480 e y 0-880 para não pegar câmera, minimapa (x<335, y>880) nem legenda queimada da Twitch (y>940). Usado em runs/2026-12-13_alanzoka_helicoptero. Conferir o quadro se a câmera mudar."
+  },
+  "alanzoka_jogo_stack_1512": {
+    "stack_h": [
+      668,
+      1252
+    ],
+    "crop_camera": [
+      1984,
+      362,
+      560,
+      356
+    ],
+    "crop_gameplay": [
+      700,
+      0,
+      1078,
+      1250
+    ],
+    "nota": "Cena de JOGO do Alanzoka (2560x1440) com câmera no canto superior direito, medida em 15/12/2026 (clipe ele-fez-loucura). Câmera em x 1984-2547, y 362-777; o recorte para em y 718 para tirar o widget 'ÚLTIMO SUB' (y 723-768). Gameplay recortada até y 1250 para fugir da legenda automática da Twitch (começa ~y 1340)."
   }
 }

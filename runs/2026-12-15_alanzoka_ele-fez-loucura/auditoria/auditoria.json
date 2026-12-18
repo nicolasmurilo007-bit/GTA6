@@ -1,0 +1,28 @@
+{
+  "video": "runs/2026-12-15_alanzoka_ele-fez-loucura/final.mp4",
+  "duracao": 31.5,
+  "palavras_legenda": 34,
+  "palavras_ouvidas": 51,
+  "problemas": [
+    {
+      "tipo": "legenda_rapida",
+      "t": 3.8,
+      "detalhe": "'VOU FAZER' 30 car/s"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 30.0,
+      "detalhe": "escrito 'FALEI,' | ouvido ''"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 30.72,
+      "detalhe": "escrito '' | ouvido 'fazer loucura.'"
+    }
+  ],
+  "sfx": [],
+  "folhas": {
+    "efeitos": "runs/2026-12-15_alanzoka_ele-fez-loucura/auditoria/folha_efeitos.png",
+    "geral": "runs/2026-12-15_alanzoka_ele-fez-loucura/auditoria/folha_geral.png"
+  }
+}

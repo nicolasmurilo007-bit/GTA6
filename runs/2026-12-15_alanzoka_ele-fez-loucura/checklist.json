@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-15_alanzoka_ele-fez-loucura",
+  "veredito": "APROVADO",
+  "condicao": "sim, exige aprovação humana antes de publicar: (a) assistir final.mp4 e confirmar se o overlay 'FRACASSO' (citado em titulo.md) é verdadeiro e inequívoco no quadro, ou removê-lo; (b) apagar a linha '[NOTA INTERNA, não publicar]' do descricao.md antes de colar na descrição; (c) confirmar visualmente que não há logo/interface da Twitch nem música na imagem (não consegui inspecionar os quadros do mp4 com as ferramentas disponíveis); (d) conferir diversidade frente aos clipes anteriores do Alanzoka (mesmo molde de layout stack).",
+  "autorizacao": "desconhecida",
+  "aviso": "Crédito na descrição NÃO é autorização do streamer. Não há autorização por escrito registrada do alanzoka. Decisão do usuário (18/11/2026): seguir só com o bloco de créditos, assumindo o risco. Política Take-Two: apenas uso não comercial; manter sem monetização.",
+  "duracao_s": 31.5,
+  "itens": [
+    {
+      "item": "1. Bloco de créditos padrão",
+      "estado": "ok",
+      "detalhe": "descricao.md contém 'Créditos: @alanzoka (twitch.tv/alanzoka)', idêntico ao padrão. Hashtag #alanzoka presente."
+    },
+    {
+      "item": "2. Origem registrada (link, data, minuto)",
+      "estado": "atencao",
+      "detalhe": "Link do clipe Twitch registrado em descricao.md e clipe.json ('fonte'). Não há data nem minuto de origem registrados; não bloqueia (há link), mas completar o registro."
+    },
+    {
+      "item": "3. Rótulo de conteúdo gerado por IA",
+      "estado": "ok",
+      "detalhe": "Sem voz sintética: áudio é do próprio Alan (clipe.json 'text', sem TTS). Rótulo não exigido pela regra. A nota interna pede ligar 'alterado/sintético' por decisão do usuário; tratar como opcional."
+    },
+    {
+      "item": "4. Sem monetização, afiliado, patrocínio ou venda",
+      "estado": "ok",
+      "detalhe": "Nem descrição nem título citam monetização, link de afiliado, patrocínio ou venda. Coerente com a decisão de não monetizar."
+    },
+    {
+      "item": "5. Sem música com direitos ni logo de terceiros",
+      "estado": "atencao",
+      "detalhe": "clipe.json sem sfx nem música declarados e áudio original do streamer. Não inspecionei quadros/áudio do final.mp4 (ferramenta de leitura não suporta mp4); confirmar visualmente ausência de logo/UI da Twitch e de música de terceiros."
+    },
+    {
+      "item": "6. Conteúdo sensível",
+      "estado": "ok",
+      "detalhe": "Transcrição sem xingamento pesado, discriminação, menores, política, conteúdo sexual ou dados pessoais. Rosto na câmera é do próprio streamer (criador do clipe). Sem violência gráfica descrita."
+    },
+    {
+      "item": "7. Duração (só registro)",
+      "estado": "ok",
+      "detalhe": "31.5 s. Abaixo de 1 min (TikTok Creator Rewards não se aplica, pois não monetiza). Apenas registrado."
+    },
+    {
+      "item": "8. Diversidade vs. clipes anteriores",
+      "estado": "atencao",
+      "detalhe": "HANDOFF.md indica que o clipe do Alanzoka de 2026-11-20 é o molde (layout stack, legenda em y=1000) e a rotina publica vários clipes dele. Risco de série parecida ('inautêntico'). Comparar títulos, ganchos e layout com os últimos posts antes de publicar."
+    },
+    {
+      "item": "9. Títulos e descrição sem afirmação falsa",
+      "estado": "atencao",
+      "detalhe": "Título A ('Alanzoka tenta passar por baixo de uma ponte de helicóptero no GTA 6') e descrição ('Ele tentou passar...') não afirmam resultado: ok. Mas titulo.md cita overlay 'FRACASSO' no vídeo, que afirma resultado; não verificado no quadro. Confirmar com o vídeo."
+    },
+    {
+      "item": "10. Nota interna no texto de publicação",
+      "estado": "atencao",
+      "detalhe": "descricao.md contém a linha '[NOTA INTERNA, não publicar]'. Deve ser removida antes de publicar."
+    }
+  ]
+}

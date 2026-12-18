@@ -1,0 +1,7 @@
+{
+  "quando": "2026-12-15 (rotina agendada)",
+  "status": "NAO POSTADO - aguarda aprovacao humana",
+  "motivo": "checklist.json APROVADO, mas a condicao exige OK humano antes de publicar (assistir o final.mp4; confirmar ausencia de logo da Twitch e de musica). Trava da rotina: sem OK humano, nao posta.",
+  "plataformas": {"youtube": null, "tiktok": "fora do escopo por enquanto"},
+  "uso_upload_post": "nao usado"
+}

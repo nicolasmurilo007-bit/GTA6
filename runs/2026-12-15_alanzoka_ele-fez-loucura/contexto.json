@@ -1,0 +1,315 @@
+{
+  "id": "2026-12-15_alanzoka_ele-fez-loucura",
+  "streamer": "alanzoka",
+  "fonte": "https://www.twitch.tv/alanzoka/clip/BrightSecretiveWasabiVoHiYo-5C164hu5htP9lUMA",
+  "duracao_s": 31.5,
+  "recorte": [
+    80,
+    240,
+    1668,
+    944
+  ],
+  "volume": {
+    "lufs": -16.7,
+    "true_peak_db": 0.4
+  },
+  "texto": "Eu vou fazer loucura, eu vou, eu vou, eu vou, eu vou. Cara, acho que eu fiz loucura demais. Cara, eu precisava cara, a ponte estava ali. Eu olhei pra ela, ela olhou pra mim, ela olhou nos meus olhos e ela falou, entre. Eu falei, vou. Eu falei, vou.",
+  "palavras": [
+    {
+      "text": "Eu",
+      "start": 3.320000000000003,
+      "end": 3.8
+    },
+    {
+      "text": "vou",
+      "start": 3.8,
+      "end": 3.9
+    },
+    {
+      "text": "fazer",
+      "start": 3.9,
+      "end": 4.1
+    },
+    {
+      "text": "loucura,",
+      "start": 4.1,
+      "end": 4.38
+    },
+    {
+      "text": "eu",
+      "start": 4.4,
+      "end": 4.68
+    },
+    {
+      "text": "vou,",
+      "start": 4.68,
+      "end": 4.78
+    },
+    {
+      "text": "eu",
+      "start": 4.78,
+      "end": 4.92
+    },
+    {
+      "text": "vou,",
+      "start": 4.92,
+      "end": 5.24
+    },
+    {
+      "text": "eu",
+      "start": 8.9,
+      "end": 8.9
+    },
+    {
+      "text": "vou,",
+      "start": 8.9,
+      "end": 8.9
+    },
+    {
+      "text": "eu",
+      "start": 9.9,
+      "end": 10.12
+    },
+    {
+      "text": "vou.",
+      "start": 10.12,
+      "end": 10.12
+    },
+    {
+      "text": "Cara,",
+      "start": 11.16,
+      "end": 11.52
+    },
+    {
+      "text": "acho",
+      "start": 11.52,
+      "end": 11.64
+    },
+    {
+      "text": "que",
+      "start": 11.64,
+      "end": 11.68
+    },
+    {
+      "text": "eu",
+      "start": 11.68,
+      "end": 11.84
+    },
+    {
+      "text": "fiz",
+      "start": 11.84,
+      "end": 11.96
+    },
+    {
+      "text": "loucura",
+      "start": 11.96,
+      "end": 12.44
+    },
+    {
+      "text": "demais.",
+      "start": 12.44,
+      "end": 12.94
+    },
+    {
+      "text": "Cara,",
+      "start": 17.200000000000003,
+      "end": 17.68
+    },
+    {
+      "text": "eu",
+      "start": 18.02,
+      "end": 18.34
+    },
+    {
+      "text": "precisava",
+      "start": 18.34,
+      "end": 18.92
+    },
+    {
+      "text": "cara,",
+      "start": 18.92,
+      "end": 19.22
+    },
+    {
+      "text": "a",
+      "start": 19.34,
+      "end": 19.46
+    },
+    {
+      "text": "ponte",
+      "start": 19.46,
+      "end": 19.68
+    },
+    {
+      "text": "estava",
+      "start": 19.68,
+      "end": 20.14
+    },
+    {
+      "text": "ali.",
+      "start": 20.14,
+      "end": 20.62
+    },
+    {
+      "text": "Eu",
+      "start": 20.96,
+      "end": 21.12
+    },
+    {
+      "text": "olhei",
+      "start": 21.12,
+      "end": 21.34
+    },
+    {
+      "text": "pra",
+      "start": 21.34,
+      "end": 21.6
+    },
+    {
+      "text": "ela,",
+      "start": 21.6,
+      "end": 21.7
+    },
+    {
+      "text": "ela",
+      "start": 21.74,
+      "end": 21.84
+    },
+    {
+      "text": "olhou",
+      "start": 21.84,
+      "end": 22.04
+    },
+    {
+      "text": "pra",
+      "start": 22.04,
+      "end": 22.32
+    },
+    {
+      "text": "mim,",
+      "start": 22.32,
+      "end": 22.46
+    },
+    {
+      "text": "ela",
+      "start": 22.5,
+      "end": 22.64
+    },
+    {
+      "text": "olhou",
+      "start": 22.64,
+      "end": 22.8
+    },
+    {
+      "text": "nos",
+      "start": 22.8,
+      "end": 22.98
+    },
+    {
+      "text": "meus",
+      "start": 22.98,
+      "end": 23.24
+    },
+    {
+      "text": "olhos",
+      "start": 23.24,
+      "end": 23.5
+    },
+    {
+      "text": "e",
+      "start": 23.5,
+      "end": 23.64
+    },
+    {
+      "text": "ela",
+      "start": 23.64,
+      "end": 23.86
+    },
+    {
+      "text": "falou,",
+      "start": 23.86,
+      "end": 24.14
+    },
+    {
+      "text": "entre.",
+      "start": 24.78,
+      "end": 25.08
+    },
+    {
+      "text": "Eu",
+      "start": 25.2,
+      "end": 25.36
+    },
+    {
+      "text": "falei,",
+      "start": 25.36,
+      "end": 25.66
+    },
+    {
+      "text": "vou.",
+      "start": 26.0,
+      "end": 26.12
+    },
+    {
+      "text": "Eu",
+      "start": 30.0,
+      "end": 30.0
+    },
+    {
+      "text": "falei,",
+      "start": 30.0,
+      "end": 30.0
+    },
+    {
+      "text": "vou.",
+      "start": 30.42,
+      "end": 30.54
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 4.5,
+      "score": 0.71,
+      "x": 573,
+      "y": 971,
+      "w": 51,
+      "h": 63,
+      "cx": 598,
+      "cy": 1003
+    },
+    {
+      "t": 8.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 12.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 16.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 20.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 24.5,
+      "sem_rosto": true
+    },
+    {
+      "t": 28.5,
+      "sem_rosto": true
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @alanzoka (twitch.tv/alanzoka)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}
