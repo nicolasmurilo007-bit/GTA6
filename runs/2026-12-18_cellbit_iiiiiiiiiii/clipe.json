@@ -1,0 +1,181 @@
+{
+  "mode": "corte",
+  "language": "pt",
+  "background": "black",
+  "hook": "Ele jurava que ia conseguir. Spamou X... e se f*deu",
+  "hook_seconds": 3.5,
+  "hook_y": 700,
+  "caption_y": 1000,
+  "subs_y": 1180,
+  "emphasis": [
+    "juro",
+    "spamei",
+    "maluco"
+  ],
+  "sources": {
+    "live": {
+      "path": "clip.mp4"
+    }
+  },
+  "stack": [
+    {
+      "crop": [
+        0,
+        118,
+        456,
+        240
+      ],
+      "h": 668,
+      "zoom": true
+    },
+    {
+      "crop": [
+        456,
+        0,
+        1464,
+        1080
+      ],
+      "h": 1252,
+      "zoom": true
+    }
+  ],
+  "segments": [
+    {
+      "src": "live",
+      "start": 0.0,
+      "end": 15.36
+    }
+  ],
+  "words_from": "../contexto.json",
+  "sfx": [
+    {
+      "name": "swish",
+      "t": 0.05
+    },
+    {
+      "name": "thud",
+      "t": 9.0
+    },
+    {
+      "name": "alert",
+      "t": 10.0
+    }
+  ],
+  "zooms": [
+    {
+      "t": 9.0,
+      "dur": 0.4,
+      "factor": 1.08
+    },
+    {
+      "t": 10.0,
+      "dur": 0.4,
+      "factor": 1.1
+    }
+  ],
+  "freezes": [],
+  "annotations": [],
+  "words_manual": [
+    {
+      "text": "Atenção.",
+      "start": 1.2,
+      "end": 1.76
+    },
+    {
+      "text": "Boa",
+      "start": 2.12,
+      "end": 2.22
+    },
+    {
+      "text": "sorte.",
+      "start": 2.22,
+      "end": 2.5
+    },
+    {
+      "text": "Vai.",
+      "start": 3.62,
+      "end": 3.9
+    },
+    {
+      "text": "Cara,",
+      "start": 9.3,
+      "end": 9.8
+    },
+    {
+      "text": "juro",
+      "start": 9.85,
+      "end": 10.05
+    },
+    {
+      "text": "que",
+      "start": 10.05,
+      "end": 10.17
+    },
+    {
+      "text": "eu",
+      "start": 10.17,
+      "end": 10.26
+    },
+    {
+      "text": "peguei.",
+      "start": 10.26,
+      "end": 10.31
+    },
+    {
+      "text": "Eu",
+      "start": 10.32,
+      "end": 10.52
+    },
+    {
+      "text": "spamei",
+      "start": 10.54,
+      "end": 10.94
+    },
+    {
+      "text": "X,",
+      "start": 10.94,
+      "end": 11.08
+    },
+    {
+      "text": "tá?",
+      "start": 11.16,
+      "end": 11.28
+    },
+    {
+      "text": "Eu",
+      "start": 11.74,
+      "end": 11.94
+    },
+    {
+      "text": "spamei",
+      "start": 11.94,
+      "end": 12.5
+    },
+    {
+      "text": "X.",
+      "start": 12.5,
+      "end": 12.7
+    },
+    {
+      "text": "Eu",
+      "start": 12.82,
+      "end": 13.02
+    },
+    {
+      "text": "spamei",
+      "start": 13.02,
+      "end": 13.68
+    },
+    {
+      "text": "X,",
+      "start": 13.68,
+      "end": 13.86
+    },
+    {
+      "text": "maluco.",
+      "start": 14.0,
+      "end": 14.28
+    }
+  ],
+  "words_mode": "manual"
+}

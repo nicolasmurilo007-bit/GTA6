@@ -1,0 +1,34 @@
+{
+  "video": "runs/2026-12-18_cellbit_iiiiiiiiiii/final.mp4",
+  "duracao": 15.36,
+  "palavras_legenda": 12,
+  "palavras_ouvidas": 18,
+  "problemas": [
+    {
+      "tipo": "legenda_rapida",
+      "t": 10.17,
+      "detalhe": "'EU PEGUEI.' 30 car/s"
+    }
+  ],
+  "sfx": [
+    {
+      "tipo": "sfx_info",
+      "t": 0.05,
+      "detalhe": "swish | -6.6 dB em relação à fala (média da fala; sem fala ali)"
+    },
+    {
+      "tipo": "sfx_info",
+      "t": 9.0,
+      "detalhe": "thud | -6.5 dB em relação à fala (média da fala; sem fala ali)"
+    },
+    {
+      "tipo": "sfx_info",
+      "t": 10.0,
+      "detalhe": "alert | -9.6 dB em relação à fala (fala ali)"
+    }
+  ],
+  "folhas": {
+    "efeitos": "runs/2026-12-18_cellbit_iiiiiiiiiii/auditoria/folha_efeitos.png",
+    "geral": "runs/2026-12-18_cellbit_iiiiiiiiiii/auditoria/folha_geral.png"
+  }
+}

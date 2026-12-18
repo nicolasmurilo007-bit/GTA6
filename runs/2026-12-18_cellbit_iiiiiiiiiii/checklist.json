@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-18_cellbit_iiiiiiiiiii",
+  "veredito": "APROVADO",
+  "condicao": "item 6 (conteúdo sensível) em atencao: exige OK humano antes de publicar",
+  "autorizacao": "desconhecida",
+  "aviso": "Crédito na legenda NÃO é autorização do streamer. Nenhuma autorização por escrito registrada. Risco assumido pelo usuário (18/11/2026); não bloqueia, mas o streamer ou a Take-Two podem pedir remoção.",
+  "duracao_s": 15.4,
+  "itens": [
+    {"item": "bloco de créditos", "estado": "ok", "detalhe": "'Créditos: @cellbit (twitch.tv/cellbit)' no bloco 'Texto para publicar' de descricao.md."},
+    {"item": "origem registrada", "estado": "ok", "detalhe": "link do clipe presente; clipe usado inteiro (0-15,4 s)."},
+    {"item": "rótulo de IA", "estado": "ok", "detalhe": "sem voz sintética (áudio original do Cellbit). Rótulo ligado no envio por decisão do usuário."},
+    {"item": "sem monetização/afiliado/patrocínio/venda", "estado": "ok", "detalhe": "nada em descrição, título, gancho ou capa."},
+    {"item": "música e logos", "estado": "ok", "detalhe": "sem música; só SFX curtos. Logo da Twitch/chat fora do recorte (câmera e chat cortados)."},
+    {"item": "conteúdo sensível", "estado": "atencao", "detalhe": "morte do personagem na tela (texto 'se fodeu' do próprio jogo, ~10-12 s). Violência de jogo e palavrão visível no HUD: exige OK humano antes de publicar. O gancho tem 'f*deu' abrandado."},
+    {"item": "direitos da publicadora", "estado": "atencao", "detalhe": "imagens do GTA 6 (Take-Two): só uso não comercial. Sem monetização. Exige ciência do usuário."}
+  ]
+}
