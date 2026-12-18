@@ -1,0 +1,48 @@
+{
+  "video": "runs/2026-12-14_alanzoka_prisao-gta6/final.mp4",
+  "duracao": 60.0,
+  "palavras_legenda": 65,
+  "palavras_ouvidas": 93,
+  "problemas": [
+    {
+      "tipo": "fala_sem_legenda",
+      "t": 6.74,
+      "detalhe": "'Prólogo.'"
+    },
+    {
+      "tipo": "fala_sem_legenda",
+      "t": 16.12,
+      "detalhe": "'vou...'"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 26.54,
+      "detalhe": "'NOSSA, MAS' 30 car/s"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 27.68,
+      "detalhe": "'VOU MENTIR' 30 car/s"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 28.01,
+      "detalhe": "escrito 'QUE,' | ouvido 'aqui,'"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 31.64,
+      "detalhe": "'PARECE QUE O' 33 car/s"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 35.05,
+      "detalhe": "'A GENTE VAI' 31 car/s"
+    }
+  ],
+  "sfx": [],
+  "folhas": {
+    "efeitos": "runs/2026-12-14_alanzoka_prisao-gta6/auditoria/folha_efeitos.png",
+    "geral": "runs/2026-12-14_alanzoka_prisao-gta6/auditoria/folha_geral.png"
+  }
+}

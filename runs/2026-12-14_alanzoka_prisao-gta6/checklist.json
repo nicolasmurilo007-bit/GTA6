@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-14_alanzoka_prisao-gta6",
+  "veredito": "BLOQUEADO",
+  "condicao": "item 'direitos do jogo' exige OK humano: gameplay de GTA VI (Rockstar/Take-Two) sem autorização registrada",
+  "autorizacao": "desconhecida",
+  "aviso": "Crédito na legenda NÃO é autorização do streamer nem da Rockstar. Trecho de jogo inédito da Rockstar: risco de remoção e strike.",
+  "duracao_s": 60.0,
+  "itens": [
+    {"item": "bloco de créditos", "estado": "ok", "detalhe": "Créditos: @alanzoka (twitch.tv/alanzoka) presente na descrição"},
+    {"item": "origem registrada", "estado": "ok", "detalhe": "link do clipe Twitch e do trecho registrados em descricao.md"},
+    {"item": "rótulo de IA", "estado": "ok", "detalhe": "sem narração por IA; rótulo de IA só em caso de alteração sintética (não há)"},
+    {"item": "direitos do jogo (GTA VI)", "estado": "atencao", "detalhe": "exige OK humano antes de publicar"},
+    {"item": "conteúdo sensível", "estado": "ok", "detalhe": "cena sem nudez no trecho revisado (30 s e 55 s); cena de prisão sem violência explícita. O trecho 0-60 s deve ser revisado de novo na auditoria"}
+  ]
+}
