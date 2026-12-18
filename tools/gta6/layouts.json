@@ -256,5 +256,24 @@
       1160
     ],
     "nota": "Cena de JOGO do Cellbit, clipe 1920x1080 (06/12/2026): câmera FIXA no canto SUPERIOR ESQUERDO (x 0-456, y 115-375); chat e alerta 'A VIDENTE' abaixo (y 380-615) fora do recorte; widget de palpite da Twitch no canto inferior direito (x>1295, y 800-1000) fora do recorte; mapa GPS no início (x 30-335, y 880-1050) fora do recorte."
+  },
+  "alanzoka_stack_camera_inferior_direita": {
+    "crop_camera": [
+      1486,
+      486,
+      418,
+      312
+    ],
+    "crop_gameplay": [
+      300,
+      0,
+      1180,
+      880
+    ],
+    "stack_h": [
+      806,
+      1114
+    ],
+    "nota": "Cena de JOGO do Alanzoka, clipe 1920x1080 (13/12/2026): câmera no canto INFERIOR DIREITO (x 1486-1904, y 486-798). Gameplay recortada em x 300-1480 e y 0-880 para não pegar câmera, minimapa (x<335, y>880) nem legenda queimada da Twitch (y>940). Usado em runs/2026-12-13_alanzoka_helicoptero. Conferir o quadro se a câmera mudar."
   }
 }

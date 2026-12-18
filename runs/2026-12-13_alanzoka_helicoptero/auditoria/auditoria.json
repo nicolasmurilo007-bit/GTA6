@@ -1,0 +1,78 @@
+{
+  "video": "/home/user/GTA6/runs/2026-12-13_alanzoka_helicoptero/final.mp4",
+  "duracao": 30.0,
+  "palavras_legenda": 69,
+  "palavras_ouvidas": 98,
+  "problemas": [
+    {
+      "tipo": "legenda_rapida",
+      "t": 3.08,
+      "detalhe": "'VOCÊ ESTÁ' 30 car/s"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 4.04,
+      "detalhe": "'PORQUE NO' 30 car/s"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 5.62,
+      "detalhe": "'LUTAR COM' 30 car/s"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 11.22,
+      "detalhe": "escrito 'ACHAR' | ouvido 'comprar'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 11.74,
+      "detalhe": "escrito '' | ouvido 'pouco de'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 12.14,
+      "detalhe": "escrito 'DENTRO.' | ouvido ''"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 13.5,
+      "detalhe": "escrito 'PARED,' | ouvido 'ponte,'"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 13.94,
+      "detalhe": "'CORTAREMOS' 30 car/s"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 14.56,
+      "detalhe": "'ENTRADA DO' 30 car/s"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 17.6,
+      "detalhe": "escrito 'PARED' | ouvido 'ponte'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 22.45,
+      "detalhe": "escrito 'DEMO' | ouvido 'demonstração'"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 26.28,
+      "detalhe": "'TEMOS TODO O' 30 car/s"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 26.28,
+      "detalhe": "escrito 'TODO O VENTO. PARECE' | ouvido 'tudo. Olha esse'"
+    }
+  ],
+  "sfx": [],
+  "folhas": {
+    "efeitos": "/home/user/GTA6/runs/2026-12-13_alanzoka_helicoptero/auditoria/folha_efeitos.png",
+    "geral": "/home/user/GTA6/runs/2026-12-13_alanzoka_helicoptero/auditoria/folha_geral.png"
+  }
+}

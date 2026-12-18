@@ -1,0 +1,62 @@
+{
+  "mode": "corte",
+  "language": "pt",
+  "background": "black",
+  "hook": "Alan quer fechar a cidade inteira com uma parede no GTA 6?",
+  "hook_seconds": 3.5,
+  "hook_y": 850,
+  "caption_y": 1000,
+  "subs_y": 1180,
+  "emphasis": [
+    "parede",
+    "oeste",
+    "obstáculo",
+    "vento"
+  ],
+  "sources": {
+    "live": {
+      "path": "clip.mp4"
+    }
+  },
+  "stack": [
+    {
+      "crop": [
+        1486,
+        486,
+        418,
+        312
+      ],
+      "h": 806,
+      "zoom": false
+    },
+    {
+      "crop": [
+        300,
+        0,
+        1180,
+        880
+      ],
+      "h": 1114,
+      "zoom": true
+    }
+  ],
+  "segments": [
+    {
+      "src": "live",
+      "start": 0.0,
+      "end": 30.0
+    }
+  ],
+  "words_from": "../contexto.json",
+  "sfx": [],
+  "zooms": [
+    {
+      "t": 12.56,
+      "dur": 0.4,
+      "factor": 1.08
+    }
+  ],
+  "freezes": [],
+  "annotations": [],
+  "subs": []
+}
