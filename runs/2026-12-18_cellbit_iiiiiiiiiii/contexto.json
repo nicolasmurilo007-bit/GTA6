@@ -1,0 +1,162 @@
+{
+  "id": "2026-12-18_cellbit_iiiiiiiiiii",
+  "streamer": "cellbit",
+  "fonte": "https://www.twitch.tv/cellbit/clip/RespectfulInnocentCamelNerfRedBlaster-jVyq-_K88bt7fu4C",
+  "duracao_s": 15.36,
+  "recorte": null,
+  "volume": {
+    "lufs": -21.0,
+    "true_peak_db": -1.9
+  },
+  "texto": "Atenção. Boa sorte. Vai. Cara, juro que eu peguei. Eu spamei X, tá? Eu spamei X. Eu spamei X, maluco.",
+  "palavras": [
+    {
+      "text": "Atenção.",
+      "start": 1.2000000000000013,
+      "end": 1.76
+    },
+    {
+      "text": "Boa",
+      "start": 2.12,
+      "end": 2.22
+    },
+    {
+      "text": "sorte.",
+      "start": 2.22,
+      "end": 2.5
+    },
+    {
+      "text": "Vai.",
+      "start": 3.62,
+      "end": 3.62
+    },
+    {
+      "text": "Cara,",
+      "start": 6.22,
+      "end": 6.22
+    },
+    {
+      "text": "juro",
+      "start": 6.22,
+      "end": 6.22
+    },
+    {
+      "text": "que",
+      "start": 6.22,
+      "end": 6.22
+    },
+    {
+      "text": "eu",
+      "start": 6.22,
+      "end": 6.22
+    },
+    {
+      "text": "peguei.",
+      "start": 6.22,
+      "end": 10.32
+    },
+    {
+      "text": "Eu",
+      "start": 10.32,
+      "end": 10.54
+    },
+    {
+      "text": "spamei",
+      "start": 10.54,
+      "end": 10.94
+    },
+    {
+      "text": "X,",
+      "start": 10.94,
+      "end": 11.08
+    },
+    {
+      "text": "tá?",
+      "start": 11.16,
+      "end": 11.28
+    },
+    {
+      "text": "Eu",
+      "start": 11.74,
+      "end": 11.94
+    },
+    {
+      "text": "spamei",
+      "start": 11.94,
+      "end": 12.5
+    },
+    {
+      "text": "X.",
+      "start": 12.5,
+      "end": 12.7
+    },
+    {
+      "text": "Eu",
+      "start": 12.82,
+      "end": 13.02
+    },
+    {
+      "text": "spamei",
+      "start": 13.02,
+      "end": 13.68
+    },
+    {
+      "text": "X,",
+      "start": 13.68,
+      "end": 13.86
+    },
+    {
+      "text": "maluco.",
+      "start": 14.0,
+      "end": 14.28
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "score": 0.91,
+      "x": 69,
+      "y": 767,
+      "w": 45,
+      "h": 62,
+      "cx": 91,
+      "cy": 798
+    },
+    {
+      "t": 4.5,
+      "score": 0.9,
+      "x": 70,
+      "y": 763,
+      "w": 44,
+      "h": 62,
+      "cx": 92,
+      "cy": 794
+    },
+    {
+      "t": 8.5,
+      "score": 0.93,
+      "x": 64,
+      "y": 757,
+      "w": 35,
+      "h": 45,
+      "cx": 81,
+      "cy": 779
+    },
+    {
+      "t": 12.5,
+      "score": 0.89,
+      "x": 40,
+      "y": 779,
+      "w": 42,
+      "h": 52,
+      "cx": 61,
+      "cy": 805
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @cellbit (twitch.tv/cellbit)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}

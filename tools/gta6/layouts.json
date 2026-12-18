@@ -294,5 +294,30 @@
       1250
     ],
     "nota": "Cena de JOGO do Alanzoka (2560x1440) com câmera no canto superior direito, medida em 15/12/2026 (clipe ele-fez-loucura). Câmera em x 1984-2547, y 362-777; o recorte para em y 718 para tirar o widget 'ÚLTIMO SUB' (y 723-768). Gameplay recortada até y 1250 para fugir da legenda automática da Twitch (começa ~y 1340)."
+  },
+  "cellbit_jogo_stack_2026_12_18": {
+    "stack": [
+      {
+        "crop": [
+          0,
+          118,
+          456,
+          240
+        ],
+        "h": 668,
+        "zoom": true
+      },
+      {
+        "crop": [
+          456,
+          0,
+          1464,
+          1080
+        ],
+        "h": 1252,
+        "zoom": true
+      }
+    ],
+    "nota": "Cena de JOGO tela cheia do Cellbit, clipe 1920x1080 (18/12/2026): câmera no canto SUPERIOR ESQUERDO (x 0-456, y 118-358; abaixo dela o chat começa em y~365). Recorte da câmera até y 358 para não pegar o chat. Gameplay à direita da câmera (x>=456) para não repetir a câmera nem o chat. Medido no quadro 0,5 s e 8 s; conferir a posição da câmera em cada clipe."
   }
 }
