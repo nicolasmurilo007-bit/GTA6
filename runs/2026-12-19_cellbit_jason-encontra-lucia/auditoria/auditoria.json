@@ -1,0 +1,48 @@
+{
+  "video": "runs/2026-12-19_cellbit_jason-encontra-lucia/final.mp4",
+  "duracao": 31.07,
+  "palavras_legenda": 23,
+  "palavras_ouvidas": 30,
+  "problemas": [
+    {
+      "tipo": "fala_sem_legenda",
+      "t": 7.16,
+      "detalhe": "'aqui'"
+    },
+    {
+      "tipo": "fala_sem_legenda",
+      "t": 21.98,
+      "detalhe": "'alô'"
+    },
+    {
+      "tipo": "fala_sem_legenda",
+      "t": 25.52,
+      "detalhe": "'Motom,'"
+    },
+    {
+      "tipo": "fala_sem_legenda",
+      "t": 26.62,
+      "detalhe": "'Ac'"
+    },
+    {
+      "tipo": "fala_sem_legenda",
+      "t": 26.9,
+      "detalhe": "'-Iam'"
+    },
+    {
+      "tipo": "fala_sem_legenda",
+      "t": 27.18,
+      "detalhe": "'SR'"
+    },
+    {
+      "tipo": "fala_sem_legenda",
+      "t": 27.4,
+      "detalhe": "'-M.'"
+    }
+  ],
+  "sfx": [],
+  "folhas": {
+    "efeitos": "runs/2026-12-19_cellbit_jason-encontra-lucia/auditoria/folha_efeitos.png",
+    "geral": "runs/2026-12-19_cellbit_jason-encontra-lucia/auditoria/folha_geral.png"
+  }
+}

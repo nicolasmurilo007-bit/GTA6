@@ -1,0 +1,237 @@
+{
+  "id": "2026-12-19_cellbit_jason-encontra-lucia",
+  "streamer": "cellbit",
+  "fonte": "https://www.twitch.tv/cellbit/clip/PuzzledCoweringSandwichKappa-n65n3-SgY5LTbUvH",
+  "duracao_s": 31.07,
+  "recorte": null,
+  "volume": {
+    "lufs": -20.8,
+    "true_peak_db": -2.7
+  },
+  "texto": "E aí, quem é essa gatinha aqui? E aí? Oloco, porra, sou eu! Porra, sou eu, caralho! Alô? O cara esqueceu de mim. Pô, que um culo!",
+  "palavras": [
+    {
+      "text": "E",
+      "start": 1.4599999999999955,
+      "end": 2.26
+    },
+    {
+      "text": "aí,",
+      "start": 2.26,
+      "end": 2.4
+    },
+    {
+      "text": "quem",
+      "start": 2.4,
+      "end": 2.52
+    },
+    {
+      "text": "é",
+      "start": 2.52,
+      "end": 2.78
+    },
+    {
+      "text": "essa",
+      "start": 2.78,
+      "end": 3.38
+    },
+    {
+      "text": "gatinha",
+      "start": 3.38,
+      "end": 3.98
+    },
+    {
+      "text": "aqui?",
+      "start": 3.98,
+      "end": 5.2
+    },
+    {
+      "text": "E",
+      "start": 7.86,
+      "end": 7.86
+    },
+    {
+      "text": "aí?",
+      "start": 7.86,
+      "end": 8.36
+    },
+    {
+      "text": "Oloco,",
+      "start": 11.0,
+      "end": 11.3
+    },
+    {
+      "text": "porra,",
+      "start": 11.32,
+      "end": 11.44
+    },
+    {
+      "text": "sou",
+      "start": 11.46,
+      "end": 11.64
+    },
+    {
+      "text": "eu!",
+      "start": 11.64,
+      "end": 12.34
+    },
+    {
+      "text": "Porra,",
+      "start": 14.54,
+      "end": 15.34
+    },
+    {
+      "text": "sou",
+      "start": 15.36,
+      "end": 15.56
+    },
+    {
+      "text": "eu,",
+      "start": 15.56,
+      "end": 15.78
+    },
+    {
+      "text": "caralho!",
+      "start": 15.82,
+      "end": 17.82
+    },
+    {
+      "text": "Alô?",
+      "start": 19.28,
+      "end": 20.08
+    },
+    {
+      "text": "O",
+      "start": 23.02,
+      "end": 23.04
+    },
+    {
+      "text": "cara",
+      "start": 23.04,
+      "end": 23.22
+    },
+    {
+      "text": "esqueceu",
+      "start": 23.22,
+      "end": 23.62
+    },
+    {
+      "text": "de",
+      "start": 23.62,
+      "end": 23.78
+    },
+    {
+      "text": "mim.",
+      "start": 23.78,
+      "end": 24.78
+    },
+    {
+      "text": "Pô,",
+      "start": 29.86,
+      "end": 30.18
+    },
+    {
+      "text": "que",
+      "start": 30.32,
+      "end": 30.42
+    },
+    {
+      "text": "um",
+      "start": 30.42,
+      "end": 30.64
+    },
+    {
+      "text": "culo!",
+      "start": 30.64,
+      "end": 30.82
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "score": 0.93,
+      "x": 969,
+      "y": 789,
+      "w": 34,
+      "h": 48,
+      "cx": 986,
+      "cy": 813
+    },
+    {
+      "t": 4.5,
+      "score": 0.92,
+      "x": 970,
+      "y": 795,
+      "w": 36,
+      "h": 50,
+      "cx": 988,
+      "cy": 820
+    },
+    {
+      "t": 8.5,
+      "score": 0.92,
+      "x": 973,
+      "y": 795,
+      "w": 35,
+      "h": 50,
+      "cx": 990,
+      "cy": 820
+    },
+    {
+      "t": 12.5,
+      "score": 0.93,
+      "x": 969,
+      "y": 789,
+      "w": 36,
+      "h": 51,
+      "cx": 987,
+      "cy": 814
+    },
+    {
+      "t": 16.5,
+      "score": 0.91,
+      "x": 965,
+      "y": 791,
+      "w": 31,
+      "h": 47,
+      "cx": 981,
+      "cy": 814
+    },
+    {
+      "t": 20.5,
+      "score": 0.89,
+      "x": 430,
+      "y": 888,
+      "w": 37,
+      "h": 49,
+      "cx": 449,
+      "cy": 913
+    },
+    {
+      "t": 24.5,
+      "score": 0.92,
+      "x": 969,
+      "y": 789,
+      "w": 35,
+      "h": 50,
+      "cx": 986,
+      "cy": 814
+    },
+    {
+      "t": 28.5,
+      "score": 0.91,
+      "x": 982,
+      "y": 786,
+      "w": 31,
+      "h": 50,
+      "cx": 997,
+      "cy": 811
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @cellbit (twitch.tv/cellbit)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}

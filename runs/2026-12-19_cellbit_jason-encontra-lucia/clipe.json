@@ -1,0 +1,31 @@
+{
+  "mode": "corte",
+  "language": "pt",
+  "background": "black",
+  "hook": "Cellbit vê a Lucia no GTA 6 e grita: \"sou eu!\"",
+  "hook_seconds": 3.5,
+  "hook_y": 700,
+  "caption_y": 1000,
+  "emphasis": ["gatinha", "eu", "mim", "alô"],
+  "sources": {"live": {"path": "clip.mp4"}},
+  "stack": [
+    {"crop": [1456, 172, 464, 262], "h": 610, "zoom": true},
+    {"crop": [575, 0, 775, 940], "h": 1310, "zoom": true}
+  ],
+  "segments": [{"src": "live", "start": 0.0, "end": 31.07}],
+  "words_from": "../contexto.json",
+  "words_mode": "manual",
+  "speech_manual": [
+    {"text": "E aí, quem é essa gatinha aqui?", "start": 1.46, "end": 5.2},
+    {"text": "E aí?", "start": 7.86, "end": 8.36},
+    {"text": "Oloco, p*rra, sou eu!", "start": 11.0, "end": 12.34},
+    {"text": "P*rra, sou eu, c*ralho!", "start": 14.54, "end": 17.82},
+    {"text": "Alô?", "start": 19.28, "end": 20.08},
+    {"text": "O cara esqueceu de mim.", "start": 23.02, "end": 24.78},
+    {"text": "Pô, que um c*ulo!", "start": 29.86, "end": 30.82}
+  ],
+  "sfx": [],
+  "zooms": [],
+  "freezes": [],
+  "annotations": []
+}
