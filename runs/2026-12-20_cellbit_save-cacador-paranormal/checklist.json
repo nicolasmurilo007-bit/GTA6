@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-20_cellbit_save-cacador-paranormal",
+  "veredito": "BLOQUEADO",
+  "condicao": "Postagem automática bloqueada: item 6 (conteúdo sensível) em atencao exige OK humano antes de publicar. Palavrões falados sem censura no áudio ('piaça', 'fudado'); a legenda mascara só 'f*dado'. Item 8 (diversidade) também em atencao: mesmo layout e mesmo padrão de gancho do 2026-11-21_cellbit_pe-grande-sapo.",
+  "autorizacao": "desconhecida",
+  "aviso": "Crédito na legenda NÃO é autorização do streamer. Nenhuma autorização por escrito registrada. Risco assumido pelo usuário (18/11/2026); não bloqueia, mas o streamer ou a Take-Two podem pedir remoção.",
+  "duracao_s": 30.02,
+  "itens": [
+    {"item": "bloco de créditos", "estado": "ok", "detalhe": "'Créditos: @cellbit (twitch.tv/cellbit)' idêntico ao padrão no bloco 'Texto para publicar' de descricao.md. titulo.md (YouTube) não traz o crédito; ele fica na descrição."},
+    {"item": "origem registrada", "estado": "atencao", "detalhe": "link do clipe presente (twitch.tv/cellbit/clip/GorgeousRealOilTheRinger-SUC8HG_Vh8Lt-wZk); clipe usado inteiro (0-30 s, recorte null); faltam data e minuto do VOD de origem."},
+    {"item": "rótulo de IA", "estado": "ok", "detalhe": "sem voz sintética (áudio original do streamer; swish e ding são efeitos, não voz). Regra não exige o rótulo aqui, mas o plano do usuário manda ligá-lo no envio (YouTube: conteúdo alterado/sintético = Sim). Confirmar no envio."},
+    {"item": "sem monetização/afiliado/patrocínio/venda", "estado": "ok", "detalhe": "nada em descrição, título ou capa. Confirmar que a conta não monetiza e não tem afiliado ativo."},
+    {"item": "música e logos", "estado": "ok", "detalhe": "sem trilha listada no clipe.json (só SFX curtos); o clipe tem 30 s, abaixo do limite de 1 min. Nenhum logo de plataforma visível em capa.png nem folha_geral.png (apenas marca do jogo)."},
+    {"item": "conteúdo sensível", "estado": "atencao", "detalhe": "palavrões falados sem censura no áudio: 'piaça' (fala 'essa piaça é fácil') e 'fudado' (legenda mostra só 'f*dado'). Sem discriminação, menores ou política. Violência leve (moto, sem sangue). Exige aprovação humana antes de postar."},
+    {"item": "duração", "estado": "ok", "detalhe": "30,02 s (só registro; sem monetização, o mínimo de 1 min do Creator Rewards não se aplica)."},
+    {"item": "diversidade", "estado": "atencao", "detalhe": "mesmo layout empilhado (webcam em cima, gameplay embaixo, legenda amarela na tela) e mesmo padrão de gancho 'Cellbit ... no GTA 6' do 2026-11-21_cellbit_pe-grande-sapo. Títulos diferentes. Se a série crescer, variar layout e gancho para não cair em conteúdo inautêntico."},
+    {"item": "direitos da Take-Two/Rockstar (gameplay)", "estado": "atencao", "detalhe": "imagens do GTA 6 são material da Rockstar/Take-Two. A política tolera só uso não comercial, sem spoiler intencional de enredo; o clipe mostra cena de moto com companheiro (sem spoiler óbvio). Sem autorização registrada: risco assumido pelo usuário, não bloqueia."},
+    {"item": "identidade de terceiros", "estado": "ok", "detalhe": "só o streamer aparece na webcam. Silhuetas no fundo da webcam não são identificáveis. Sem outras pessoas, marcas ou identidades de terceiros no clipe."},
+    {"item": "autorização do streamer", "estado": "atencao", "detalhe": "desconhecida: nenhuma autorização por escrito registrada. Decisão do usuário (18/11/2026) segue com cortes de streamer mantendo só o bloco de créditos; não bloqueia, mas mantém o aviso."}
+  ]
+}
