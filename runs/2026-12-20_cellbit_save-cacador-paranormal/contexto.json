@@ -1,0 +1,482 @@
+{
+  "id": "2026-12-20_cellbit_save-cacador-paranormal",
+  "streamer": "cellbit",
+  "fonte": "https://www.twitch.tv/cellbit/clip/GorgeousRealOilTheRinger-SUC8HG_Vh8Lt-wZk",
+  "duracao_s": 30.02,
+  "recorte": null,
+  "volume": {
+    "lufs": -26.8,
+    "true_peak_db": -5.7
+  },
+  "texto": "Vamos sair do asfalto e ficar perto. Então por que você me trouxe se essa piaça é fácil? É só ver se você consegue andar. Ok, deixe -me saber qual é a ideia. Não, não é tão sério. Apenas continue comigo. Se eu consigo controlar, vai ser fácil pra você. Por quê? Porque eu ainda estou meio que fudado da última noite. Oh, legal. Não acostumando com a roupa e o cabelo do Jason. Não, não.",
+  "palavras": [
+    {
+      "text": "Vamos",
+      "start": 3.019999999999995,
+      "end": 3.46
+    },
+    {
+      "text": "sair",
+      "start": 3.46,
+      "end": 3.66
+    },
+    {
+      "text": "do",
+      "start": 3.66,
+      "end": 3.9
+    },
+    {
+      "text": "asfalto",
+      "start": 3.9,
+      "end": 4.6
+    },
+    {
+      "text": "e",
+      "start": 4.6,
+      "end": 4.86
+    },
+    {
+      "text": "ficar",
+      "start": 4.86,
+      "end": 4.96
+    },
+    {
+      "text": "perto.",
+      "start": 4.96,
+      "end": 5.78
+    },
+    {
+      "text": "Então",
+      "start": 7.74,
+      "end": 8.18
+    },
+    {
+      "text": "por",
+      "start": 8.18,
+      "end": 8.26
+    },
+    {
+      "text": "que",
+      "start": 8.26,
+      "end": 8.26
+    },
+    {
+      "text": "você",
+      "start": 8.26,
+      "end": 8.4
+    },
+    {
+      "text": "me",
+      "start": 8.4,
+      "end": 8.64
+    },
+    {
+      "text": "trouxe",
+      "start": 8.64,
+      "end": 8.68
+    },
+    {
+      "text": "se",
+      "start": 8.68,
+      "end": 8.84
+    },
+    {
+      "text": "essa",
+      "start": 8.84,
+      "end": 9.2
+    },
+    {
+      "text": "piaça",
+      "start": 9.2,
+      "end": 9.26
+    },
+    {
+      "text": "é",
+      "start": 9.26,
+      "end": 9.4
+    },
+    {
+      "text": "fácil?",
+      "start": 9.4,
+      "end": 9.58
+    },
+    {
+      "text": "É",
+      "start": 9.96,
+      "end": 10.34
+    },
+    {
+      "text": "só",
+      "start": 10.34,
+      "end": 10.34
+    },
+    {
+      "text": "ver",
+      "start": 10.34,
+      "end": 10.48
+    },
+    {
+      "text": "se",
+      "start": 10.48,
+      "end": 10.64
+    },
+    {
+      "text": "você",
+      "start": 10.64,
+      "end": 10.94
+    },
+    {
+      "text": "consegue",
+      "start": 10.94,
+      "end": 10.94
+    },
+    {
+      "text": "andar.",
+      "start": 10.94,
+      "end": 11.2
+    },
+    {
+      "text": "Ok,",
+      "start": 11.699999999999996,
+      "end": 12.14
+    },
+    {
+      "text": "deixe",
+      "start": 12.78,
+      "end": 12.94
+    },
+    {
+      "text": "-me",
+      "start": 12.94,
+      "end": 13.16
+    },
+    {
+      "text": "saber",
+      "start": 13.16,
+      "end": 13.16
+    },
+    {
+      "text": "qual",
+      "start": 13.16,
+      "end": 13.28
+    },
+    {
+      "text": "é",
+      "start": 13.28,
+      "end": 13.38
+    },
+    {
+      "text": "a",
+      "start": 13.38,
+      "end": 13.64
+    },
+    {
+      "text": "ideia.",
+      "start": 13.64,
+      "end": 13.64
+    },
+    {
+      "text": "Não,",
+      "start": 13.92,
+      "end": 14.36
+    },
+    {
+      "text": "não",
+      "start": 14.36,
+      "end": 14.5
+    },
+    {
+      "text": "é",
+      "start": 14.5,
+      "end": 14.5
+    },
+    {
+      "text": "tão",
+      "start": 14.5,
+      "end": 14.72
+    },
+    {
+      "text": "sério.",
+      "start": 14.72,
+      "end": 15.2
+    },
+    {
+      "text": "Apenas",
+      "start": 15.7,
+      "end": 15.88
+    },
+    {
+      "text": "continue",
+      "start": 15.88,
+      "end": 16.12
+    },
+    {
+      "text": "comigo.",
+      "start": 16.12,
+      "end": 16.48
+    },
+    {
+      "text": "Se",
+      "start": 17.02,
+      "end": 17.2
+    },
+    {
+      "text": "eu",
+      "start": 17.2,
+      "end": 17.36
+    },
+    {
+      "text": "consigo",
+      "start": 17.36,
+      "end": 17.42
+    },
+    {
+      "text": "controlar,",
+      "start": 17.42,
+      "end": 17.7
+    },
+    {
+      "text": "vai",
+      "start": 17.8,
+      "end": 17.98
+    },
+    {
+      "text": "ser",
+      "start": 17.98,
+      "end": 18.06
+    },
+    {
+      "text": "fácil",
+      "start": 18.06,
+      "end": 18.36
+    },
+    {
+      "text": "pra",
+      "start": 18.36,
+      "end": 18.54
+    },
+    {
+      "text": "você.",
+      "start": 18.54,
+      "end": 18.76
+    },
+    {
+      "text": "Por",
+      "start": 19.4,
+      "end": 19.78
+    },
+    {
+      "text": "quê?",
+      "start": 19.78,
+      "end": 19.88
+    },
+    {
+      "text": "Porque",
+      "start": 20.14,
+      "end": 20.52
+    },
+    {
+      "text": "eu",
+      "start": 20.52,
+      "end": 20.56
+    },
+    {
+      "text": "ainda",
+      "start": 20.56,
+      "end": 20.72
+    },
+    {
+      "text": "estou",
+      "start": 20.72,
+      "end": 20.72
+    },
+    {
+      "text": "meio",
+      "start": 20.72,
+      "end": 20.88
+    },
+    {
+      "text": "que",
+      "start": 20.88,
+      "end": 21.1
+    },
+    {
+      "text": "fudado",
+      "start": 21.1,
+      "end": 21.34
+    },
+    {
+      "text": "da",
+      "start": 21.34,
+      "end": 21.62
+    },
+    {
+      "text": "última",
+      "start": 21.62,
+      "end": 21.88
+    },
+    {
+      "text": "noite.",
+      "start": 21.88,
+      "end": 22.08
+    },
+    {
+      "text": "Oh,",
+      "start": 22.52,
+      "end": 22.7
+    },
+    {
+      "text": "legal.",
+      "start": 23.16,
+      "end": 23.16
+    },
+    {
+      "text": "Não",
+      "start": 25.7,
+      "end": 25.9
+    },
+    {
+      "text": "acostumando",
+      "start": 25.9,
+      "end": 26.36
+    },
+    {
+      "text": "com",
+      "start": 26.36,
+      "end": 27.12
+    },
+    {
+      "text": "a",
+      "start": 27.12,
+      "end": 27.24
+    },
+    {
+      "text": "roupa",
+      "start": 27.24,
+      "end": 27.54
+    },
+    {
+      "text": "e",
+      "start": 27.54,
+      "end": 28.76
+    },
+    {
+      "text": "o",
+      "start": 28.76,
+      "end": 28.9
+    },
+    {
+      "text": "cabelo",
+      "start": 28.9,
+      "end": 29.3
+    },
+    {
+      "text": "do",
+      "start": 29.3,
+      "end": 29.44
+    },
+    {
+      "text": "Jason.",
+      "start": 29.44,
+      "end": 29.72
+    },
+    {
+      "text": "Não,",
+      "start": 29.76,
+      "end": 29.98
+    },
+    {
+      "text": "não.",
+      "start": 29.98,
+      "end": 29.98
+    }
+  ],
+  "rostos": [
+    {
+      "t": 0.5,
+      "score": 0.92,
+      "x": 926,
+      "y": 796,
+      "w": 53,
+      "h": 73,
+      "cx": 953,
+      "cy": 832
+    },
+    {
+      "t": 4.5,
+      "score": 0.92,
+      "x": 930,
+      "y": 796,
+      "w": 51,
+      "h": 69,
+      "cx": 956,
+      "cy": 830
+    },
+    {
+      "t": 8.5,
+      "score": 0.92,
+      "x": 928,
+      "y": 794,
+      "w": 55,
+      "h": 71,
+      "cx": 956,
+      "cy": 830
+    },
+    {
+      "t": 12.5,
+      "score": 0.92,
+      "x": 932,
+      "y": 794,
+      "w": 53,
+      "h": 72,
+      "cx": 959,
+      "cy": 830
+    },
+    {
+      "t": 16.5,
+      "score": 0.91,
+      "x": 932,
+      "y": 798,
+      "w": 53,
+      "h": 71,
+      "cx": 958,
+      "cy": 833
+    },
+    {
+      "t": 20.5,
+      "score": 0.92,
+      "x": 922,
+      "y": 797,
+      "w": 55,
+      "h": 72,
+      "cx": 950,
+      "cy": 833
+    },
+    {
+      "t": 24.5,
+      "score": 0.9,
+      "x": 917,
+      "y": 799,
+      "w": 54,
+      "h": 69,
+      "cx": 945,
+      "cy": 834
+    },
+    {
+      "t": 28.5,
+      "score": 0.9,
+      "x": 922,
+      "y": 791,
+      "w": 57,
+      "h": 76,
+      "cx": 951,
+      "cy": 829
+    }
+  ],
+  "bloco_de_creditos": "Créditos: @cellbit (twitch.tv/cellbit)",
+  "arquivos": {
+    "video": "source/clip.mp4",
+    "config_render": "clipe.json",
+    "quadros": "frames/"
+  }
+}

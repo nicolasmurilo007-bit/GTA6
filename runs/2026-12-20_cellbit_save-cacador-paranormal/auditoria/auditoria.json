@@ -1,0 +1,99 @@
+{
+  "video": "runs/2026-12-20_cellbit_save-cacador-paranormal/final.mp4",
+  "duracao": 30.02,
+  "palavras_legenda": 55,
+  "palavras_ouvidas": 57,
+  "problemas": [
+    {
+      "tipo": "legenda_texto",
+      "t": 3.02,
+      "detalhe": "escrito 'VAMOS SAIR DO ASFALTO E FICAR PERTO, QUE' | ouvido ''"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 8.8,
+      "detalhe": "'TROUXE SE' 30 car/s"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 9.1,
+      "detalhe": "escrito 'ESSA PARADA' | ouvido 'o talbão'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 12.14,
+      "detalhe": "escrito 'DEIXA EU' | ouvido 'Deixe -me'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 13.16,
+      "detalhe": "escrito 'QUAL É A' | ouvido 'uma ótima'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 14.36,
+      "detalhe": "escrito '' | ouvido 'isso'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 15.92,
+      "detalhe": "escrito 'CONTINUA' | ouvido 'continue'"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 17.36,
+      "detalhe": "'CONSIGO' 30 car/s"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 17.36,
+      "detalhe": "escrito 'CONSIGO CONTROLAR, VAI SER' | ouvido 'puder lidar com isso, seria'"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 17.93,
+      "detalhe": "'VAI SER' 30 car/s"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 18.38,
+      "detalhe": "escrito 'PRA' | ouvido 'para'"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 20.79,
+      "detalhe": "'ESTOU MEIO' 30 car/s"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 20.79,
+      "detalhe": "escrito 'MEIO QUE F*DADO DA ÚLTIMA' | ouvido 'fudidinho desde a'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 22.52,
+      "detalhe": "escrito '' | ouvido 'anterior.'"
+    },
+    {
+      "tipo": "legenda_texto",
+      "t": 25.7,
+      "detalhe": "escrito 'NÃO ACOSTUMANDO COM A ROUPA E O CABELO DO JASON. NÃO, NÃO.' | ouvido ''"
+    }
+  ],
+  "sfx": [
+    {
+      "tipo": "sfx_info",
+      "t": 0.05,
+      "detalhe": "swish | -6.6 dB em relação à fala (média da fala; sem fala ali)"
+    },
+    {
+      "tipo": "sfx_info",
+      "t": 24.4,
+      "detalhe": "ding | -6.7 dB em relação à fala (média da fala; sem fala ali)"
+    }
+  ],
+  "folhas": {
+    "efeitos": "runs/2026-12-20_cellbit_save-cacador-paranormal/auditoria/folha_efeitos.png",
+    "geral": "runs/2026-12-20_cellbit_save-cacador-paranormal/auditoria/folha_geral.png"
+  }
+}

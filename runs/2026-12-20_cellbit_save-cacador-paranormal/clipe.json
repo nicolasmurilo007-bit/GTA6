@@ -1,0 +1,72 @@
+{
+  "mode": "corte",
+  "language": "pt",
+  "background": "black",
+  "hook": "Cellbit não se acostuma com o cabelo do Jason",
+  "hook_seconds": 3.5,
+  "hook_y": 700,
+  "caption_y": 1000,
+  "subs_y": 1180,
+  "emphasis": [
+    "jason",
+    "legal",
+    "fácil",
+    "sério"
+  ],
+  "sources": {
+    "live": {
+      "path": "clip.mp4"
+    }
+  },
+  "stack": [
+    {
+      "crop": [
+        1396,
+        174,
+        524,
+        292
+      ],
+      "h": 602,
+      "zoom": true
+    },
+    {
+      "crop": [
+        600,
+        0,
+        737,
+        900
+      ],
+      "h": 1318,
+      "zoom": true
+    }
+  ],
+  "segments": [
+    {
+      "src": "live",
+      "start": 0.0,
+      "end": 30.02
+    }
+  ],
+  "words_from": "../contexto.json",
+  "text": "Vamos sair do asfalto e ficar perto, que então, por que você me trouxe se essa parada é fácil? É só ver se você consegue andar. Ok, deixa eu saber qual é a ideia. Não, não é tão sério. Apenas continua comigo. Se eu consigo controlar, vai ser fácil pra você. Por quê? Porque eu ainda estou meio que f*dado da última noite. Oh, legal. Não acostumando com a roupa e o cabelo do Jason. Não, não.",
+  "sfx": [
+    {
+      "name": "swish",
+      "t": 0.05
+    },
+    {
+      "name": "ding",
+      "t": 24.4
+    }
+  ],
+  "zooms": [
+    {
+      "t": 24.4,
+      "dur": 0.4,
+      "factor": 1.08
+    }
+  ],
+  "freezes": [],
+  "annotations": [],
+  "subs": []
+}
