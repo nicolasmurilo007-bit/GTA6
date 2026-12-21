@@ -1,0 +1,373 @@
+{
+ "mode": "corte",
+ "language": "pt",
+ "background": "black",
+ "hook": "Ficou ~20 min preso num enigma do GTA 6",
+ "hook_seconds": 3.5,
+ "hook_y": 700,
+ "caption_y": 1000,
+ "subs_y": 1180,
+ "emphasis": [
+  "enigma",
+  "botao",
+  "possivel",
+  "wolverine",
+  "09"
+ ],
+ "sources": {
+  "live": {
+   "path": "clip.mp4"
+  }
+ },
+ "stack": [
+  {
+   "crop": [
+    1392,
+    172,
+    528,
+    296
+   ],
+   "h": 760,
+   "zoom": true
+  },
+  {
+   "crop": [
+    560,
+    0,
+    830,
+    925
+   ],
+   "h": 1160,
+   "zoom": true
+  }
+ ],
+ "segments": [
+  {
+   "src": "live",
+   "start": 15.0,
+   "end": 45.0
+  }
+ ],
+ "words_mode": "manual",
+ "words_manual": [
+  {
+   "text": "Mas",
+   "start": 0.5,
+   "end": 0.9
+  },
+  {
+   "text": "agora",
+   "start": 0.9,
+   "end": 1.14
+  },
+  {
+   "text": "eu",
+   "start": 1.14,
+   "end": 1.3
+  },
+  {
+   "text": "entendi,",
+   "start": 1.3,
+   "end": 1.64
+  },
+  {
+   "text": "eu",
+   "start": 1.7,
+   "end": 1.86
+  },
+  {
+   "text": "entendi,",
+   "start": 1.86,
+   "end": 2.18
+  },
+  {
+   "text": "eu",
+   "start": 2.22,
+   "end": 2.34
+  },
+  {
+   "text": "entendi,",
+   "start": 2.34,
+   "end": 2.58
+  },
+  {
+   "text": "eu",
+   "start": 2.6,
+   "end": 2.76
+  },
+  {
+   "text": "entendi.",
+   "start": 2.76,
+   "end": 3.22
+  },
+  {
+   "text": "Era",
+   "start": 3.78,
+   "end": 3.9
+  },
+  {
+   "text": "o",
+   "start": 3.9,
+   "end": 4.1
+  },
+  {
+   "text": "faro",
+   "start": 4.1,
+   "end": 4.16
+  },
+  {
+   "text": "do",
+   "start": 4.16,
+   "end": 4.3
+  },
+  {
+   "text": "Wolverine.",
+   "start": 4.3,
+   "end": 5.1
+  },
+  {
+   "text": "Cara,",
+   "start": 5.78,
+   "end": 5.9
+  },
+  {
+   "text": "não",
+   "start": 5.9,
+   "end": 6.04
+  },
+  {
+   "text": "acredito",
+   "start": 6.04,
+   "end": 6.28
+  },
+  {
+   "text": "que",
+   "start": 6.28,
+   "end": 6.38
+  },
+  {
+   "text": "as",
+   "start": 6.38,
+   "end": 6.52
+  },
+  {
+   "text": "duas",
+   "start": 6.52,
+   "end": 6.7
+  },
+  {
+   "text": "vezes",
+   "start": 6.7,
+   "end": 6.94
+  },
+  {
+   "text": "que",
+   "start": 6.94,
+   "end": 7.06
+  },
+  {
+   "text": "eu",
+   "start": 7.06,
+   "end": 7.18
+  },
+  {
+   "text": "fiquei",
+   "start": 7.18,
+   "end": 7.3
+  },
+  {
+   "text": "preso",
+   "start": 7.3,
+   "end": 7.62
+  },
+  {
+   "text": "nessa",
+   "start": 7.62,
+   "end": 7.84
+  },
+  {
+   "text": "b*sta",
+   "start": 7.84,
+   "end": 8.3
+  },
+  {
+   "text": "por",
+   "start": 8.3,
+   "end": 8.68
+  },
+  {
+   "text": "tipo",
+   "start": 8.68,
+   "end": 8.94
+  },
+  {
+   "text": "20",
+   "start": 8.94,
+   "end": 9.16
+  },
+  {
+   "text": "minutos",
+   "start": 9.16,
+   "end": 9.48
+  },
+  {
+   "text": "foi",
+   "start": 9.48,
+   "end": 9.66
+  },
+  {
+   "text": "porque",
+   "start": 9.66,
+   "end": 10.4
+  },
+  {
+   "text": "eu",
+   "start": 10.4,
+   "end": 11.04
+  },
+  {
+   "text": "não",
+   "start": 11.04,
+   "end": 11.22
+  },
+  {
+   "text": "sabia",
+   "start": 11.22,
+   "end": 11.38
+  },
+  {
+   "text": "que",
+   "start": 11.38,
+   "end": 12.06
+  },
+  {
+   "text": "tinha",
+   "start": 12.06,
+   "end": 12.3
+  },
+  {
+   "text": "que",
+   "start": 12.3,
+   "end": 12.44
+  },
+  {
+   "text": "apertar",
+   "start": 12.44,
+   "end": 12.74
+  },
+  {
+   "text": "o",
+   "start": 12.74,
+   "end": 12.86
+  },
+  {
+   "text": "botão",
+   "start": 12.86,
+   "end": 13.02
+  },
+  {
+   "text": "pra",
+   "start": 13.02,
+   "end": 13.14
+  },
+  {
+   "text": "pular",
+   "start": 13.14,
+   "end": 13.34
+  },
+  {
+   "text": "aqui",
+   "start": 13.34,
+   "end": 13.7
+  },
+  {
+   "text": "e",
+   "start": 14.41,
+   "end": 14.74
+  },
+  {
+   "text": "porque,",
+   "start": 14.74,
+   "end": 15.1
+  },
+  {
+   "text": "cara,",
+   "start": 15.4,
+   "end": 15.4
+  },
+  {
+   "text": "as",
+   "start": 15.52,
+   "end": 15.62
+  },
+  {
+   "text": "duas",
+   "start": 15.62,
+   "end": 15.86
+  },
+  {
+   "text": "vezes",
+   "start": 15.86,
+   "end": 16.16
+  },
+  {
+   "text": "foi",
+   "start": 16.16,
+   "end": 16.34
+  },
+  {
+   "text": "porque",
+   "start": 16.34,
+   "end": 16.6
+  },
+  {
+   "text": "eu",
+   "start": 16.6,
+   "end": 16.76
+  },
+  {
+   "text": "não",
+   "start": 16.76,
+   "end": 16.92
+  },
+  {
+   "text": "apertei",
+   "start": 16.92,
+   "end": 17.2
+  },
+  {
+   "text": "o",
+   "start": 17.2,
+   "end": 17.3
+  },
+  {
+   "text": "botão.",
+   "start": 17.3,
+   "end": 17.88
+  },
+  {
+   "text": "É",
+   "start": 25.24,
+   "end": 25.9
+  },
+  {
+   "text": "o",
+   "start": 25.9,
+   "end": 26.04
+  },
+  {
+   "text": "09.",
+   "start": 26.04,
+   "end": 26.7
+  },
+  {
+   "text": "07?",
+   "start": 26.9,
+   "end": 29.85
+  }
+ ],
+ "sfx": [],
+ "zooms": [],
+ "freezes": [],
+ "annotations": []
+}

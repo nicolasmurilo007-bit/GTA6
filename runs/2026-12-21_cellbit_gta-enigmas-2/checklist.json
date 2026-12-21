@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-21_cellbit_gta-enigmas-2",
+  "veredito": "APROVADO",
+  "autorizacao": "desconhecida",
+  "aviso": "Crédito na legenda NÃO é autorização do streamer. Risco assumido pelo usuário (decisão de 18/11/2026 e 25/11/2026: postagem automática com crédito); o streamer ou a Take-Two podem pedir remoção.",
+  "duracao_s": 30.0,
+  "itens": [
+    {"item": "bloco de créditos", "estado": "ok", "detalhe": "'Créditos: @cellbit (twitch.tv/cellbit)' e #cellbit no bloco 'Texto para publicar'"},
+    {"item": "origem registrada", "estado": "ok", "detalhe": "https://www.twitch.tv/cellbit/clip/AmusedCautiousTomatoDoggo-MAY-kVHpCKjiYWUR (usado 15-45 s do clipe de 60 s)"},
+    {"item": "jogo confirmado", "estado": "ok", "detalhe": "categoria da Twitch: Grand Theft Auto VI"},
+    {"item": "rótulo de IA", "estado": "ok", "detalhe": "sem voz sintética; rótulo ligado no envio por decisão do usuário"},
+    {"item": "sem monetização/afiliado/patrocínio", "estado": "ok", "detalhe": "nada"},
+    {"item": "música e logos", "estado": "ok", "detalhe": "sem música; um SFX removido; chat, nomes de usuários e widgets fora do recorte; desktop do streamer (45 s+) fora do corte"},
+    {"item": "conteúdo sensível", "estado": "ok", "detalhe": "sem violência, sem conteúdo sugestivo; palavrão abrandado na legenda (b*sta)"},
+    {"item": "diversidade", "estado": "ok", "detalhe": "clipe novo do Cellbit (não repete o de 21/11)"}
+  ]
+}

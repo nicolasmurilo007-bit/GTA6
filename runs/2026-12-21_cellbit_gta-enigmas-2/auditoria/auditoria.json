@@ -1,0 +1,23 @@
+{
+  "video": "runs/2026-12-21_cellbit_gta-enigmas-2/final.mp4",
+  "duracao": 30.016,
+  "palavras_legenda": 41,
+  "palavras_ouvidas": 65,
+  "problemas": [
+    {
+      "tipo": "legenda_rapida",
+      "t": 4.1,
+      "detalhe": "'FARO DO' 30 car/s"
+    },
+    {
+      "tipo": "legenda_rapida",
+      "t": 5.78,
+      "detalhe": "'CARA, NÃO' 30 car/s"
+    }
+  ],
+  "sfx": [],
+  "folhas": {
+    "efeitos": "runs/2026-12-21_cellbit_gta-enigmas-2/auditoria/folha_efeitos.png",
+    "geral": "runs/2026-12-21_cellbit_gta-enigmas-2/auditoria/folha_geral.png"
+  }
+}
