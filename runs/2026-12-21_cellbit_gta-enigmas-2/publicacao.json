@@ -1,0 +1,10 @@
+{
+  "quando": "2026-12-21T13:29Z",
+  "via": "conector Upload-Post (MCP): create_media_upload -> PUT -> complete_media_upload -> upload_video (prévia, depois confirmed)",
+  "perfil": "default",
+  "canal": "shorts gta6 (@shortsgta6-f3v)",
+  "plataformas": {"youtube": {"url": "https://www.youtube.com/watch?v=oEm1zxVaVug", "privacidade": "public", "rotulo_ia": true, "infantil": false}},
+  "tiktok": "fora (não preparado)",
+  "aprovado_pelo_usuario": "postagem automática da rotina (regra de 25/11/2026)",
+  "uso_upload_post": "1/10 no mês"
+}
